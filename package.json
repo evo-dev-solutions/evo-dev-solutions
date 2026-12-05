@@ -1,0 +1,15 @@
+{
+  "name": "evo-dev-solutions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Evo Dev Solutions portal: one URL for every open-source project.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://evo-dev-solutions.netlify.app/",
+  "repository": "github:evo-dev-solutions/evo-dev-solutions",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/assemble.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}

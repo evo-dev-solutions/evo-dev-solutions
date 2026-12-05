@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "codecity",
+    "name": "CodeCity",
+    "status": "live",
+    "repo": "evo-dev-solutions/codecity",
+    "en": "Any GitHub repository as an explorable 3D city: files are towers, folders are districts, imports are light arcs.",
+    "fr": "N'importe quel dépôt GitHub en ville 3D explorable : les fichiers sont des tours, les dossiers des quartiers, les imports des arcs de lumière."
+  },
+  {
+    "slug": "devdna",
+    "name": "DevDNA",
+    "status": "live",
+    "repo": "evo-dev-solutions/devdna",
+    "en": "The genetic code of a GitHub developer: a living double helix, an explained archetype and shareable cards.",
+    "fr": "Le code génétique d'un développeur GitHub : une double hélice vivante, un profil expliqué et des cartes à partager."
+  },
+  {
+    "slug": "systemlab",
+    "name": "SystemLab",
+    "status": "live",
+    "en": "Draw a distributed architecture and watch a live simulation stress it: caches, replicas, queues, failures.",
+    "fr": "Dessine une architecture distribuée et regarde une simulation en direct la mettre à l'épreuve : caches, réplicas, files, pannes.",
+    "repo": "evo-dev-solutions/systemlab"
+  },
+  {
+    "slug": "agentoffice",
+    "name": "AgentOffice",
+    "status": "soon",
+    "en": "A virtual software engineering company powered by AI agents.",
+    "fr": "Une entreprise virtuelle d'ingénierie logicielle animée par des agents IA."
+  },
+  {
+    "slug": "netvision",
+    "name": "NetVision",
+    "status": "soon",
+    "en": "Visualize how the Internet actually works.",
+    "fr": "Visualiser comment Internet fonctionne vraiment."
+  },
+  {
+    "slug": "evoos",
+    "name": "EvoOS",
+    "status": "soon",
+    "en": "A complete desktop environment inside the browser.",
+    "fr": "Un environnement de bureau complet dans le navigateur."
+  },
+  {
+    "slug": "ai-inside",
+    "name": "AI Inside",
+    "status": "soon",
+    "en": "Interactive visualization of artificial intelligence and language models.",
+    "fr": "Visualisation interactive de l'intelligence artificielle et des modèles de langage."
+  },
+  {
+    "slug": "computer-inside",
+    "name": "ComputerInside",
+    "status": "soon",
+    "en": "Explore the internal architecture of a computer interactively.",
+    "fr": "Explorer de façon interactive l'architecture interne d'un ordinateur."
+  },
+  {
+    "slug": "earth-timeline",
+    "name": "EarthTimeline",
+    "status": "soon",
+    "en": "Explore the history of human civilization through an interactive globe.",
+    "fr": "Explorer l'histoire de la civilisation humaine sur un globe interactif."
+  },
+  {
+    "slug": "physics-universe",
+    "name": "PhysicsUniverse",
+    "status": "soon",
+    "en": "An interactive physics laboratory inside the browser.",
+    "fr": "Un laboratoire de physique interactif dans le navigateur."
+  },
+  {
+    "slug": "git-universe",
+    "name": "GitUniverse",
+    "status": "soon",
+    "en": "Learn Git through interactive visual experiments.",
+    "fr": "Apprendre Git par des expériences visuelles interactives."
+  },
+  {
+    "slug": "sql-xray",
+    "name": "SQL X-Ray",
+    "status": "soon",
+    "en": "Understand what happens inside a database when executing SQL.",
+    "fr": "Comprendre ce qui se passe dans une base de données quand on exécute du SQL."
+  },
+  {
+    "slug": "trafficlab",
+    "name": "TrafficLab",
+    "status": "soon",
+    "en": "Build cities and simulate intelligent traffic systems.",
+    "fr": "Construire des villes et simuler des systèmes de trafic intelligents."
+  },
+  {
+    "slug": "web-xray",
+    "name": "Web X-Ray",
+    "status": "soon",
+    "en": "Explore the internal structure and performance of websites.",
+    "fr": "Explorer la structure interne et la performance des sites web."
+  },
+  {
+    "slug": "algoverse",
+    "name": "AlgoVerse",
+    "status": "soon",
+    "en": "Bring computer science algorithms to life.",
+    "fr": "Donner vie aux algorithmes de l'informatique."
+  }
+]
