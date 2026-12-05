@@ -1,0 +1,4 @@
+node_modules/
+site/
+.projects/
+.DS_Store
