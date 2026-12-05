@@ -26,16 +26,18 @@
   {
     "slug": "agentoffice",
     "name": "AgentOffice",
-    "status": "soon",
-    "en": "A virtual software engineering company powered by AI agents.",
-    "fr": "Une entreprise virtuelle d'ingénierie logicielle animée par des agents IA."
+    "status": "live",
+    "en": "A software company run by agents: planning, kanban, reviews, tests and releases in a live virtual office.",
+    "fr": "Une entreprise logicielle tenue par des agents : planification, kanban, revues, tests et mises en prod dans un bureau virtuel.",
+    "repo": "evo-dev-solutions/agentoffice"
   },
   {
     "slug": "netvision",
     "name": "NetVision",
-    "status": "soon",
-    "en": "Visualize how the Internet actually works.",
-    "fr": "Visualiser comment Internet fonctionne vraiment."
+    "status": "live",
+    "en": "Every packet of a page load, step by step: DNS, TCP, TLS and HTTP across routers, firewalls and load balancers.",
+    "fr": "Chaque paquet d'un chargement de page, pas à pas : DNS, TCP, TLS et HTTP à travers routeurs, pare-feu et répartiteurs.",
+    "repo": "evo-dev-solutions/netvision"
   },
   {
     "slug": "evoos",
