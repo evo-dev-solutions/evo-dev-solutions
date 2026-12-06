@@ -51,3 +51,15 @@ Détail dans `DECISIONS.md`. En bref :
 - Envoyer un vrai message par le formulaire en production pour confirmer sa réception dans Netlify. Je ne l'ai pas fait pour ne pas créer de fausse demande.
 - Les chiffres du portfolio sont un instantané au 6 décembre 2026. Les rafraîchir avec `npm run scan:catalog`.
 - Les traductions ont été rédigées avec soin mais pas relues par des locuteurs natifs.
+
+## Identité visuelle (PR #8)
+
+- **Charte :** le logo fourni (`docs/brand-logo-original.png`) est la référence. Couleurs encre `#222931` et bleu `#36618D` sur blanc, police Montserrat. Détails dans `docs/CHARTE-GRAPHIQUE.md`.
+- **Logo :** redessiné en SVG (`src/public/brand/`), présent dans l'en-tête, le pied de page (logo complet avec slogan), le favicon, les icônes d'application et les images de partage.
+- **Slogan :** « L'avenir à votre avantage » est le titre d'accueil dans les 12 langues ; le nom s'écrit « EvoDev Solutions ».
+- **GitHub :** avatar ED, nom, description et profil de l'organisation (`evo-dev-solutions/.github`).
+- **Vérifications :**
+  - 73 tests unitaires, dont les contrastes de la charte dans les deux thèmes, et 9 tests end-to-end ;
+  - 277 pages vérifiées ;
+  - revue visuelle en clair et en sombre, desktop et mobile ;
+  - console vide en production.
