@@ -4,7 +4,7 @@ import { SERVICES } from '../content/services';
 import { ORIGIN } from '../content/studio';
 import type { ServiceId } from '../content/types';
 import type { Ctx, Page } from './context';
-import { emphasis, html, plain } from './html';
+import { emphasis, html, plain, raw } from './html';
 import { icons } from './icons';
 import { alternatesFor } from './layout';
 import { contact } from './sections/contact';
@@ -13,7 +13,12 @@ import { lab } from './sections/lab';
 import { process } from './sections/process';
 import { proofLinks, services } from './sections/services';
 import { studio } from './sections/studio';
-import { devices, work } from './sections/work';
+import { devices } from './sections/devices';
+import { openSource } from './sections/opensource';
+import { work } from './sections/work';
+import { CAPABILITY_ART, KIND_EMBLEM } from './art';
+import { WORK } from '../content/portfolio';
+import { resolveProof } from '../content/services';
 import { absolute, homePath, servicePath, thanksPath, workPath } from './urls';
 
 export const homePage = (c: Ctx): Page => ({
@@ -22,14 +27,17 @@ export const homePage = (c: Ctx): Page => ({
   description: c.dict.meta.description,
   alternates: alternatesFor(homePath),
   bodyClass: 'page-home',
-  body: String(html`${hero(c)}${proof(c)}${work(c)}${services(c)}${lab(c)}${process(c)}${studio(c)}${contact(c)}`),
+  body: String(html`${hero(c)}${proof(c)}${services(c)}${work(c)}${openSource(c)}${lab(c)}${process(c)}${studio(c)}${contact(c)}`),
   jsonLd: [
     { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Evo Dev Solutions', url: absolute(homePath(c.l)), inLanguage: c.dict.tag },
     {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
       name: c.dict.work.kicker,
-      itemListElement: ordered.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: absolute(workPath(c.l, p.slug)), name: p.name })),
+      itemListElement: [
+        ...WORK.map((w) => ({ '@type': 'ListItem', name: w.name, url: w.links[0]!.url })),
+        ...ordered.map((p) => ({ '@type': 'ListItem', url: absolute(workPath(c.l, p.slug)), name: p.name })),
+      ].map((x, i) => ({ ...x, position: i + 1 })),
     },
   ],
 });
@@ -49,7 +57,7 @@ export const workPage = (c: Ctx, slug: string): Page => {
   const copy = c.projects[slug]!;
   const f = facts[slug]!;
   const t = c.dict.caseStudy;
-  const w = c.dict.work;
+  const w = c.dict.openSource;
   const i = ordered.findIndex((x) => x.slug === slug);
   const prev = ordered[(i - 1 + ordered.length) % ordered.length]!;
   const next = ordered[(i + 1) % ordered.length]!;
@@ -58,7 +66,7 @@ export const workPage = (c: Ctx, slug: string): Page => {
   const body = html`
     <article class="case" data-hue="${HUE[slug] ?? 170}">
       <header class="case__hero container">
-        <a class="link-back mono-label" href="${homePath(c.l)}#work">${icons.arrowLeft}${t.back}</a>
+        <a class="link-back mono-label" href="${homePath(c.l)}#open-source">${icons.arrowLeft}${t.back}</a>
         <p class="mono-label case__kicker">${String(records.indexOf(p) + 1).padStart(2, '0')} · ${w.kinds[KIND[slug]!]}</p>
         <h1 class="case__title">${p.name}</h1>
         <p class="case__summary">${summary}</p>
@@ -153,7 +161,7 @@ export const workPage = (c: Ctx, slug: string): Page => {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Evo Dev Solutions', item: absolute(homePath(c.l)) },
-          { '@type': 'ListItem', position: 2, name: c.dict.nav.work, item: `${absolute(homePath(c.l))}#work` },
+          { '@type': 'ListItem', position: 2, name: c.dict.nav.openSource, item: `${absolute(homePath(c.l))}#open-source` },
           { '@type': 'ListItem', position: 3, name: p.name, item: absolute(workPath(c.l, slug)) },
         ],
       },
@@ -174,6 +182,7 @@ export const servicePage = (c: Ctx, id: ServiceId): Page => {
         <p class="case__summary">${s.lead}</p>
         <a class="btn btn--signal btn--lg" href="${homePath(c.l)}#contact">${t.pageCta}${icons.arrow}</a>
       </header>
+      <div class="container service-page__art" data-art-host>${raw(CAPABILITY_ART[id]())}</div>
       <div class="container case__grid">
         <section class="case__block">${s.body.map((para) => html`<p class="case__lead">${para}</p>`)}</section>
         <section class="case__block" aria-labelledby="h-list">
@@ -185,16 +194,22 @@ export const servicePage = (c: Ctx, id: ServiceId): Page => {
       </div>
       <section class="container case__section">
         ${proofLinks(c, meta.proof)}
-        ${meta.proof.length
-          ? html`<ul class="proof-cards" role="list">
-              ${meta.proof.map((slug) => {
-                const p = records.find((r) => r.slug === slug)!;
-                return html`<li><a class="proof-card" href="${workPath(c.l, slug)}">
-                  <img src="/shots/${slug}-desktop-640.webp" width="640" height="400" alt="${p.name}" loading="lazy" decoding="async" />
-                  <span class="proof-card__name">${p.name}</span><span class="proof-card__text">${summaryOf(c.l, slug)}</span></a></li>`;
-              })}
-            </ul>`
-          : ''}
+        <ul class="cards cards--proof" role="list">
+          ${meta.proof.map((pid) => {
+            const ref = resolveProof(pid, (slug) => workPath(c.l, slug));
+            const w = WORK.find((x) => x.id === pid);
+            const text = w ? c.dict.work.items[pid] : summaryOf(c.l, pid);
+            return html`<li class="card">
+              <div class="card__head">${w?.icon ? html`<img class="app-icon app-icon--sm" src="${w.icon}" alt="" width="40" height="40" loading="lazy" />` : html`<span class="card__emblem">${raw(KIND_EMBLEM[w?.kind ?? 'web'])}</span>`}
+                <span class="mono-label card__kind">${w ? c.dict.work.kinds[w.kind] : c.dict.nav.openSource}</span></div>
+              <h3 class="card__title">${ref.name}</h3>
+              <p class="card__text">${text ?? ''}</p>
+              <div class="card__links">${ref.external
+                ? html`<a class="link-plain" href="${ref.href ?? '#'}" rel="noopener" target="_blank">${w ? c.dict.work.links[w.links[0]!.kind] : ''}${icons.external}</a>`
+                : html`<a class="link-arrow" href="${ref.href ?? '#'}">${c.dict.openSource.caseStudy}${icons.arrow}</a>`}</div>
+            </li>`;
+          })}
+        </ul>
       </section>
       <nav class="container case__section" aria-labelledby="h-others">
         <h2 class="mono-label" id="h-others">${t.others}</h2>

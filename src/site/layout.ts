@@ -30,9 +30,9 @@ const header = (c: Ctx, page: Page) => {
   const n = c.dict.nav;
   const home = homePath(c.l);
   const links: [string, string][] = [
-    [`${home}#work`, n.work],
     [`${home}#services`, n.services],
-    [`${home}#lab`, n.lab],
+    [`${home}#work`, n.work],
+    [`${home}#open-source`, n.openSource],
     [`${home}#process`, n.process],
     [`${home}#studio`, n.studio],
   ];
@@ -74,8 +74,9 @@ const footer = (c: Ctx, page: Page) => {
           </div>
           <nav aria-label="${n.menu}">
             <ul role="list" class="site-footer__links">
-              <li><a href="${home}#work">${n.work}</a></li>
               <li><a href="${home}#services">${n.services}</a></li>
+              <li><a href="${home}#work">${n.work}</a></li>
+              <li><a href="${home}#open-source">${n.openSource}</a></li>
               <li><a href="${home}#lab">${n.lab}</a></li>
               <li><a href="${home}#process">${n.process}</a></li>
               <li><a href="${home}#studio">${n.studio}</a></li>

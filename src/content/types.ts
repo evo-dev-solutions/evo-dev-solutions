@@ -1,10 +1,12 @@
+import type { LinkKind, Platform, WorkKind } from './portfolio';
+
 // Content model shared by the pre-renderer and the tests. Every locale implements `Dict`, so a missing
 // translation is a type error, not a blank on the page.
 
 export const LOCALES = ['en', 'fr', 'ar', 'es', 'de', 'it', 'pt', 'zh', 'ja'] as const;
 export type Locale = (typeof LOCALES)[number];
 
-export const SERVICE_IDS = ['web', 'mobile', 'ai', 'backend', 'cloud', 'design'] as const;
+export const SERVICE_IDS = ['web', 'mobile', 'desktop', 'ai', 'cloud', 'systems', 'automation', 'design'] as const;
 export type ServiceId = (typeof SERVICE_IDS)[number];
 
 export const PROJECT_KINDS = ['tools', 'systems', 'learning'] as const;
@@ -13,7 +15,7 @@ export type ProjectKind = (typeof PROJECT_KINDS)[number];
 export const LAB_IDS = ['flow', 'cloth', 'path', 'flock'] as const;
 export type LabId = (typeof LAB_IDS)[number];
 
-export const TECH_CATEGORIES = ['language', 'graphics', 'platform', 'quality', 'data', 'delivery'] as const;
+export const TECH_CATEGORIES = ['languages', 'apps', 'web', 'ai', 'infra', 'quality'] as const;
 export type TechCategory = (typeof TECH_CATEGORIES)[number];
 
 /** Web platform features detected in a project's sources by scripts/scan-projects.mjs. */
@@ -74,6 +76,7 @@ export interface Dict {
     skip: string;
     work: string;
     services: string;
+    openSource: string;
     lab: string;
     process: string;
     studio: string;
@@ -99,11 +102,12 @@ export interface Dict {
   };
   proof: {
     title: string;
-    live: string;
-    tests: string;
-    lines: string;
-    zeroDeps: string;
-    bilingual: string;
+    apps: string;
+    installs: string;
+    projects: string;
+    stars: string;
+    platforms: string;
+    /** With a {date} placeholder. */
     note: string;
   };
   work: {
@@ -111,6 +115,23 @@ export interface Dict {
     title: string;
     intro: string;
     all: string;
+    kinds: Record<WorkKind, string>;
+    platforms: Record<Platform, string>;
+    links: Record<LinkKind, string>;
+    stars: string;
+    installs: string;
+    indexTitle: string;
+    count: string;
+    showAll: string;
+    /** One sentence per portfolio item, keyed by WorkItem id. */
+    items: Record<string, string>;
+    /** A longer line for the featured items. */
+    featured: Record<string, string>;
+  };
+  openSource: {
+    kicker: string;
+    title: string;
+    intro: string;
     kinds: Record<ProjectKind, string>;
     openDemo: string;
     source: string;
@@ -120,7 +141,7 @@ export interface Dict {
     soonTitle: string;
     soonText: string;
     soonLabel: string;
-    indexTitle: string;
+    stats: string;
   };
   caseStudy: {
     back: string;
@@ -187,9 +208,6 @@ export interface Dict {
     ecosystemIntro: string;
     ecosystemHint: string;
     usedIn: string;
-    allProjects: string;
-    foundation: string;
-    specific: string;
     categories: Record<TechCategory, string>;
   };
   contact: {

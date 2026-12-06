@@ -1,15 +1,17 @@
-import { live } from '../../content/projects';
-import { SERVICES } from '../../content/services';
+import { SERVICES, resolveProof } from '../../content/services';
+import { CAPABILITY_ART } from '../art';
 import type { Ctx } from '../context';
-import { emphasis, html } from '../html';
+import { emphasis, html, raw } from '../html';
 import { icons } from '../icons';
 import { servicePath, workPath } from '../urls';
 
-export const proofLinks = (c: Ctx, slugs: string[]) =>
-  slugs.length
-    ? html`<p class="proof-links"><span class="mono-label">${c.dict.services.proof}</span> ${slugs.map((s) => {
-        const p = live.find((x) => x.slug === s)!;
-        return html`<a href="${workPath(c.l, s)}">${p.name}</a>`;
+export const proofLinks = (c: Ctx, ids: string[]) =>
+  ids.length
+    ? html`<p class="proof-links"><span class="mono-label">${c.dict.services.proof}</span> ${ids.map((id) => {
+        const p = resolveProof(id, (s) => workPath(c.l, s));
+        return p.external
+          ? html`<a href="${p.href ?? '#'}" rel="noopener" target="_blank">${p.name}</a>`
+          : html`<a href="${p.href ?? '#'}">${p.name}</a>`;
       })}</p>`
     : html`<p class="proof-links proof-links--none">${c.dict.services.proofNone}</p>`;
 
@@ -32,13 +34,13 @@ export const services = (c: Ctx) => {
               </button>`,
             )}
           </div>
-          <div class="explorer__stage" aria-hidden="true">
-            <canvas data-service-stage></canvas>
-            <span class="explorer__stage-label mono-label" data-stage-label>${t.items.web.title}</span>
+          <div class="explorer__stage" aria-hidden="true" data-art-stage>
+            ${SERVICES.map((s, i) => html`<div class="explorer__art" data-art="${s.id}" ${raw(i ? 'data-inactive' : '')}>${raw(CAPABILITY_ART[s.id]())}</div>`)}
+            <span class="explorer__stage-label mono-label" data-stage-label>FIG. 01 — ${t.items.web.title}</span>
           </div>
           <div class="explorer__panels">
             ${SERVICES.map(
-              (s, i) => html`<div class="explorer__panel" role="tabpanel" id="panel-${s.id}" aria-labelledby="tab-${s.id}" tabindex="0" ${i ? html`data-inactive` : ''}>
+              (s, i) => html`<div class="explorer__panel" role="tabpanel" id="panel-${s.id}" aria-labelledby="tab-${s.id}" tabindex="0" ${raw(i ? 'data-inactive' : '')}>
                 <h3 class="explorer__panel-title">${t.items[s.id].title}</h3>
                 <p class="explorer__lead">${t.items[s.id].lead}</p>
                 <ul class="ticks" role="list">${t.items[s.id].list.map((x) => html`<li>${icons.check}${x}</li>`)}</ul>

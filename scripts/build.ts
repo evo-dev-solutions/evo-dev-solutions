@@ -11,6 +11,7 @@ import { live } from '../src/content/projects.ts';
 import { SERVICES } from '../src/content/services.ts';
 import { ORIGIN } from '../src/content/studio.ts';
 import type { Ctx, Page } from '../src/site/context.ts';
+import { heroGlyph } from '../src/site/art.ts';
 import { layout } from '../src/site/layout.ts';
 import * as pages from '../src/site/pages.ts';
 import { absolute, fileFor } from '../src/site/urls.ts';
@@ -75,6 +76,9 @@ async function build() {
 
   // 3. Static files.
   cpSync(join(ROOT, 'src/public'), DIST, { recursive: true });
+  // Hero drawings, sampled by the particle hero (and shown as the still fallback).
+  mkdirSync(join(DIST, 'art'), { recursive: true });
+  for (const s of SERVICES) writeFileSync(join(DIST, 'art', `hero-${s.id}.svg`), heroGlyph(s.id));
 
   // 4. Pages.
   const written: Page[] = [];
@@ -164,6 +168,8 @@ async function build() {
     `/fonts/*\n  Cache-Control: public, max-age=31536000, immutable`,
     `/shots/*\n  Cache-Control: public, max-age=604800`,
     `/og/*\n  Cache-Control: public, max-age=604800`,
+    `/art/*\n  Cache-Control: public, max-age=604800`,
+    `/apps/*\n  Cache-Control: public, max-age=604800`,
   ];
   writeFileSync(join(DIST, '_headers'), headers.join('\n') + '\n');
 

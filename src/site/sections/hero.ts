@@ -1,25 +1,23 @@
-import { FEATURED, live, totals } from '../../content/projects';
+import { portfolioTotals } from '../../content/portfolio';
+import { SERVICES } from '../../content/services';
 import type { Ctx } from '../context';
-import { emphasis, html } from '../html';
+import { emphasis, fill, html } from '../html';
 import { icons } from '../icons';
-import { homePath, workPath } from '../urls';
+import { homePath, servicePath } from '../urls';
 
-// The hero canvas assembles particles into screenshots of the live products, in this order.
-const SEQUENCE = [...FEATURED, 'earth-timeline', 'algoverse', 'devdna'];
+// The hero canvas draws, in particles, one illustration per capability (files written by the build to /art/).
+const SEQUENCE = SERVICES.map((s) => s.id);
 
 export const hero = (c: Ctx) => {
   const t = c.dict.hero;
   const home = homePath(c.l);
-  const shots = SEQUENCE.map((slug) => {
-    const p = live.find((x) => x.slug === slug)!;
-    return `${slug}|${p.name}|/shots/${slug}-desktop-640.webp|${workPath(c.l, slug)}`;
-  }).join(';');
+  const shots = SEQUENCE.map((id) => `${id}|${c.dict.services.items[id].title}|/art/hero-${id}.svg|${servicePath(c.l, id)}`).join(';');
   return html`
     <section class="hero" aria-labelledby="hero-title" data-hero>
       <div class="hero__stage" aria-hidden="true">
         <canvas class="hero__canvas" data-hero-canvas data-shots="${shots}"></canvas>
         <div class="hero__fallback">
-          <img src="/shots/codecity-desktop-640.webp" alt="" width="640" height="400" decoding="async" fetchpriority="low" />
+          <img src="/art/hero-web.svg" alt="" width="640" height="420" decoding="async" fetchpriority="low" />
         </div>
         <div class="hero__grid"></div>
       </div>
@@ -32,12 +30,12 @@ export const hero = (c: Ctx) => {
           <a class="btn btn--ghost btn--lg" href="${home}#work">${t.ctaSecondary}</a>
         </div>
       </div>
-      <a class="hero__figure" href="${workPath(c.l, SEQUENCE[0]!)}" data-hero-figure>
+      <a class="hero__figure" href="${servicePath(c.l, SEQUENCE[0]!)}" data-hero-figure>
         <span class="mono-label">FIG. <span data-hero-index>01</span> — ${t.figure}</span>
-        <span class="hero__figure-name" data-hero-name>CodeCity</span>
+        <span class="hero__figure-name" data-hero-name>${c.dict.services.items[SEQUENCE[0]!].title}</span>
       </a>
       <div class="hero__meta container" aria-hidden="true">
-        <span class="mono-label">${totals.live} / ${totals.live + totals.soon}</span>
+        <span class="mono-label">WEB · iOS · ANDROID · WINDOWS · MACOS · LINUX</span>
         <span class="hero__scroll mono-label"><span class="hero__scroll-line"></span>${t.scroll}</span>
       </div>
     </section>
@@ -47,13 +45,17 @@ export const hero = (c: Ctx) => {
 export const proof = (c: Ctx) => {
   const t = c.dict.proof;
   const fmt = new Intl.NumberFormat(c.dict.tag);
-  const items: [number, string][] = [
-    [totals.live, t.live],
-    [totals.tests, t.tests],
-    [totals.lines, t.lines],
-    [totals.zeroDeps, t.zeroDeps],
-    [totals.bilingual, t.bilingual],
+  const T = portfolioTotals;
+  // Installs: the sum of the Google Play bands' lower bounds, rounded down to the hundred.
+  const installs = Math.floor(T.installs / 100) * 100;
+  const items: [string, string][] = [
+    [String(T.apps), t.apps],
+    [`${fmt.format(installs)}+`, t.installs],
+    [String(T.projects), t.projects],
+    [fmt.format(T.stars), t.stars],
+    [String(T.platforms), t.platforms],
   ];
+  const date = new Intl.DateTimeFormat(c.dict.tag, { year: 'numeric', month: 'long', day: 'numeric' }).format(new Date(T.scannedAt));
   return html`
     <section class="proof" aria-labelledby="proof-title">
       <div class="container">
@@ -61,11 +63,11 @@ export const proof = (c: Ctx) => {
         <ul class="proof__list" role="list">
           ${items.map(
             ([n, label]) => html`<li class="proof__item reveal">
-              <span class="proof__value" data-count="${n}">${fmt.format(n)}</span><span class="proof__label">${label}</span>
+              <span class="proof__value">${n}</span><span class="proof__label">${label}</span>
             </li>`,
           )}
         </ul>
-        <p class="proof__note">${t.note}</p>
+        <p class="proof__note">${fill(t.note, { date })}</p>
       </div>
     </section>
   `;

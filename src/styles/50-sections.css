@@ -338,7 +338,7 @@
     padding var(--dur-slow) var(--ease-out);
 }
 .explorer__name {
-  font-size: var(--step-2);
+  font-size: var(--step-1);
   font-weight: 600;
   letter-spacing: -0.03em;
   line-height: 1.1;
@@ -362,14 +362,25 @@
   background: var(--bg-2);
   overflow: hidden;
 }
-.explorer__stage canvas {
-  width: 100%;
-  height: 100%;
+.explorer__art {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--space-m) var(--space-m) var(--space-l);
+  background-image: radial-gradient(circle at 1px 1px, var(--line) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+.js .explorer__art[data-inactive] {
+  display: none;
+}
+.explorer__art .art {
+  max-height: 100%;
 }
 .explorer__stage-label {
   position: absolute;
   inset-inline-start: var(--space-s);
-  bottom: var(--space-s);
+  top: var(--space-s);
 }
 .explorer__panels {
   grid-column: 7 / -1;

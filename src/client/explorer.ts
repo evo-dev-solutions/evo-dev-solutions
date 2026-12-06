@@ -1,4 +1,4 @@
-// Capability explorer: WAI-ARIA tabs (arrow keys, Home/End), emits 'evo:service' for the stage.
+// Capability explorer: WAI-ARIA tabs (arrow keys, Home/End); the selected capability's illustration is shown.
 export function tabs(root: HTMLElement) {
   const list = [...root.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
   const label = root.querySelector('[data-stage-label]');
@@ -10,8 +10,9 @@ export function tabs(root: HTMLElement) {
       document.getElementById(t.getAttribute('aria-controls')!)?.toggleAttribute('data-inactive', !on);
     }
     if (focus) tab.focus();
-    if (label) label.textContent = tab.querySelector('.explorer__name')?.textContent ?? '';
-    root.dispatchEvent(new CustomEvent('evo:service', { detail: tab.dataset.service }));
+    const n = list.indexOf(tab) + 1;
+    if (label) label.textContent = `FIG. ${String(n).padStart(2, '0')} — ${tab.querySelector('.explorer__name')?.textContent ?? ''}`;
+    root.querySelectorAll<HTMLElement>('[data-art]').forEach((a) => a.toggleAttribute('data-inactive', a.dataset.art !== tab.dataset.service));
     tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   };
   list.forEach((tab, i) => {

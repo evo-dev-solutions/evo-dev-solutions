@@ -1,5 +1,5 @@
-// Hero: a WebGL2 point cloud that assembles into screenshots of the live products.
-// Each particle is sampled from a real screenshot (brightness and edges weight the sampling and give depth),
+// Hero: a WebGL2 point cloud that draws, one after another, the platforms the studio builds for.
+// Each particle is a cell of a drawing (brightness and edges give it depth; empty cells become dust),
 // starts in a "lines of code" lattice, then flies from one product to the next. The pointer parts the cloud
 // and steers the camera. Quality adapts to the device; reduced motion renders one still frame.
 import { prefersReducedMotion } from './util';
@@ -115,10 +115,18 @@ function sampleImage(img: HTMLImageElement, grid: Grid, seed: number) {
     const x = i % gw;
     const y = (i / gw) | 0;
     const l = lum[i]!;
+    if (px[i * 4 + 3]! < 24) {
+      // Transparent pixel (the drawings have no background): a faint dust particle around the figure.
+      pos[k * 3] = (rand() - 0.5) * W * 1.5;
+      pos[k * 3 + 1] = (rand() - 0.5) * H * 1.5;
+      pos[k * 3 + 2] = (rand() - 0.5) * 0.9;
+      col[k * 3] = col[k * 3 + 1] = col[k * 3 + 2] = 0.06 + rand() * 0.08;
+      continue;
+    }
     const e = Math.min(1, (Math.abs(l - lum[Math.min(i + 1, n - 1)]!) + Math.abs(l - lum[Math.min(i + gw, n - 1)]!)) * 3);
     pos[k * 3] = ((x + 0.5) / gw - 0.5) * W;
     pos[k * 3 + 1] = (0.5 - (y + 0.5) / gh) * H;
-    pos[k * 3 + 2] = (l - 0.3) * 0.1 + e * 0.05 + (rand() - 0.5) * 0.004;
+    pos[k * 3 + 2] = (l - 0.3) * 0.12 + e * 0.05 + (rand() - 0.5) * 0.004;
     col[k * 3] = px[i * 4]! / 255;
     col[k * 3 + 1] = px[i * 4 + 1]! / 255;
     col[k * 3 + 2] = px[i * 4 + 2]! / 255;

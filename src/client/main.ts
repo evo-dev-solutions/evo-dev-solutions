@@ -149,9 +149,20 @@ function filters() {
   if (!group) return;
   const chips = qsa<HTMLButtonElement>('[data-filter]', group);
   const items = qsa<HTMLElement>('[data-kind]');
+  const list = qs<HTMLElement>('[data-cards]');
+  const more = qs<HTMLButtonElement>('[data-more-btn]');
+  const expand = () => {
+    list?.setAttribute('data-expanded', '');
+    more?.parentElement?.setAttribute('hidden', '');
+  };
+  more?.addEventListener('click', () => {
+    expand();
+    qsa<HTMLElement>('[data-more]')[0]?.querySelector('a')?.focus();
+  });
   chips.forEach((chip) =>
     chip.addEventListener('click', () => {
       const f = chip.dataset.filter!;
+      if (f !== 'all') expand();
       chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
       items.forEach((it) => {
         it.hidden = f !== 'all' && it.dataset.kind !== f;
@@ -265,6 +276,19 @@ function caseHue() {
   if (el) el.style.setProperty('--hue', el.dataset.hue!);
 }
 
+/* Illustrations animate only while on screen (CSS and SMIL are gated on [data-shown]). */
+function artHosts() {
+  const hosts = qsa<HTMLElement>('[data-art-host], [data-art-stage]');
+  if (!hosts.length) return;
+  const io = new IntersectionObserver(
+    (entries) => {
+      for (const e of entries) e.target.toggleAttribute('data-shown', e.isIntersecting);
+    },
+    { rootMargin: '0px 0px -10% 0px' },
+  );
+  hosts.forEach((h) => io.observe(h));
+}
+
 function lazy() {
   const heroEl = qs<HTMLElement>('[data-hero]');
   if (heroEl) {
@@ -276,7 +300,6 @@ function lazy() {
   const explorer = qs<HTMLElement>('[data-explorer]');
   if (explorer) {
     import('./explorer').then((m) => m.tabs(explorer));
-    onVisible(explorer, () => import('./stage').then((m) => m.mount(explorer)), '300px');
   }
   qsa<HTMLElement>('[data-experiment]').forEach((el) => onVisible(el, () => import('./lab').then((m) => m.prepare(el)), '400px'));
   const proc = qs<HTMLElement>('[data-process]');
@@ -293,6 +316,7 @@ langMenu();
 theme();
 heroTitle();
 reveal();
+artHosts();
 filters();
 indexPreview();
 tilt();
