@@ -6,7 +6,7 @@ export const dict: Dict = {
   dir: 'ltr',
   name: '简体中文',
   meta: {
-    title: 'Evo Dev Solutions — 以工程之力，成就非凡',
+    title: 'EvoDev Solutions — 让未来成为你的优势',
     description:
       '软件工作室，打造 Web 平台、iOS 与 Android 应用、Windows、macOS 和 Linux 桌面软件、AI 智能体与系统工具。应用已上架 App Store 和 Google Play，另有数十个开源项目。',
     workTitle: '案例研究',
@@ -26,12 +26,12 @@ export const dict: Dict = {
     close: '关闭',
     language: '语言',
     theme: '切换浅色与深色主题',
-    home: 'Evo Dev Solutions 首页',
+    home: 'EvoDev Solutions 首页',
   },
   langSuggest: { text: '本网站提供简体中文版本。', accept: '阅读中文版', dismiss: '关闭' },
   hero: {
     kicker: '软件工作室 · Web · 移动端 · 桌面 · AI',
-    title: '以工程之力，成就*非凡*。',
+    title: '让未来成为你的*优势*。',
     subtitle: '我们为全球有远大目标的企业设计并开发卓越的 Web 应用、移动体验与智能数字产品。',
     ctaPrimary: '开始项目',
     ctaSecondary: '浏览作品',
@@ -328,7 +328,7 @@ export const dict: Dict = {
   studio: {
     kicker: '工作室',
     title: '一个工作室，覆盖*所有*平台。',
-    intro: 'Evo Dev Solutions 为 Web、手机、桌面和服务器设计、开发并发布软件。策略、设计、工程与发布都在同一个团队完成，环节之间不会有任何损耗。',
+    intro: 'EvoDev Solutions 为 Web、手机、桌面和服务器设计、开发并发布软件。策略、设计、工程与发布都在同一个团队完成，环节之间不会有任何损耗。',
     partner: '我们以技术合作伙伴的身份工作：质疑需求简报，用通俗的语言解释取舍，并在上线后继续负责。欢迎全球客户，我们远程协作，使用英语或法语沟通。',
     principlesTitle: '我们的构建原则',
     principles: [
@@ -408,7 +408,7 @@ export const dict: Dict = {
     details: '还有什么需要我们了解的吗？',
     detailsPlaceholder: '链接、现有系统、限制条件、截止日期…',
     optional: '选填',
-    consent: '我同意 Evo Dev Solutions 保存这些信息以回复我的咨询。',
+    consent: '我同意 EvoDev Solutions 保存这些信息以回复我的咨询。',
     privacy: '通过 Netlify Forms 以 HTTPS 发送。仅用于回复你，绝不共享或出售。',
     back: '返回',
     next: '继续',
@@ -433,7 +433,7 @@ export const dict: Dict = {
     built: '本站就是它自己的案例研究：严格 TypeScript、手写 WebGL2、不用框架、零运行时依赖。',
     source: '阅读源代码',
     languages: '语言',
-    rights: 'Evo Dev Solutions。开源项目遵循各自的许可证。',
+    rights: 'EvoDev Solutions。开源项目遵循各自的许可证。',
     status: '开源产品',
   },
   thanks: {
