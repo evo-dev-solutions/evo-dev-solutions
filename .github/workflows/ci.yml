@@ -6,12 +6,20 @@ on:
 permissions:
   contents: read
 jobs:
-  site:
+  website:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm run build
-      - run: npm run check
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm test
+      - run: npm run build:portal
+      - run: node scripts/check.mjs dist
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e

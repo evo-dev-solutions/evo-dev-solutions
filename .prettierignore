@@ -1,0 +1,6 @@
+dist/
+site/
+.projects/
+.shots-tmp/
+package-lock.json
+src/content/generated/
