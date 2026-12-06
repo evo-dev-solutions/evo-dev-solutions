@@ -80,9 +80,10 @@
   {
     "slug": "git-universe",
     "name": "GitUniverse",
-    "status": "soon",
-    "en": "Learn Git through interactive visual experiments.",
-    "fr": "Apprendre Git par des expériences visuelles interactives."
+    "status": "live",
+    "en": "Learn Git by doing, on a commit graph you can see: commits, branches, merges, rebases and the reflog.",
+    "fr": "Apprendre Git en pratiquant, sur un graphe de commits visible : commits, branches, fusions, rebases et reflog.",
+    "repo": "evo-dev-solutions/git-universe"
   },
   {
     "slug": "sql-xray",
