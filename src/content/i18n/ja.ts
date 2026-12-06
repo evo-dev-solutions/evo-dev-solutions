@@ -30,7 +30,7 @@ export const dict: Dict = {
   langSuggest: { text: 'このサイトは日本語でご覧いただけます。', accept: '日本語で読む', dismiss: '閉じる' },
   hero: {
     kicker: 'ソフトウェアスタジオ · Web · モバイル · デスクトップ · AI',
-    title: '*非凡*を、エンジニアリングする。',
+    title: '*非凡*を、つくる。',
     subtitle: '世界中の意欲的な企業のために、卓越した Web アプリケーション、モバイル体験、インテリジェントなデジタルプロダクトを設計・開発します。',
     ctaPrimary: 'プロジェクトを相談する',
     ctaSecondary: '実績を見る',

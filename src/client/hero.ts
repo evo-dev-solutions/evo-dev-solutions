@@ -345,6 +345,7 @@ export async function mount(hero: HTMLElement) {
   let h = 1;
   let dpr = 1;
   let wide = true;
+  const rtl = document.documentElement.dir === 'rtl';
   const resize = () => {
     const r = canvas.getBoundingClientRect();
     dpr = Math.min(window.devicePixelRatio || 1, small ? 1.5 : 1.75);
@@ -427,7 +428,9 @@ export async function mount(hero: HTMLElement) {
     const view = translate(0, 0, -(wide ? DIST_WIDE : DIST_TALL));
     const pv = multiply(proj, view);
     const autoYaw = reduced ? 0 : Math.sin(t * 0.11) * 0.06;
-    const model = multiply(translate(wide ? 0.6 : 0, wide ? 0.06 : 0.42, 0), multiply(rotY(-0.3 + yaw + autoYaw), rotX(0.06 + pitch)));
+    // Right-to-left pages read from the right, so the product moves to the left and turns the other way.
+    const side = rtl ? -1 : 1;
+    const model = multiply(translate(wide ? 0.6 * side : 0, wide ? 0.06 : 0.42, 0), multiply(rotY(-0.3 * side + yaw + autoYaw), rotX(0.06 + pitch)));
     gl.uniformMatrix4fv(u.pv, false, pv);
     gl.uniformMatrix4fv(u.model, false, model);
     gl.uniform1f(u.mix, mix);
@@ -446,11 +449,13 @@ export async function mount(hero: HTMLElement) {
 
     // The figure label follows the top-left corner of the product, in screen space.
     if (figure && wide) {
-      const [sx, sy] = project(multiply(pv, model), [-W / 2, H / 2, 0]);
+      // In right-to-left pages the label hangs from the top-right corner instead (its rule is on that side).
+      const [sx, sy] = project(multiply(pv, model), [(rtl ? 1 : -1) * (W / 2), H / 2, 0]);
       const x = ((sx + 1) / 2) * w;
       const y = ((1 - sy) / 2) * h;
       // Kept clear of the header and inside the hero, whatever the camera does.
-      figure.style.setProperty('--fx', `${Math.round(Math.min(Math.max(x, w * 0.5), w - 260))}px`);
+      const fx = rtl ? Math.min(Math.max(x, 284), w * 0.5) - figure.offsetWidth : Math.min(Math.max(x, w * 0.5), w - 260);
+      figure.style.setProperty('--fx', `${Math.round(fx)}px`);
       figure.style.setProperty('--fy', `${Math.round(Math.min(Math.max(y - 64, 112), h - 180))}px`);
     }
   };

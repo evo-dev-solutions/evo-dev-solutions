@@ -158,3 +158,8 @@ strong {
 [dir='rtl'] .pager .icon {
   transform: scaleX(-1);
 }
+
+/* Japanese has no spaces: break headings between phrases, not inside words (where the browser supports it). */
+:root[data-locale='ja'] :is(h1, h2, h3, h4) {
+  word-break: auto-phrase;
+}

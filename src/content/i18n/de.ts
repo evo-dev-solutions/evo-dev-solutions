@@ -30,7 +30,7 @@ export const dict: Dict = {
   langSuggest: { text: 'Diese Website ist auf Deutsch verfügbar.', accept: 'Auf Deutsch lesen', dismiss: 'Schließen' },
   hero: {
     kicker: 'Softwarestudio · Web · Mobile · Desktop · KI',
-    title: 'Das *Außergewöhnliche*, präzise entwickelt.',
+    title: 'Wir entwickeln das *Außergewöhnliche*.',
     subtitle:
       'Wir konzipieren und entwickeln herausragende Webanwendungen, mobile Erlebnisse und intelligente digitale Produkte für ambitionierte Unternehmen weltweit.',
     ctaPrimary: 'Projekt starten',

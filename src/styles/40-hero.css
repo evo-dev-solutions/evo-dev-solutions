@@ -120,10 +120,13 @@
   letter-spacing: -0.03em;
   padding-inline-end: 0.04em;
 }
+/* CJK glyphs are square and wrap anywhere: a narrower measure keeps the title clear of the 3D figure. */
 :root[data-locale='ja'] .hero__title,
 :root[data-locale='zh'] .hero__title {
-  max-width: 14em;
-  font-size: clamp(2.6rem, 1rem + 6.2vw, 7.5rem);
+  max-width: 7em;
+  font-size: clamp(2.4rem, 1rem + 4.6vw, 6rem);
+  line-height: 1.12;
+  word-break: auto-phrase;
 }
 :root[data-locale='de'] .hero__title {
   max-width: 14ch;

@@ -5,6 +5,8 @@
   width: 100%;
   height: auto;
   overflow: visible;
+  /* Drawings are laid out left to right in every language: labels, numbers and URLs keep their anchors. */
+  direction: ltr;
   --art-line: var(--line-2);
   --art-strong: color-mix(in srgb, var(--ink) 55%, transparent);
   --art-mute: color-mix(in srgb, var(--ink) 16%, transparent);
