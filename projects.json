@@ -96,16 +96,18 @@
   {
     "slug": "trafficlab",
     "name": "TrafficLab",
-    "status": "soon",
-    "en": "Build cities and simulate intelligent traffic systems.",
-    "fr": "Construire des villes et simuler des systèmes de trafic intelligents."
+    "status": "live",
+    "en": "Build a city and compare traffic-light strategies: fixed timers against queue-adaptive lights, measured in waiting time and throughput.",
+    "fr": "Construis une ville et compare des stratégies de feux : minuteries fixes contre feux adaptatifs à la file, mesurés en attente et en débit.",
+    "repo": "evo-dev-solutions/trafficlab"
   },
   {
     "slug": "web-xray",
     "name": "Web X-Ray",
-    "status": "soon",
-    "en": "Explore the internal structure and performance of websites.",
-    "fr": "Explorer la structure interne et la performance des sites web."
+    "status": "live",
+    "en": "Paste a web page and see its structure, heading outline and the hints that matter: blocking scripts, missing alt text, unlabeled inputs.",
+    "fr": "Colle une page web et vois sa structure, son plan et les points qui comptent : scripts bloquants, alt manquants, champs sans libellé.",
+    "repo": "evo-dev-solutions/web-xray"
   },
   {
     "slug": "algoverse",
