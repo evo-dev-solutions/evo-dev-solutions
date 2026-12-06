@@ -69,6 +69,8 @@ for (const page of pages) {
     if (!/\salt="/.test(m[1])) fail(page, `img without alt: ${m[1].slice(0, 60)}`);
     if (!/\swidth="\d+"/.test(m[1]) || !/\sheight="\d+"/.test(m[1])) fail(page, `img without width/height: ${m[1].slice(0, 60)}`);
   }
+  const og = html.match(/<meta property="og:image" content="https?:\/\/[^/]+(\/[^"]+)"/)?.[1];
+  if (og && !resolves(og)) fail(page, `missing og:image ${og}`);
   for (const m of html.matchAll(/\s(?:href|src)="(\/[^"]*)"/g)) if (!resolves(m[1])) fail(page, `broken link ${m[1]}`);
   for (const m of html.matchAll(/<a\b[^>]*target="_blank"[^>]*>/g))
     if (!/rel="[^"]*noopener/.test(m[0])) fail(page, `target=_blank without rel=noopener: ${m[0].slice(0, 80)}`);
