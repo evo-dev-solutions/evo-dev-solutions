@@ -112,8 +112,9 @@
   {
     "slug": "algoverse",
     "name": "AlgoVerse",
-    "status": "soon",
-    "en": "Bring computer science algorithms to life.",
-    "fr": "Donner vie aux algorithmes de l'informatique."
+    "status": "live",
+    "en": "Watch six sorts, two searches and three graph searches step by step, forwards and backwards, with an explanation at every step.",
+    "fr": "Regarde six tris, deux recherches et trois parcours de graphe pas à pas, en avant comme en arrière, avec une explication à chaque étape.",
+    "repo": "evo-dev-solutions/algoverse"
   }
 ]

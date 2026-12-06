@@ -33,7 +33,7 @@ Fifteen open-source web experiences that make complex systems visible, all under
 | 12 | [SQL X-Ray](https://github.com/evo-dev-solutions/sql-xray)               | ✅ Live            | [/sql-xray/](https://evo-dev-solutions.netlify.app/sql-xray/)                 |
 | 13 | [TrafficLab](https://github.com/evo-dev-solutions/trafficlab)            | ✅ Live            | [/trafficlab/](https://evo-dev-solutions.netlify.app/trafficlab/)             |
 | 14 | [Web X-Ray](https://github.com/evo-dev-solutions/web-xray)               | ✅ Live            | [/web-xray/](https://evo-dev-solutions.netlify.app/web-xray/)                 |
-| 15 | AlgoVerse                                                                | 🛠 In the workshop | —                                                                             |
+| 15 | [AlgoVerse](https://github.com/evo-dev-solutions/algoverse)              | ✅ Live            | [/algoverse/](https://evo-dev-solutions.netlify.app/algoverse/)               |
 
 Every demo opens in English and switches to French in one click (`?lang=fr`); the choice is shared across the portal and all projects.
 
