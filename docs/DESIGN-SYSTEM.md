@@ -1,36 +1,35 @@
 # Design system
 
-Design rules behind the Evo Dev Solutions website. All tokens live in [`src/styles/01-tokens.css`](../src/styles/01-tokens.css); components read tokens and never raw values.
+Design rules behind the EvoDev Solutions website. All tokens live in [`src/styles/01-tokens.css`](../src/styles/01-tokens.css); components read tokens and never raw values.
 
 ## Idea
 
-An engineering drawing that comes alive. Graphite paper, hairline grids, figure numbers ("FIG. 01"), mono labels, and one luminous signal colour for whatever is live, selected or moving. In the light theme the same drawing is printed on drafting paper.
+The brand charter ([CHARTE-GRAPHIQUE.md](CHARTE-GRAPHIQUE.md)) is the source: the logo's ink `#222931` and blue `#36618D` on white, Montserrat, and the slogan "L'avenir à votre avantage". This page describes how the site applies it. One accent colour (the logo blue) marks what matters: a headline's key word, links, the main action, the active item.
 
 ## Colour
 
-| Token                        | Dark (default)                | Light                         | Use                                        |
-| ---------------------------- | ----------------------------- | ----------------------------- | ------------------------------------------ |
-| `--bg` / `--bg-2` / `--bg-3` | `#0b0c0e` `#111215` `#18191d` | `#f3f1ea` `#ebe8df` `#e2ded3` | page, raised surfaces, wells               |
-| `--ink`                      | `#edebe6`                     | `#121316`                     | headings and body                          |
-| `--ink-2`, `--ink-3`         | `#a8a7a1` `#8b8a85`           | `#4a4a47` `#62615c`           | secondary text, labels (all ≥ 4.5:1 on bg) |
-| `--line`, `--line-2`         | ink at 10% / 20%              | ink at 12% / 24%              | hairlines, borders, grid                   |
-| `--signal`                   | `#7cf0d2`                     | `#0a7864`                     | the one accent: live, selected, focus, CTA |
-| `--on-signal`                | `#052019`                     | `#ffffff`                     | text on signal fills                       |
-| `--warm`, `--danger`         | `#ffb86b` `#ff8f80`           | `#9a5200` `#b3261e`           | rare: warnings and form errors             |
+| Token                        | Light (logo setting)          | Dark                          | Use                                  |
+| ---------------------------- | ----------------------------- | ----------------------------- | ------------------------------------ |
+| `--bg` / `--bg-2` / `--bg-3` | `#ffffff` `#f5f7f9` `#ebeff3` | `#1a2028` `#222931` `#2a323c` | page, raised surfaces, wells         |
+| `--ink`                      | `#222931`                     | `#f5f7f9`                     | headings and body                    |
+| `--ink-2`, `--ink-3`         | `#4a5360` `#5c6571`           | `#c9ced4` `#a3abb5`           | secondary text, labels (all ≥ 4.5:1) |
+| `--signal`                   | `#36618d`                     | `#8fb0d6` (Blue 300)          | accent text, focus, logo D           |
+| `--brand-blue`               | `#36618d`                     | `#36618d`                     | primary button fill, with white text |
+| `--warm`, `--danger`         | `#9a5200` `#b3261e`           | `#f2b46b` `#ff9a8c`           | rare: warnings and form errors       |
 
 Rules:
 
-- One accent. If two things compete for `--signal`, one of them is wrong.
-- Every text pair meets WCAG AA. Lighthouse accessibility is 100 on the home and case pages in both directions.
-- The theme follows the system until the visitor chooses. The choice is stored and applied before first paint (`theme.ts`, a tiny blocking script), so there's no flash.
+- The logo blue on ink is 2.27:1. On dark surfaces, accent text uses Blue 300 instead, and filled buttons keep the logo blue with white text.
+- `tests/unit/brand.test.ts` checks that the logo colours are exact and that every text pair meets WCAG AA in both themes.
+- The theme follows the system until the visitor chooses. The choice is stored and applied before first paint (`theme.ts`), so there's no flash.
 
 ## Typography
 
-- **Hanken Grotesk** (sans) for everything readable. **Instrument Serif italic** for one emphasised word per headline (`*word*` in the copy becomes `<em>`). **JetBrains Mono** for labels, figures and code.
-- Arabic falls back to **IBM Plex Sans Arabic** (self-hosted). Japanese and Chinese use the system CJK fonts (PingFang, Hiragino, Noto Sans CJK, YaHei) rather than multi-megabyte web fonts.
-- Fluid type scale: `--step--2` … `--step-4`, plus `--step-hero`. All values are `clamp()`, so there are no breakpoint jumps.
-- Display headings: tight leading (`0.94`) and negative tracking (`-0.045em`). Mono labels: uppercase, `+0.14em` tracking.
-- CJK headlines get a narrower measure and `word-break: auto-phrase`, so lines break between phrases, not inside words.
+- **Montserrat** (the logo's typeface, variable 100–900) for all text: headings 700, body 400, interface 500–600. **JetBrains Mono** for labels, figures and code.
+- Emphasis follows the logo: the key word of a headline (`*word*` in the copy) keeps the same face and weight, in the accent blue, like "Solutions".
+- Arabic uses **IBM Plex Sans Arabic** (self-hosted). Japanese and Chinese use the system CJK fonts rather than multi-megabyte web fonts.
+- Fluid type scale `--step--2` … `--step-4` plus `--step-hero`, all `clamp()`. Display: leading `1.02`, tracking `-0.03em`. Mono labels: uppercase, `+0.14em` tracking.
+- CJK headlines get a narrower measure and `word-break: auto-phrase`.
 
 ## Space, grid and shape
 
@@ -61,6 +60,10 @@ Rules:
 - **Explorer** (capabilities): WAI-ARIA tabs (arrow keys, Home/End). Vertical on desktop, horizontal scroller on phones.
 - **Inquiry:** a five-step form with a progress rail, per-step validation and errors linked with `aria-describedby`. It also works without JavaScript as one long form.
 
+## Logo
+
+The header shows the ED monogram (inline SVG, `src/site/icons.ts`) with the name set in live Montserrat: "EvoDev" in ink, "Solutions" in the accent. The footer shows the full lockup, with the slogan in the page's language between two blue rules. Logo files live in `src/public/brand/`.
+
 ## Hero
 
-WebGL2 particles in a halftone treatment. They assemble into the glyph of each capability, while the figure label tracks the product's corner on screen. The scene halves its particle count if the first frames are slow, caps the pixel ratio on phones, and pauses off screen or in a background tab. It falls back to a drawn still without WebGL2 or with a software GPU.
+The slogan is the headline. WebGL2 particles in a halftone treatment, in ink and blue. They assemble into the glyph of each capability, while the figure label tracks the product's corner on screen. The scene halves its particle count if the first frames are slow, caps the pixel ratio on phones, and pauses off screen or in a background tab. It falls back to a drawn still without WebGL2 or with a software GPU.
