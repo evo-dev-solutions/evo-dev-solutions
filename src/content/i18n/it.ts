@@ -102,7 +102,8 @@ export const dict: Dict = {
       rift: 'Container Linux leggeri su macOS: un solo binario, nessun demone, niente Docker Desktop.',
       noos: 'Un sistema operativo in puro Assembly: bootloader, paginazione, file system, task preemptive e modalità utente.',
       lightclaw: 'Missioni a misura di telefono per agenti di codice locali: approva il piano, poi esamina test, patch e ricevute.',
-      freecomputeruse: 'Un agente per il browser che impara un compito una volta, lo ripete in locale senza chiamate al modello e chiede prima di inviare.',
+      freecomputeruse:
+        'Un agente per il browser che impara un compito una volta, lo ripete in locale senza chiamate al modello e chiede prima di inviare.',
       term_mcp_deepseek: 'Controllo del terminale per agenti di IA via MCP, con approvazione preventiva, analisi dei rischi e ricevute firmate.',
       ragify: 'Un’applicazione di chat che risponde solo a partire dai tuoi documenti, e lo dice quando la risposta non c’è.',
       'web-task-agent': 'Ricerca web basata su prove che trasforma domande confuse in pacchetti decisionali riprendibili.',
@@ -128,8 +129,10 @@ export const dict: Dict = {
     featured: {
       'pdf-editor':
         'Un prodotto, ogni schermo: lo stesso kit PDF offline su iPhone, iPad, Mac e Android, più un editor desktop nativo e una riga di comando.',
-      mobarust: 'Prestazioni native per gli amministratori di sistema: sessioni, trasferimento file e tunnel in un’unica app per Windows, macOS e Linux.',
-      'english-dictation': '5.001 frasi registrate che funzionano senza connessione, su iOS e Android, con riconoscimento della scrittura a mano per le risposte.',
+      mobarust:
+        'Prestazioni native per gli amministratori di sistema: sessioni, trasferimento file e tunnel in un’unica app per Windows, macOS e Linux.',
+      'english-dictation':
+        '5.001 frasi registrate che funzionano senza connessione, su iOS e Android, con riconoscimento della scrittura a mano per le risposte.',
       lightclaw: 'Agenti di codice supervisionabili dal telefono: ogni missione termina con test, una patch e una ricevuta verificabile.',
     },
   },
@@ -189,7 +192,8 @@ export const dict: Dict = {
   services: {
     kicker: 'Competenze',
     title: 'Se gira su uno schermo, *lo costruiamo*.',
-    intro: 'Otto aree di competenza, un solo standard di ingegneria. Scegli un’area per vedere cosa comprende e i lavori consegnati che lo dimostrano.',
+    intro:
+      'Otto aree di competenza, un solo standard di ingegneria. Scegli un’area per vedere cosa comprende e i lavori consegnati che lo dimostrano.',
     proof: 'Consegnato',
     proofNone: 'Disponibile su richiesta.',
     learnMore: 'Scopri di più su questa competenza',
@@ -252,7 +256,11 @@ export const dict: Dict = {
           'Integriamo l’IA dove aiuta in modo misurabile: scrivere, classificare, estrarre, assistere. I piani vengono approvati prima dell’esecuzione e ogni azione lascia una traccia verificabile.',
           'I costi hanno un tetto, le chiavi restano sul server, le risposte si basano sui tuoi dati e ogni funzione ha un’alternativa quando il modello sbaglia o non è disponibile.',
         ],
-        outcomes: ['Casi d’uso ordinati per valore e rischio', 'Passaggi di approvazione e audit trail integrati', 'Qualità delle risposte valutata prima del lancio'],
+        outcomes: [
+          'Casi d’uso ordinati per valore e rischio',
+          'Passaggi di approvazione e audit trail integrati',
+          'Qualità delle risposte valutata prima del lancio',
+        ],
       },
       cloud: {
         title: 'Backend, cloud e DevOps',
@@ -262,17 +270,30 @@ export const dict: Dict = {
           'Progettiamo API attorno al tuo dominio, modelliamo esplicitamente i guasti (timeout, tentativi, code) e testiamo i comportamenti che contano, non solo il caso ideale.',
           'Ogni rilascio dovrebbe essere noioso: automatico, ripetibile e reversibile, con ambienti di anteprima e monitoraggio dal primo giorno.',
         ],
-        outcomes: ['API documentate e versionate', 'Pipeline automatiche di build, test e rilascio', 'Un piano di migrazione che non ferma mai l’attività'],
+        outcomes: [
+          'API documentate e versionate',
+          'Pipeline automatiche di build, test e rilascio',
+          'Un piano di migrazione che non ferma mai l’attività',
+        ],
       },
       systems: {
         title: 'Sistemi e prestazioni',
         lead: 'Ingegneria a basso livello quando conta: runtime, emulatori, container, compilatori e codice che deve essere veloce.',
-        list: ['Ingegneria in Rust e Zig', 'Runtime, emulazione e virtualizzazione', 'Ottimizzazione delle prestazioni', 'Lavoro a livello di sistema operativo'],
+        list: [
+          'Ingegneria in Rust e Zig',
+          'Runtime, emulazione e virtualizzazione',
+          'Ottimizzazione delle prestazioni',
+          'Lavoro a livello di sistema operativo',
+        ],
         body: [
           'Abbiamo scritto traduttori binari, un runtime Android, un motore di container e un sistema operativo in Assembly. Quella profondità si vede nei prodotti di tutti i giorni come velocità e affidabilità.',
           'Quando un prodotto è lento, prima misuriamo, poi risolviamo il vero collo di bottiglia, fino al layout della memoria e alle chiamate di sistema se serve.',
         ],
-        outcomes: ['Profilazione prima di qualsiasi riscrittura', 'Moduli nativi dove ripagano', 'Miglioramenti di prestazioni misurati e riproducibili'],
+        outcomes: [
+          'Profilazione prima di qualsiasi riscrittura',
+          'Moduli nativi dove ripagano',
+          'Miglioramenti di prestazioni misurati e riproducibili',
+        ],
       },
       automation: {
         title: 'Strumenti per sviluppatori e automazione',
@@ -282,7 +303,11 @@ export const dict: Dict = {
           'Un buono strumento spiega cosa farà prima di farlo e lascia prove dopo. I nostri mostrano in anteprima il piano, verificano il risultato e conservano una ricevuta.',
           'Automatizziamo il lavoro che il tuo team ripete ogni settimana: report, documenti, elaborazione dei media, rilasci, controlli.',
         ],
-        outcomes: ['Ore di lavoro manuale sostituite da un comando', 'Risultati verificabili, non script silenziosi', 'Strumenti che il tuo team può eseguire ed estendere'],
+        outcomes: [
+          'Ore di lavoro manuale sostituite da un comando',
+          'Risultati verificabili, non script silenziosi',
+          'Strumenti che il tuo team può eseguire ed estendere',
+        ],
       },
       design: {
         title: 'Product design e 3D',
@@ -500,7 +525,11 @@ export const dict: Dict = {
     text: 'Grazie. Riceverai una risposta personale dallo studio, non una sequenza automatica.',
     home: 'Torna alla home',
   },
-  notFound: { title: 'Questa pagina non esiste.', text: 'Il link potrebbe essere vecchio, o la pagina potrebbe essere stata spostata.', home: 'Torna alla home' },
+  notFound: {
+    title: 'Questa pagina non esiste.',
+    text: 'Il link potrebbe essere vecchio, o la pagina potrebbe essere stata spostata.',
+    home: 'Torna alla home',
+  },
 };
 
 export const projects: Record<string, ProjectCopy> = {
@@ -559,7 +588,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   agentoffice: {
     summary: 'Un’azienda di software gestita da agenti: pianificazione, kanban, revisioni, test e rilasci in un ufficio virtuale dal vivo.',
-    problem: 'Come un team software rilascia davvero, dalla pianificazione alla revisione, ai test e al rilascio, è difficile da immaginare guardando un backlog.',
+    problem:
+      'Come un team software rilascia davvero, dalla pianificazione alla revisione, ai test e al rilascio, è difficile da immaginare guardando un backlog.',
     approach:
       'Un motore a tick con seed avanza di un minuto simulato alla volta mentre cinque ruoli pianificano, sviluppano, revisionano, testano e rilasciano in un ufficio virtuale.',
     features: [
@@ -594,7 +624,8 @@ export const projects: Record<string, ProjectCopy> = {
   'computer-inside': {
     summary: 'Guarda dentro un processore: assembla, esegui passo passo e riavvolgi una CPU a 8 bit inventata, poi risolvi le sfide.',
     problem: 'I processori si spiegano con schemi a blocchi. Fetch, decodifica ed esecuzione restano astratti finché non puoi percorrerli da solo.',
-    approach: 'Un processore a 8 bit inventato con un proprio set di istruzioni, un assembler a due passate e un debugger che annulla esattamente qualsiasi istruzione.',
+    approach:
+      'Un processore a 8 bit inventato con un proprio set di istruzioni, un assembler a due passate e un debugger che annulla esattamente qualsiasi istruzione.',
     features: [
       'Assembla programmi con etichette, commenti e direttive',
       'Avanza passo passo tra fetch, decodifica ed esecuzione, con registri, flag e memoria',
@@ -609,7 +640,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   'earth-timeline': {
     summary: 'Dodicimila anni di storia umana su un globo che puoi ruotare: muoviti nel tempo e guarda gli eventi accendersi dove sono accaduti.',
-    problem: 'La storia viene spesso insegnata come elenchi di date, senza un’idea di dove e quando gli eventi siano accaduti gli uni rispetto agli altri.',
+    problem:
+      'La storia viene spesso insegnata come elenchi di date, senza un’idea di dove e quando gli eventi siano accaduti gli uni rispetto agli altri.',
     approach:
       'Quarantotto eventi bilingui su un globo ortografico disegnato su canvas, con una scala temporale che dà più spazio ai secoli recenti che al passato remoto.',
     features: [
@@ -625,9 +657,11 @@ export const projects: Record<string, ProjectCopy> = {
     architecture: ['Dataset di eventi', 'Scala temporale', 'Proiezione', 'Globo su canvas', 'Stato nell’URL'],
   },
   'physics-universe': {
-    summary: 'Un laboratorio di fisica nel browser: lancia un proiettile, fai oscillare un pendolo, fai rimbalzare una molla e confronta con le formule.',
+    summary:
+      'Un laboratorio di fisica nel browser: lancia un proiettile, fai oscillare un pendolo, fai rimbalzare una molla e confronta con le formule.',
     problem: 'Le formule della fisica si imparano sulla carta e raramente vengono confrontate con ciò che fa davvero una simulazione.',
-    approach: 'Quattro esperimenti integrati con un metodo di Runge–Kutta del quarto ordine, misurati dal vivo e confrontati con le formule dei libri.',
+    approach:
+      'Quattro esperimenti integrati con un metodo di Runge–Kutta del quarto ordine, misurati dal vivo e confrontati con le formule dei libri.',
     features: [
       'Proiettile, pendolo, molla e urti',
       'Regola velocità, angolo, gravità e attrito dell’aria',
@@ -656,7 +690,8 @@ export const projects: Record<string, ProjectCopy> = {
   'sql-xray': {
     summary: 'Capisci cosa fa un database con la tua query: token, piano, ricerche tramite indice e righe lette a ogni passo.',
     problem: 'Gli sviluppatori scrivono query senza vedere cosa ne fa il database, così indici e piani sembrano magia.',
-    approach: 'Un piccolo motore didattico con un tokenizer, un parser, un planner e un executor che conta le righe in entrata e in uscita da ogni fase.',
+    approach:
+      'Un piccolo motore didattico con un tokenizer, un parser, un planner e un executor che conta le righe in entrata e in uscita da ogni fase.',
     features: [
       'Token, piano e fasi per ogni query',
       'Attiva un indice e confronta le righe lette',
@@ -672,19 +707,25 @@ export const projects: Record<string, ProjectCopy> = {
   trafficlab: {
     summary: 'Costruisci una città e confronta strategie semaforiche: timer fissi contro semafori adattivi, misurati in tempo di attesa e flusso.',
     problem: 'Se i semafori adattivi battano i timer fissi di solito si discute, non si misura.',
-    approach: 'Una simulazione con seed di una città a griglia in cui le auto prendono il percorso più breve, e due strategie semaforiche confrontate sulla stessa domanda.',
+    approach:
+      'Una simulazione con seed di una città a griglia in cui le auto prendono il percorso più breve, e due strategie semaforiche confrontate sulla stessa domanda.',
     features: [
       'Avvia, avanza passo passo e ripristina la città',
       'Timer fissi o semafori adattivi alle code',
       'Domanda da tranquilla a intensa',
       'Entrambe le strategie confrontate su 1.500 passi',
     ],
-    challenges: ['Confronti equi: la stessa domanda con seed per entrambe le strategie', 'Passi di simulazione puri, testati indipendentemente dal disegno'],
+    challenges: [
+      'Confronti equi: la stessa domanda con seed per entrambe le strategie',
+      'Passi di simulazione puri, testati indipendentemente dal disegno',
+    ],
     architecture: ['Griglia e domanda', 'Percorsi minimi', 'Strategia semaforica', 'Passo di simulazione', 'Misurazioni'],
   },
   'web-xray': {
-    summary: 'Incolla una pagina web e vedi la sua struttura, lo schema dei titoli e i suggerimenti che contano: script bloccanti, testi alternativi mancanti, campi senza etichetta.',
-    problem: 'I problemi di qualità di una pagina, come script bloccanti, livelli di titolo saltati e campi senza etichetta, si nascondono nel codice sorgente.',
+    summary:
+      'Incolla una pagina web e vedi la sua struttura, lo schema dei titoli e i suggerimenti che contano: script bloccanti, testi alternativi mancanti, campi senza etichetta.',
+    problem:
+      'I problemi di qualità di una pagina, come script bloccanti, livelli di titolo saltati e campi senza etichetta, si nascondono nel codice sorgente.',
     approach: 'Funzioni di analisi pure su qualsiasi documento, analizzato con DOMParser, così nulla viene eseguito e nulla lascia il browser.',
     features: [
       'Struttura: elementi, profondità, immagini, script, moduli e dimensione',
@@ -692,7 +733,10 @@ export const projects: Record<string, ProjectCopy> = {
       'Suggerimenti ordinati per importanza',
       'Due pagine di esempio da cui partire',
     ],
-    challenges: ['Analizzare HTML non affidabile in sicurezza: niente script, niente rete', 'Trasformare un report grezzo in consigli ordinati e utili'],
+    challenges: [
+      'Analizzare HTML non affidabile in sicurezza: niente script, niente rete',
+      'Trasformare un report grezzo in consigli ordinati e utili',
+    ],
     architecture: ['HTML incollato', 'DOMParser', 'Analisi', 'Suggerimenti', 'Report'],
   },
   algoverse: {
@@ -705,7 +749,10 @@ export const projects: Record<string, ProjectCopy> = {
       'Riproduci, metti in pausa e avanza o torna indietro a tre velocità',
       'Dataset con seed riproducibili',
     ],
-    challenges: ['Registrare tracce perché la riproduzione possa tornare indietro esattamente', 'Un unico ciclo di ricerca condiviso da tre algoritmi sui grafi'],
+    challenges: [
+      'Registrare tracce perché la riproduzione possa tornare indietro esattamente',
+      'Un unico ciclo di ricerca condiviso da tre algoritmi sui grafi',
+    ],
     architecture: ['Dati con seed', 'Algoritmo', 'Traccia di istantanee', 'Riproduzione', 'Spiegazione'],
   },
 };

@@ -82,7 +82,8 @@ export const dict: Dict = {
     showAll: 'Alle {n} Projekte anzeigen',
     items: {
       'english-dictation': 'Hör- und Rechtschreibtraining: 934 Offline-Lektionen, getippte oder handgeschriebene Antworten, sofortige Korrektur.',
-      'pdf-editor': 'PDFs bearbeiten, signieren, zusammenführen, teilen, komprimieren und scannen, komplett auf dem Gerät. Dateien verlassen nie das Telefon.',
+      'pdf-editor':
+        'PDFs bearbeiten, signieren, zusammenführen, teilen, komprimieren und scannen, komplett auf dem Gerät. Dateien verlassen nie das Telefon.',
       'nano-cv': 'Ein Offline-Lebenslaufeditor mit 50 Vorlagen, 46 Sprachen, Live-Vorschau und PDF-Export.',
       dictado: 'Spanische Diktate offline: zuhören, schreiben und jeden Fehler prüfen.',
       lexicon: 'Wortdiktate in sechs Sprachen, mit Rechtschreib-Feedback und verteilter Wiederholung.',
@@ -128,8 +129,10 @@ export const dict: Dict = {
     featured: {
       'pdf-editor':
         'Ein Produkt, jeder Bildschirm: dasselbe Offline-PDF-Toolkit auf iPhone, iPad, Mac und Android, dazu ein nativer Desktop-Editor und eine Kommandozeile.',
-      mobarust: 'Native Leistung für Systemadministratoren: Sitzungen, Dateiübertragung und Tunnel in einer Desktop-App für Windows, macOS und Linux.',
-      'english-dictation': '5.001 aufgenommene Sätze, die ohne Verbindung funktionieren, auf iOS und Android, mit Handschrifterkennung für Antworten.',
+      mobarust:
+        'Native Leistung für Systemadministratoren: Sitzungen, Dateiübertragung und Tunnel in einer Desktop-App für Windows, macOS und Linux.',
+      'english-dictation':
+        '5.001 aufgenommene Sätze, die ohne Verbindung funktionieren, auf iOS und Android, mit Handschrifterkennung für Antworten.',
       lightclaw: 'Coding-Agenten, die Sie vom Smartphone aus beaufsichtigen: Jede Mission endet mit Tests, einem Patch und einem prüfbaren Beleg.',
     },
   },
@@ -189,7 +192,8 @@ export const dict: Dict = {
   services: {
     kicker: 'Leistungen',
     title: 'Läuft es auf einem Bildschirm, *bauen wir es*.',
-    intro: 'Acht Leistungsbereiche, ein technischer Anspruch. Wählen Sie einen Bereich, um zu sehen, was er umfasst und welche gelieferten Arbeiten das belegen.',
+    intro:
+      'Acht Leistungsbereiche, ein technischer Anspruch. Wählen Sie einen Bereich, um zu sehen, was er umfasst und welche gelieferten Arbeiten das belegen.',
     proof: 'Geliefert',
     proofNone: 'Auf Anfrage verfügbar.',
     learnMore: 'Mehr zu dieser Leistung',
@@ -228,7 +232,12 @@ export const dict: Dict = {
       desktop: {
         title: 'Desktop-Software',
         lead: 'Native Desktop-Anwendungen für Windows, macOS und Linux: schnell gestartet, sparsam im Speicher, sicher im Umgang mit lokalen Dateien.',
-        list: ['Plattformübergreifende Desktop-Apps', 'Native Leistung mit Rust', 'Lokale und Offline-Werkzeuge', 'Installer und automatische Updates'],
+        list: [
+          'Plattformübergreifende Desktop-Apps',
+          'Native Leistung mit Rust',
+          'Lokale und Offline-Werkzeuge',
+          'Installer und automatische Updates',
+        ],
         body: [
           'Wir bauen Desktop-Software mit Rust und modernen Toolkits wie Tauri und egui: kleine Installer, sofortiger Start und ein Bruchteil des Speichers einer typischen Electron-App.',
           'Dateien bleiben auf dem Rechner, sofern der Nutzer nichts anderes entscheidet, mit ausdrücklichen Berechtigungen für alles, was das Netzwerk berührt.',
@@ -252,7 +261,11 @@ export const dict: Dict = {
           'Wir setzen KI dort ein, wo sie messbar hilft: Entwerfen, Klassifizieren, Extrahieren, Unterstützen. Pläne werden vor der Ausführung freigegeben, und jede Aktion hinterlässt einen prüfbaren Nachweis.',
           'Kosten sind gedeckelt, Schlüssel bleiben auf dem Server, Antworten stützen sich auf Ihre Daten, und jede Funktion hat einen Plan B, wenn das Modell falsch liegt oder nicht erreichbar ist.',
         ],
-        outcomes: ['Anwendungsfälle nach Nutzen und Risiko geordnet', 'Freigabeschritte und Audit-Trails eingebaut', 'Ausgabequalität vor dem Start bewertet'],
+        outcomes: [
+          'Anwendungsfälle nach Nutzen und Risiko geordnet',
+          'Freigabeschritte und Audit-Trails eingebaut',
+          'Ausgabequalität vor dem Start bewertet',
+        ],
       },
       cloud: {
         title: 'Backend, Cloud & DevOps',
@@ -262,7 +275,11 @@ export const dict: Dict = {
           'Wir entwerfen APIs entlang Ihrer Fachdomäne, modellieren Fehler ausdrücklich (Timeouts, Wiederholungen, Warteschlangen) und testen das Verhalten, auf das es ankommt, nicht nur den Idealfall.',
           'Jedes Deployment sollte langweilig sein: automatisiert, wiederholbar und umkehrbar, mit Vorschau-Umgebungen und Monitoring ab dem ersten Tag.',
         ],
-        outcomes: ['Dokumentierte, versionierte APIs', 'Automatisierte Build-, Test- und Deployment-Pipelines', 'Ein Migrationsplan, der den Betrieb nie stoppt'],
+        outcomes: [
+          'Dokumentierte, versionierte APIs',
+          'Automatisierte Build-, Test- und Deployment-Pipelines',
+          'Ein Migrationsplan, der den Betrieb nie stoppt',
+        ],
       },
       systems: {
         title: 'Systeme & Performance',
@@ -282,7 +299,11 @@ export const dict: Dict = {
           'Gute Werkzeuge erklären, was sie tun werden, bevor sie es tun, und hinterlassen danach Nachweise. Unsere zeigen ihren Plan vorab, prüfen ihr Ergebnis und bewahren einen Beleg auf.',
           'Wir automatisieren die Arbeit, die Ihr Team jede Woche wiederholt: Berichte, Dokumente, Medienverarbeitung, Releases, Prüfungen.',
         ],
-        outcomes: ['Stunden manueller Arbeit durch einen Befehl ersetzt', 'Prüfbare Ergebnisse statt stiller Skripte', 'Werkzeuge, die Ihr Team ausführen und erweitern kann'],
+        outcomes: [
+          'Stunden manueller Arbeit durch einen Befehl ersetzt',
+          'Prüfbare Ergebnisse statt stiller Skripte',
+          'Werkzeuge, die Ihr Team ausführen und erweitern kann',
+        ],
       },
       design: {
         title: 'Produktdesign & 3D',
@@ -399,7 +420,8 @@ export const dict: Dict = {
       ['Mehrsprachig', 'Produkte in bis zu 46 Sprachen; diese Website in zwölf.'],
     ],
     ecosystemTitle: 'Das Technologie-Ökosystem',
-    ecosystemIntro: 'Technologien aus den gelieferten Arbeiten oben, mit der Zahl der Projekte, die sie nutzen. Wählen Sie eine aus, um zu sehen, wo.',
+    ecosystemIntro:
+      'Technologien aus den gelieferten Arbeiten oben, mit der Zahl der Projekte, die sie nutzen. Wählen Sie eine aus, um zu sehen, wo.',
     ecosystemHint: 'Technologie auswählen',
     usedIn: 'In {n} Projekten verwendet',
     categories: {
@@ -457,7 +479,14 @@ export const dict: Dict = {
     featuresOther: 'Was muss es sonst noch können?',
     budgetQuestion: 'Welches Budget schwebt Ihnen vor?',
     budgetNote: 'In Euro oder dem Gegenwert in Ihrer Währung. Es hilft uns nur, den passenden Umfang vorzuschlagen.',
-    budgets: { b1: 'Unter 10.000', b2: '10.000 – 25.000', b3: '25.000 – 50.000', b4: '50.000 – 100.000', b5: 'Über 100.000', undecided: 'Noch offen' },
+    budgets: {
+      b1: 'Unter 10.000',
+      b2: '10.000 – 25.000',
+      b3: '25.000 – 50.000',
+      b4: '50.000 – 100.000',
+      b5: 'Über 100.000',
+      undecided: 'Noch offen',
+    },
     timelineQuestion: 'Wann möchten Sie starten?',
     timelines: { asap: 'Innerhalb eines Monats', q1: 'In 1–3 Monaten', q2: 'In 3–6 Monaten', later: 'In mehr als 6 Monaten', flexible: 'Flexibel' },
     name: 'Ihr Name',
@@ -500,7 +529,11 @@ export const dict: Dict = {
     text: 'Vielen Dank. Sie erhalten eine persönliche Antwort vom Studio, keine automatische Sequenz.',
     home: 'Zur Startseite',
   },
-  notFound: { title: 'Diese Seite existiert nicht.', text: 'Der Link ist vielleicht veraltet, oder die Seite wurde verschoben.', home: 'Zur Startseite' },
+  notFound: {
+    title: 'Diese Seite existiert nicht.',
+    text: 'Der Link ist vielleicht veraltet, oder die Seite wurde verschoben.',
+    home: 'Zur Startseite',
+  },
 };
 
 export const projects: Record<string, ProjectCopy> = {
@@ -524,7 +557,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   devdna: {
     summary: 'Der genetische Code eines GitHub-Entwicklers: eine lebendige Doppelhelix, ein erklärter Archetyp und teilbare Karten.',
-    problem: 'Ein GitHub-Profil ist eine Liste von Repositorys. Es sagt wenig darüber, wie jemand baut, was er bevorzugt und wie sich das verändert hat.',
+    problem:
+      'Ein GitHub-Profil ist eine Liste von Repositorys. Es sagt wenig darüber, wie jemand baut, was er bevorzugt und wie sich das verändert hat.',
     approach:
       'DevDNA stellt höchstens sieben öffentliche API-Anfragen pro Profil, analysiert sie mit getesteten reinen Funktionen und zeichnet alles als SVG, das für Seite und Exporte wiederverwendet wird.',
     features: [
@@ -559,7 +593,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   agentoffice: {
     summary: 'Ein Softwareunternehmen, geführt von Agenten: Planung, Kanban, Reviews, Tests und Releases in einem virtuellen Live-Büro.',
-    problem: 'Wie ein Softwareteam wirklich liefert, von der Planung über Review und Tests bis zum Release, lässt sich aus einem Backlog schwer vorstellen.',
+    problem:
+      'Wie ein Softwareteam wirklich liefert, von der Planung über Review und Tests bis zum Release, lässt sich aus einem Backlog schwer vorstellen.',
     approach:
       'Eine deterministische Tick-Engine rückt jeweils eine simulierte Minute vor, während fünf Rollen in einem virtuellen Büro planen, bauen, prüfen, testen und veröffentlichen.',
     features: [
@@ -576,7 +611,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   netvision: {
     summary: 'Jedes Paket eines Seitenaufrufs, Schritt für Schritt: DNS, TCP, TLS und HTTP über Router, Firewalls und Load Balancer.',
-    problem: 'Beim Laden einer Webseite sind DNS, TCP, TLS und HTTP auf einem Dutzend Rechnern beteiligt, und fast niemand hat das je ablaufen sehen.',
+    problem:
+      'Beim Laden einer Webseite sind DNS, TCP, TLS und HTTP auf einem Dutzend Rechnern beteiligt, und fast niemand hat das je ablaufen sehen.',
     approach:
       'Ein didaktisches Netzwerkmodell animiert jedes Paket auf seinem echten Weg, mit einer verständlichen Erklärung und einem Paket-Inspektor bei jedem Schritt.',
     features: [
@@ -594,7 +630,8 @@ export const projects: Record<string, ProjectCopy> = {
   'computer-inside': {
     summary: 'Blick in einen Prozessor: eine erfundene 8-Bit-CPU assemblieren, schrittweise ausführen und zurückspulen, dann Aufgaben lösen.',
     problem: 'Prozessoren werden mit Blockdiagrammen erklärt. Fetch, Decode und Execute bleiben abstrakt, bis man sie selbst durchlaufen kann.',
-    approach: 'Ein erfundener 8-Bit-Prozessor mit eigenem Befehlssatz, ein Zwei-Pass-Assembler und ein Debugger, der jeden Befehl exakt rückgängig machen kann.',
+    approach:
+      'Ein erfundener 8-Bit-Prozessor mit eigenem Befehlssatz, ein Zwei-Pass-Assembler und ein Debugger, der jeden Befehl exakt rückgängig machen kann.',
     features: [
       'Programme mit Labels, Kommentaren und Direktiven assemblieren',
       'Fetch, Decode und Execute schrittweise durchlaufen, mit Registern, Flags und Speicher',
@@ -608,8 +645,10 @@ export const projects: Record<string, ProjectCopy> = {
     architecture: ['Assembler', 'Befehlssatz', 'Fetch · Decode · Execute', 'Speicherprotokoll', 'Debugger'],
   },
   'earth-timeline': {
-    summary: 'Zwölftausend Jahre Menschheitsgeschichte auf einem drehbaren Globus: durch die Zeit reisen und Ereignisse dort aufleuchten sehen, wo sie geschahen.',
-    problem: 'Geschichte wird oft als Liste von Jahreszahlen gelehrt, ohne Gefühl dafür, wo und wann Ereignisse im Verhältnis zueinander stattfanden.',
+    summary:
+      'Zwölftausend Jahre Menschheitsgeschichte auf einem drehbaren Globus: durch die Zeit reisen und Ereignisse dort aufleuchten sehen, wo sie geschahen.',
+    problem:
+      'Geschichte wird oft als Liste von Jahreszahlen gelehrt, ohne Gefühl dafür, wo und wann Ereignisse im Verhältnis zueinander stattfanden.',
     approach:
       'Achtundvierzig zweisprachige Ereignisse auf einem orthografischen Globus, auf Canvas gezeichnet, mit einer Zeitskala, die jüngeren Jahrhunderten mehr Raum gibt als der fernen Vergangenheit.',
     features: [
@@ -672,19 +711,25 @@ export const projects: Record<string, ProjectCopy> = {
   trafficlab: {
     summary: 'Eine Stadt bauen und Ampelstrategien vergleichen: feste Taktung gegen staugesteuerte Ampeln, gemessen an Wartezeit und Durchsatz.',
     problem: 'Ob adaptive Ampeln feste Taktungen schlagen, wird meist diskutiert, nicht gemessen.',
-    approach: 'Eine deterministische Simulation einer Rasterstadt, in der Autos den kürzesten Weg nehmen und zwei Ampelstrategien bei gleicher Nachfrage verglichen werden.',
+    approach:
+      'Eine deterministische Simulation einer Rasterstadt, in der Autos den kürzesten Weg nehmen und zwei Ampelstrategien bei gleicher Nachfrage verglichen werden.',
     features: [
       'Die Stadt abspielen, schrittweise ausführen und zurücksetzen',
       'Feste Taktung oder staugesteuerte Ampeln',
       'Nachfrage von ruhig bis dicht',
       'Beide Strategien über 1.500 Schritte verglichen',
     ],
-    challenges: ['Faire Vergleiche: dieselbe deterministische Nachfrage für beide Strategien', 'Reine Simulationsschritte, unabhängig von der Darstellung getestet'],
+    challenges: [
+      'Faire Vergleiche: dieselbe deterministische Nachfrage für beide Strategien',
+      'Reine Simulationsschritte, unabhängig von der Darstellung getestet',
+    ],
     architecture: ['Raster & Nachfrage', 'Kürzeste Wege', 'Ampelstrategie', 'Simulationsschritt', 'Messungen'],
   },
   'web-xray': {
-    summary: 'Eine Webseite einfügen und ihre Struktur, die Überschriftengliederung und die wichtigen Hinweise sehen: blockierende Skripte, fehlender Alt-Text, unbeschriftete Felder.',
-    problem: 'Qualitätsprobleme einer Seite wie blockierende Skripte, übersprungene Überschriftenebenen und unbeschriftete Felder verstecken sich im Quelltext.',
+    summary:
+      'Eine Webseite einfügen und ihre Struktur, die Überschriftengliederung und die wichtigen Hinweise sehen: blockierende Skripte, fehlender Alt-Text, unbeschriftete Felder.',
+    problem:
+      'Qualitätsprobleme einer Seite wie blockierende Skripte, übersprungene Überschriftenebenen und unbeschriftete Felder verstecken sich im Quelltext.',
     approach: 'Reine Analysefunktionen über jedes Dokument, mit DOMParser eingelesen, sodass nichts ausgeführt wird und nichts den Browser verlässt.',
     features: [
       'Struktur: Elemente, Tiefe, Bilder, Skripte, Formulare und Größe',
@@ -692,20 +737,28 @@ export const projects: Record<string, ProjectCopy> = {
       'Hinweise nach Wichtigkeit sortiert',
       'Zwei Beispielseiten zum Einstieg',
     ],
-    challenges: ['Nicht vertrauenswürdiges HTML sicher analysieren: keine Skripte, kein Netzwerk', 'Aus einem Rohbericht geordnete, umsetzbare Ratschläge machen'],
+    challenges: [
+      'Nicht vertrauenswürdiges HTML sicher analysieren: keine Skripte, kein Netzwerk',
+      'Aus einem Rohbericht geordnete, umsetzbare Ratschläge machen',
+    ],
     architecture: ['Eingefügtes HTML', 'DOMParser', 'Analyse', 'Hinweise', 'Bericht'],
   },
   algoverse: {
-    summary: 'Sechs Sortierverfahren, zwei Suchen und drei Graphsuchen Schritt für Schritt verfolgen, vorwärts und rückwärts, mit einer Erklärung bei jedem Schritt.',
+    summary:
+      'Sechs Sortierverfahren, zwei Suchen und drei Graphsuchen Schritt für Schritt verfolgen, vorwärts und rückwärts, mit einer Erklärung bei jedem Schritt.',
     problem: 'Algorithmen werden mit statischen Bildern gelehrt, obwohl sich ihr Verhalten erst zeigt, wenn man jeden Schritt durchgehen kann.',
-    approach: 'Jeder Algorithmus zeichnet während der Ausführung Momentaufnahmen auf; die Oberfläche spielt sie vor- und rückwärts ab, mit einer Erklärung zu jedem Schritt.',
+    approach:
+      'Jeder Algorithmus zeichnet während der Ausführung Momentaufnahmen auf; die Oberfläche spielt sie vor- und rückwärts ab, mit einer Erklärung zu jedem Schritt.',
     features: [
       'Sechs Sortieralgorithmen, lineare und binäre Suche',
       'Breitensuche, Tiefensuche und Dijkstra auf einem Raster mit Wänden und Kosten',
       'Abspielen, pausieren und in drei Geschwindigkeiten vor- oder zurückgehen',
       'Deterministische, reproduzierbare Datensätze',
     ],
-    challenges: ['Spuren so aufzeichnen, dass die Wiedergabe exakt rückwärts laufen kann', 'Eine Suchschleife, die sich drei Graphalgorithmen teilen'],
+    challenges: [
+      'Spuren so aufzeichnen, dass die Wiedergabe exakt rückwärts laufen kann',
+      'Eine Suchschleife, die sich drei Graphalgorithmen teilen',
+    ],
     architecture: ['Deterministische Daten', 'Algorithmus', 'Momentaufnahmen', 'Wiedergabe', 'Erklärung'],
   },
 };

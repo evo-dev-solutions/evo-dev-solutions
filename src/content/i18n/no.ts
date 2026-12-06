@@ -201,7 +201,12 @@ export const dict: Dict = {
       web: {
         title: 'Nettplattformer og SaaS',
         lead: 'Nettapplikasjoner, SaaS-plattformer og forretningssystemer som forblir raske og vedlikeholdbare når de vokser.',
-        list: ['Skreddersydde nettapplikasjoner', 'SaaS-plattformer', 'Netthandel og forretningssystemer', 'MVP-er og produktutvikling for oppstartsbedrifter'],
+        list: [
+          'Skreddersydde nettapplikasjoner',
+          'SaaS-plattformer',
+          'Netthandel og forretningssystemer',
+          'MVP-er og produktutvikling for oppstartsbedrifter',
+        ],
         body: [
           'Vi bygger nettprodukter som er typet hele veien, testet i en ekte nettleser, levert med strenge sikkerhetshoder og målt mot ytelsesbudsjetter.',
           'For en oppstartsbedrift betyr det en MVP som kan bli selve produktet i stedet for å kastes. For en etablert virksomhet betyr det programvare teamet ditt kan videreutvikle i mange år.',
@@ -229,7 +234,12 @@ export const dict: Dict = {
       desktop: {
         title: 'Skrivebordsprogrammer',
         lead: 'Innebygde skrivebordsprogrammer for Windows, macOS og Linux: raske å starte, sparsomme med minnet og trygge med lokale filer.',
-        list: ['Skrivebordsapper på tvers av plattformer', 'Innebygd ytelse med Rust', 'Lokale verktøy som virker uten nett', 'Installasjonsprogrammer og automatiske oppdateringer'],
+        list: [
+          'Skrivebordsapper på tvers av plattformer',
+          'Innebygd ytelse med Rust',
+          'Lokale verktøy som virker uten nett',
+          'Installasjonsprogrammer og automatiske oppdateringer',
+        ],
         body: [
           'Vi bygger skrivebordsprogrammer med Rust og moderne verktøysett som Tauri og egui: små installasjonsfiler, umiddelbar oppstart og en brøkdel av minnet en typisk Electron-app bruker.',
           'Filene blir på maskinen med mindre brukeren bestemmer noe annet, med uttrykkelige tillatelser for alt som berører nettverket.',
@@ -263,7 +273,11 @@ export const dict: Dict = {
           'Vi designer API-er rundt fagområdet ditt, modellerer feil eksplisitt (tidsavbrudd, nye forsøk, køer) og tester atferden som betyr noe, ikke bare den lykkelige veien.',
           'Hver utrulling skal være kjedelig: automatisert, repeterbar og reversibel, med forhåndsvisningsmiljøer og overvåking fra første dag.',
         ],
-        outcomes: ['Dokumenterte, versjonerte API-er', 'Automatiserte pipelines for bygg, test og utrulling', 'En migreringsplan som aldri stopper driften'],
+        outcomes: [
+          'Dokumenterte, versjonerte API-er',
+          'Automatiserte pipelines for bygg, test og utrulling',
+          'En migreringsplan som aldri stopper driften',
+        ],
       },
       systems: {
         title: 'Systemer og ytelse',
@@ -283,7 +297,11 @@ export const dict: Dict = {
           'Gode verktøy forklarer hva de skal gjøre før de gjør det, og etterlater bevis etterpå. Våre forhåndsviser planen, verifiserer resultatet og tar vare på en kvittering.',
           'Vi automatiserer arbeidet teamet ditt gjentar hver uke: rapporter, dokumenter, mediebehandling, lanseringer, kontroller.',
         ],
-        outcomes: ['Timer med manuelt arbeid erstattet av én kommando', 'Verifiserbare resultater, ikke stille skript', 'Verktøy teamet ditt kan kjøre og utvide'],
+        outcomes: [
+          'Timer med manuelt arbeid erstattet av én kommando',
+          'Verifiserbare resultater, ikke stille skript',
+          'Verktøy teamet ditt kan kjøre og utvide',
+        ],
       },
       design: {
         title: 'Produktdesign og 3D',
@@ -458,7 +476,14 @@ export const dict: Dict = {
     featuresOther: 'Noe annet det må kunne gjøre?',
     budgetQuestion: 'Hvilket budsjett ser du for deg?',
     budgetNote: 'I euro eller tilsvarende i din valuta. Det hjelper oss bare å foreslå riktig omfang.',
-    budgets: { b1: 'Under 10 000', b2: '10 000 – 25 000', b3: '25 000 – 50 000', b4: '50 000 – 100 000', b5: 'Over 100 000', undecided: 'Ikke bestemt ennå' },
+    budgets: {
+      b1: 'Under 10 000',
+      b2: '10 000 – 25 000',
+      b3: '25 000 – 50 000',
+      b4: '50 000 – 100 000',
+      b5: 'Over 100 000',
+      undecided: 'Ikke bestemt ennå',
+    },
     timelineQuestion: 'Når vil du lansere?',
     timelines: { asap: 'Innen en måned', q1: 'Om 1–3 måneder', q2: 'Om 3–6 måneder', later: 'Om mer enn 6 måneder', flexible: 'Fleksibelt' },
     name: 'Navnet ditt',
@@ -525,7 +550,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   devdna: {
     summary: 'Den genetiske koden til en GitHub-utvikler: en levende dobbelheliks, en forklart arketype og kort som kan deles.',
-    problem: 'En GitHub-profil er en liste over kodelagre. Den sier lite om hvordan noen bygger, hva de foretrekker og hvordan det har endret seg over tid.',
+    problem:
+      'En GitHub-profil er en liste over kodelagre. Den sier lite om hvordan noen bygger, hva de foretrekker og hvordan det har endret seg over tid.',
     approach:
       'DevDNA gjør høyst sju kall til det offentlige API-et per profil, analyserer dem med testede rene funksjoner og tegner alt som SVG, som gjenbrukes på siden og i eksportene.',
     features: [
@@ -560,7 +586,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   agentoffice: {
     summary: 'Et programvareselskap drevet av agenter: planlegging, kanban, gjennomganger, tester og lanseringer i et virtuelt kontor i sanntid.',
-    problem: 'Hvordan et programvareteam faktisk leverer, fra planlegging til gjennomgang, testing og lansering, er vanskelig å se for seg ut fra en backlog.',
+    problem:
+      'Hvordan et programvareteam faktisk leverer, fra planlegging til gjennomgang, testing og lansering, er vanskelig å se for seg ut fra en backlog.',
     approach:
       'En seedet, tikkbasert motor går fram ett simulert minutt om gangen mens fem roller planlegger, bygger, går gjennom, tester og lanserer i et virtuelt kontor.',
     features: [
@@ -595,7 +622,8 @@ export const projects: Record<string, ProjectCopy> = {
   'computer-inside': {
     summary: 'Se inn i en prosessor: assembler, steg gjennom og spol tilbake en oppdiktet 8-bits CPU, og løs deretter utfordringer.',
     problem: 'Prosessorer forklares med blokkdiagrammer. Henting, dekoding og utføring forblir abstrakte til du kan steg gjennom dem selv.',
-    approach: 'En oppdiktet 8-bits prosessor med eget instruksjonssett, en assembler med to pass og en feilsøker som kan angre hvilken som helst instruksjon nøyaktig.',
+    approach:
+      'En oppdiktet 8-bits prosessor med eget instruksjonssett, en assembler med to pass og en feilsøker som kan angre hvilken som helst instruksjon nøyaktig.',
     features: [
       'Assembler programmer med etiketter, kommentarer og direktiver',
       'Steg gjennom henting, dekoding og utføring, med registre, flagg og minne',
@@ -680,26 +708,35 @@ export const projects: Record<string, ProjectCopy> = {
       'Etterspørsel fra rolig til travel',
       'Begge strategiene sammenlignet over 1 500 steg',
     ],
-    challenges: ['Rettferdige sammenligninger: samme seedede etterspørsel for begge strategiene', 'Rene simuleringssteg, testet uavhengig av tegningen'],
+    challenges: [
+      'Rettferdige sammenligninger: samme seedede etterspørsel for begge strategiene',
+      'Rene simuleringssteg, testet uavhengig av tegningen',
+    ],
     architecture: ['Rutenett og etterspørsel', 'Korteste veier', 'Lysstrategi', 'Simuleringssteg', 'Målinger'],
   },
   'web-xray': {
-    summary: 'Lim inn en nettside og se strukturen, overskriftshierarkiet og hintene som betyr noe: blokkerende skript, manglende alt-tekst, felt uten etikett.',
+    summary:
+      'Lim inn en nettside og se strukturen, overskriftshierarkiet og hintene som betyr noe: blokkerende skript, manglende alt-tekst, felt uten etikett.',
     problem: 'Kvalitetsproblemer på en side, som blokkerende skript, hoppede overskriftsnivåer og felt uten etikett, gjemmer seg i kildekoden.',
-    approach: 'Rene analysefunksjoner over et hvilket som helst dokument, tolket med DOMParser, så ingenting kjøres og ingenting forlater nettleseren.',
+    approach:
+      'Rene analysefunksjoner over et hvilket som helst dokument, tolket med DOMParser, så ingenting kjøres og ingenting forlater nettleseren.',
     features: [
       'Struktur: elementer, dybde, bilder, skript, skjemaer og størrelse',
       'Overskriftshierarkiet, med hoppede nivåer talt opp',
       'Hint sortert etter hvor mye de betyr',
       'To eksempelsider å starte med',
     ],
-    challenges: ['Å analysere upålitelig HTML trygt: ingen skript, ikke noe nettverk', 'Å gjøre en rå rapport om til råd som er ordnet og handlingsrettet'],
+    challenges: [
+      'Å analysere upålitelig HTML trygt: ingen skript, ikke noe nettverk',
+      'Å gjøre en rå rapport om til råd som er ordnet og handlingsrettet',
+    ],
     architecture: ['Innlimt HTML', 'DOMParser', 'Analyse', 'Hint', 'Rapport'],
   },
   algoverse: {
     summary: 'Følg seks sorteringer, to søk og tre grafsøk steg for steg, forover og bakover, med en forklaring i hvert steg.',
     problem: 'Algoritmer undervises med statiske bilder, mens atferden deres først vises når du kan gå gjennom hvert steg.',
-    approach: 'Hver algoritme tar øyeblikksbilder mens den kjører; grensesnittet spiller dem av forover og bakover, med en forklaring for hvert steg.',
+    approach:
+      'Hver algoritme tar øyeblikksbilder mens den kjører; grensesnittet spiller dem av forover og bakover, med en forklaring for hvert steg.',
     features: [
       'Seks sorteringsalgoritmer, lineært og binært søk',
       'Bredde først, dybde først og Dijkstra på et rutenett med vegger og kostnader',

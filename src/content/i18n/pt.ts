@@ -129,7 +129,8 @@ export const dict: Dict = {
     featured: {
       'pdf-editor':
         'Um produto, todas as telas: o mesmo kit de PDF offline no iPhone, iPad, Mac e Android, além de um editor desktop nativo e uma linha de comando.',
-      mobarust: 'Desempenho nativo para administradores de sistemas: sessões, transferência de arquivos e túneis num único app para Windows, macOS e Linux.',
+      mobarust:
+        'Desempenho nativo para administradores de sistemas: sessões, transferência de arquivos e túneis num único app para Windows, macOS e Linux.',
       'english-dictation': '5.001 frases gravadas que funcionam sem conexão, no iOS e no Android, com reconhecimento de escrita à mão nas respostas.',
       lightclaw: 'Agentes de código que você supervisiona pelo celular: cada missão termina com testes, um patch e um recibo verificável.',
     },
@@ -190,7 +191,8 @@ export const dict: Dict = {
   services: {
     kicker: 'Capacidades',
     title: 'Se roda numa tela, *a gente constrói*.',
-    intro: 'Oito áreas de capacidade, um único padrão de engenharia. Escolha uma área para ver o que ela cobre e os trabalhos entregues que comprovam.',
+    intro:
+      'Oito áreas de capacidade, um único padrão de engenharia. Escolha uma área para ver o que ela cobre e os trabalhos entregues que comprovam.',
     proof: 'Entregue',
     proofNone: 'Disponível sob consulta.',
     learnMore: 'Mais sobre esta capacidade',
@@ -229,7 +231,12 @@ export const dict: Dict = {
       desktop: {
         title: 'Software desktop',
         lead: 'Aplicações desktop nativas para Windows, macOS e Linux: abrem rápido, usam pouca memória e tratam arquivos locais com segurança.',
-        list: ['Apps desktop multiplataforma', 'Desempenho nativo com Rust', 'Ferramentas locais e offline', 'Instaladores e atualizações automáticas'],
+        list: [
+          'Apps desktop multiplataforma',
+          'Desempenho nativo com Rust',
+          'Ferramentas locais e offline',
+          'Instaladores e atualizações automáticas',
+        ],
         body: [
           'Desenvolvemos software desktop com Rust e toolkits modernos como Tauri e egui: instaladores pequenos, inicialização instantânea e uma fração da memória de um app Electron típico.',
           'Os arquivos ficam na máquina, a menos que o usuário decida o contrário, com permissões explícitas para tudo o que acessa a rede.',
@@ -253,7 +260,11 @@ export const dict: Dict = {
           'Integramos IA onde ela ajuda de forma mensurável: redigir, classificar, extrair, assistir. Os planos são aprovados antes da execução, e cada ação deixa um registro que você pode conferir.',
           'Os custos têm teto, as chaves ficam no servidor, as respostas se baseiam nos seus dados e cada recurso tem um plano B quando o modelo erra ou fica indisponível.',
         ],
-        outcomes: ['Casos de uso ordenados por valor e risco', 'Etapas de aprovação e trilhas de auditoria embutidas', 'Qualidade das respostas avaliada antes do lançamento'],
+        outcomes: [
+          'Casos de uso ordenados por valor e risco',
+          'Etapas de aprovação e trilhas de auditoria embutidas',
+          'Qualidade das respostas avaliada antes do lançamento',
+        ],
       },
       cloud: {
         title: 'Backend, nuvem e DevOps',
@@ -263,12 +274,21 @@ export const dict: Dict = {
           'Projetamos APIs em torno do seu domínio, modelamos falhas de forma explícita (timeouts, novas tentativas, filas) e testamos o comportamento que importa, não só o caminho feliz.',
           'Todo deploy deveria ser tedioso: automatizado, repetível e reversível, com ambientes de preview e monitoramento desde o primeiro dia.',
         ],
-        outcomes: ['APIs documentadas e versionadas', 'Pipelines automatizados de build, teste e deploy', 'Um plano de migração que nunca para o negócio'],
+        outcomes: [
+          'APIs documentadas e versionadas',
+          'Pipelines automatizados de build, teste e deploy',
+          'Um plano de migração que nunca para o negócio',
+        ],
       },
       systems: {
         title: 'Sistemas e desempenho',
         lead: 'Engenharia de baixo nível quando faz diferença: runtimes, emuladores, containers, compiladores e código que precisa ser rápido.',
-        list: ['Engenharia em Rust e Zig', 'Runtimes, emulação e virtualização', 'Otimização de desempenho', 'Trabalho no nível do sistema operacional'],
+        list: [
+          'Engenharia em Rust e Zig',
+          'Runtimes, emulação e virtualização',
+          'Otimização de desempenho',
+          'Trabalho no nível do sistema operacional',
+        ],
         body: [
           'Já escrevemos tradutores binários, um runtime Android, um motor de containers e um sistema operacional em Assembly. Essa profundidade aparece nos produtos do dia a dia como velocidade e confiabilidade.',
           'Quando um produto está lento, primeiro medimos e depois corrigimos o gargalo real, descendo até o layout de memória e as chamadas de sistema se preciso.',
@@ -283,7 +303,11 @@ export const dict: Dict = {
           'Uma boa ferramenta explica o que vai fazer antes de fazer e deixa provas depois. As nossas mostram o plano antes, verificam o resultado e guardam um recibo.',
           'Automatizamos o trabalho que sua equipe repete toda semana: relatórios, documentos, processamento de mídia, lançamentos, verificações.',
         ],
-        outcomes: ['Horas de trabalho manual substituídas por um comando', 'Resultados verificáveis, não scripts silenciosos', 'Ferramentas que sua equipe pode rodar e estender'],
+        outcomes: [
+          'Horas de trabalho manual substituídas por um comando',
+          'Resultados verificáveis, não scripts silenciosos',
+          'Ferramentas que sua equipe pode rodar e estender',
+        ],
       },
       design: {
         title: 'Design de produto e 3D',
@@ -458,7 +482,14 @@ export const dict: Dict = {
     featuresOther: 'Mais alguma coisa que ele precisa fazer?',
     budgetQuestion: 'Que orçamento você tem em mente?',
     budgetNote: 'Em euros ou o equivalente na sua moeda. Só nos ajuda a propor o escopo certo.',
-    budgets: { b1: 'Menos de 10 mil', b2: '10 mil – 25 mil', b3: '25 mil – 50 mil', b4: '50 mil – 100 mil', b5: 'Mais de 100 mil', undecided: 'Ainda não definido' },
+    budgets: {
+      b1: 'Menos de 10 mil',
+      b2: '10 mil – 25 mil',
+      b3: '25 mil – 50 mil',
+      b4: '50 mil – 100 mil',
+      b5: 'Mais de 100 mil',
+      undecided: 'Ainda não definido',
+    },
     timelineQuestion: 'Quando você gostaria de lançar?',
     timelines: { asap: 'Em até um mês', q1: 'Em 1 a 3 meses', q2: 'Em 3 a 6 meses', later: 'Em mais de 6 meses', flexible: 'Flexível' },
     name: 'Seu nome',
@@ -490,7 +521,8 @@ export const dict: Dict = {
   },
   footer: {
     tagline: 'Estúdio de software para web, mobile, desktop e IA, atendendo clientes no mundo todo.',
-    built: 'Este site é o seu próprio estudo de caso: TypeScript estrito, WebGL2 escrito à mão, sem framework e sem dependências em tempo de execução.',
+    built:
+      'Este site é o seu próprio estudo de caso: TypeScript estrito, WebGL2 escrito à mão, sem framework e sem dependências em tempo de execução.',
     source: 'Leia o código',
     languages: 'Idiomas',
     rights: 'Evo Dev Solutions. Projetos open source sob suas próprias licenças.',
@@ -501,7 +533,11 @@ export const dict: Dict = {
     text: 'Obrigado. Você vai receber uma resposta pessoal do estúdio, não uma sequência automática.',
     home: 'Voltar para a página inicial',
   },
-  notFound: { title: 'Esta página não existe.', text: 'O link pode estar desatualizado, ou a página pode ter mudado de lugar.', home: 'Voltar para a página inicial' },
+  notFound: {
+    title: 'Esta página não existe.',
+    text: 'O link pode estar desatualizado, ou a página pode ter mudado de lugar.',
+    home: 'Voltar para a página inicial',
+  },
 };
 
 export const projects: Record<string, ProjectCopy> = {
@@ -560,7 +596,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   agentoffice: {
     summary: 'Uma empresa de software tocada por agentes: planejamento, kanban, revisões, testes e lançamentos num escritório virtual ao vivo.',
-    problem: 'Como uma equipe de software realmente entrega, do planejamento à revisão, aos testes e ao lançamento, é difícil de imaginar a partir de um backlog.',
+    problem:
+      'Como uma equipe de software realmente entrega, do planejamento à revisão, aos testes e ao lançamento, é difícil de imaginar a partir de um backlog.',
     approach:
       'Um motor por ticks com semente avança um minuto simulado por vez enquanto cinco papéis planejam, desenvolvem, revisam, testam e lançam num escritório virtual.',
     features: [
@@ -576,7 +613,8 @@ export const projects: Record<string, ProjectCopy> = {
     architecture: ['Briefing e configurações', 'Motor por ticks', 'Comportamento dos agentes', 'Kanban e linha do tempo', 'Replay'],
   },
   netvision: {
-    summary: 'Cada pacote do carregamento de uma página, passo a passo: DNS, TCP, TLS e HTTP passando por roteadores, firewalls e balanceadores de carga.',
+    summary:
+      'Cada pacote do carregamento de uma página, passo a passo: DNS, TCP, TLS e HTTP passando por roteadores, firewalls e balanceadores de carga.',
     problem: 'Carregar uma página web envolve DNS, TCP, TLS e HTTP em uma dúzia de máquinas, e quase ninguém já viu isso acontecer.',
     approach:
       'Um modelo de rede educativo anima cada pacote pelo seu caminho real, com uma explicação em linguagem simples e um inspetor de pacotes em cada etapa.',
@@ -594,8 +632,10 @@ export const projects: Record<string, ProjectCopy> = {
   },
   'computer-inside': {
     summary: 'Olhe dentro de um processador: monte, execute passo a passo e volte no tempo numa CPU de 8 bits inventada, depois resolva desafios.',
-    problem: 'Processadores são explicados com diagramas de blocos. Busca, decodificação e execução continuam abstratas até você poder percorrê-las sozinho.',
-    approach: 'Um processador de 8 bits inventado, com conjunto de instruções próprio, um montador de duas passagens e um depurador que desfaz qualquer instrução com exatidão.',
+    problem:
+      'Processadores são explicados com diagramas de blocos. Busca, decodificação e execução continuam abstratas até você poder percorrê-las sozinho.',
+    approach:
+      'Um processador de 8 bits inventado, com conjunto de instruções próprio, um montador de duas passagens e um depurador que desfaz qualquer instrução com exatidão.',
     features: [
       'Monte programas com rótulos, comentários e diretivas',
       'Avance passo a passo pela busca, decodificação e execução, com registradores, flags e memória',
@@ -671,21 +711,28 @@ export const projects: Record<string, ProjectCopy> = {
     architecture: ['Tokenizador', 'Parser', 'Planejador', 'Executor', 'Contadores por etapa'],
   },
   trafficlab: {
-    summary: 'Monte uma cidade e compare estratégias de semáforos: temporizadores fixos contra semáforos adaptativos, medidos em tempo de espera e fluxo.',
+    summary:
+      'Monte uma cidade e compare estratégias de semáforos: temporizadores fixos contra semáforos adaptativos, medidos em tempo de espera e fluxo.',
     problem: 'Se semáforos adaptativos são melhores que temporizadores fixos costuma ser discutido, não medido.',
-    approach: 'Uma simulação com semente de uma cidade em grade, em que os carros pegam o caminho mais curto e duas estratégias de semáforos são comparadas com a mesma demanda.',
+    approach:
+      'Uma simulação com semente de uma cidade em grade, em que os carros pegam o caminho mais curto e duas estratégias de semáforos são comparadas com a mesma demanda.',
     features: [
       'Rode, avance passo a passo e reinicie a cidade',
       'Temporizadores fixos ou semáforos que se adaptam às filas',
       'Demanda de tranquila a intensa',
       'As duas estratégias comparadas ao longo de 1.500 passos',
     ],
-    challenges: ['Comparações justas: a mesma demanda com semente para as duas estratégias', 'Passos de simulação puros, testados independentemente do desenho'],
+    challenges: [
+      'Comparações justas: a mesma demanda com semente para as duas estratégias',
+      'Passos de simulação puros, testados independentemente do desenho',
+    ],
     architecture: ['Grade e demanda', 'Caminhos mais curtos', 'Estratégia de semáforos', 'Passo de simulação', 'Medições'],
   },
   'web-xray': {
-    summary: 'Cole uma página web e veja a estrutura, a hierarquia de títulos e os alertas que importam: scripts bloqueantes, texto alternativo ausente, campos sem rótulo.',
-    problem: 'Problemas de qualidade de uma página, como scripts bloqueantes, níveis de título pulados e campos sem rótulo, ficam escondidos no código-fonte.',
+    summary:
+      'Cole uma página web e veja a estrutura, a hierarquia de títulos e os alertas que importam: scripts bloqueantes, texto alternativo ausente, campos sem rótulo.',
+    problem:
+      'Problemas de qualidade de uma página, como scripts bloqueantes, níveis de título pulados e campos sem rótulo, ficam escondidos no código-fonte.',
     approach: 'Funções de análise puras sobre qualquer documento, interpretado com DOMParser, então nada é executado e nada sai do navegador.',
     features: [
       'Estrutura: elementos, profundidade, imagens, scripts, formulários e tamanho',
@@ -693,20 +740,28 @@ export const projects: Record<string, ProjectCopy> = {
       'Alertas ordenados por importância',
       'Duas páginas de exemplo para começar',
     ],
-    challenges: ['Analisar HTML não confiável com segurança: sem scripts, sem rede', 'Transformar um relatório bruto em conselhos ordenados e acionáveis'],
+    challenges: [
+      'Analisar HTML não confiável com segurança: sem scripts, sem rede',
+      'Transformar um relatório bruto em conselhos ordenados e acionáveis',
+    ],
     architecture: ['HTML colado', 'DOMParser', 'Análise', 'Alertas', 'Relatório'],
   },
   algoverse: {
-    summary: 'Assista a seis ordenações, duas buscas e três buscas em grafos passo a passo, para frente e para trás, com uma explicação em cada etapa.',
+    summary:
+      'Assista a seis ordenações, duas buscas e três buscas em grafos passo a passo, para frente e para trás, com uma explicação em cada etapa.',
     problem: 'Algoritmos são ensinados com imagens estáticas, enquanto o comportamento deles só aparece quando você percorre cada passo.',
-    approach: 'Cada algoritmo registra instantâneos enquanto roda; a interface os reproduz para frente e para trás, com uma explicação para cada passo.',
+    approach:
+      'Cada algoritmo registra instantâneos enquanto roda; a interface os reproduz para frente e para trás, com uma explicação para cada passo.',
     features: [
       'Seis algoritmos de ordenação, busca linear e binária',
       'Busca em largura, em profundidade e Dijkstra numa grade com paredes e custos',
       'Reproduza, pause e avance ou volte em três velocidades',
       'Conjuntos de dados com semente que podem ser reproduzidos',
     ],
-    challenges: ['Registrar rastros para que a reprodução possa voltar com exatidão', 'Um único laço de busca compartilhado por três algoritmos de grafos'],
+    challenges: [
+      'Registrar rastros para que a reprodução possa voltar com exatidão',
+      'Um único laço de busca compartilhado por três algoritmos de grafos',
+    ],
     architecture: ['Dados com semente', 'Algoritmo', 'Rastro de instantâneos', 'Reprodução', 'Explicação'],
   },
 };

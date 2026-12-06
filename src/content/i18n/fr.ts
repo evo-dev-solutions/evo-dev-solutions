@@ -82,7 +82,8 @@ export const dict: Dict = {
     showAll: 'Afficher les {n} projets',
     items: {
       'english-dictation': 'Écoute et orthographe : 934 leçons hors ligne, réponses tapées ou manuscrites, correction immédiate.',
-      'pdf-editor': 'Modifier, signer, fusionner, scinder, compresser et numériser des PDF entièrement sur l’appareil. Les fichiers ne quittent jamais le téléphone.',
+      'pdf-editor':
+        'Modifier, signer, fusionner, scinder, compresser et numériser des PDF entièrement sur l’appareil. Les fichiers ne quittent jamais le téléphone.',
       'nano-cv': 'Un créateur de CV hors ligne : 50 modèles, 46 langues, aperçu en direct et export PDF.',
       dictado: 'Dictées en espagnol hors ligne : écouter, écrire et vérifier chaque erreur.',
       lexicon: 'Dictée de mots en six langues, avec correction orthographique et révisions espacées.',
@@ -91,7 +92,8 @@ export const dict: Dict = {
       mobarust: 'Une alternative gratuite à MobaXterm : SSH, SFTP, SCP, terminaux, tunnels, port série et administration à distance.',
       postly: 'Un espace de travail API local pour REST, GraphQL, SSE, WebSockets et gRPC, avec des collections versionnables dans Git.',
       klyndb: 'Un client de bases de données pour PostgreSQL, MySQL, MariaDB, SQLite et d’autres : une alternative ouverte à DBeaver.',
-      'pdf-editor-offline': 'Un éditeur PDF natif et sa ligne de commande : lire, chercher, réorganiser les pages et enregistrer des copies vérifiées.',
+      'pdf-editor-offline':
+        'Un éditeur PDF natif et sa ligne de commande : lire, chercher, réorganiser les pages et enregistrer des copies vérifiées.',
       'audio-capture': 'Un poste de dictée : parler, relire, corriger, puis copier ou exporter la transcription.',
       rustframe: 'Un framework pour outils de bureau local-first en TypeScript, avec SQLite embarqué et installeurs natifs.',
       rivet: 'Une plateforme CI/CD auto-hébergée, alternative moderne à Jenkins, pour des pipelines locaux et distants.',
@@ -102,7 +104,8 @@ export const dict: Dict = {
       rift: 'Des conteneurs Linux légers sur macOS : un seul binaire, pas de démon, pas de Docker Desktop.',
       noos: 'Un système d’exploitation en Assembleur pur : chargeur d’amorçage, pagination, système de fichiers, tâches préemptives et mode utilisateur.',
       lightclaw: 'Des missions au format téléphone pour agents de code locaux : validez le plan, puis inspectez tests, correctifs et reçus.',
-      freecomputeruse: 'Un agent de navigateur qui apprend une tâche une fois, la rejoue localement sans appel au modèle et demande avant de soumettre.',
+      freecomputeruse:
+        'Un agent de navigateur qui apprend une tâche une fois, la rejoue localement sans appel au modèle et demande avant de soumettre.',
       term_mcp_deepseek: 'Le contrôle du terminal par des agents IA via MCP, avec approbation préalable, analyse des risques et reçus signés.',
       ragify: 'Une application de chat qui ne répond qu’à partir de vos documents, et le dit quand la réponse n’y est pas.',
       'web-task-agent': 'Une recherche web étayée par des preuves, qui transforme des questions floues en dossiers de décision reprenables.',
@@ -128,9 +131,12 @@ export const dict: Dict = {
     featured: {
       'pdf-editor':
         'Un produit, tous les écrans : la même boîte à outils PDF hors ligne sur iPhone, iPad, Mac et Android, plus un éditeur de bureau natif et une ligne de commande.',
-      mobarust: 'Des performances natives pour les administrateurs système : sessions, transferts de fichiers et tunnels dans une seule app pour Windows, macOS et Linux.',
-      'english-dictation': '5 001 phrases enregistrées qui fonctionnent sans connexion, sur iOS et Android, avec reconnaissance de l’écriture manuscrite.',
-      lightclaw: 'Des agents de code que l’on supervise depuis un téléphone : chaque mission se termine par des tests, un correctif et un reçu vérifiable.',
+      mobarust:
+        'Des performances natives pour les administrateurs système : sessions, transferts de fichiers et tunnels dans une seule app pour Windows, macOS et Linux.',
+      'english-dictation':
+        '5 001 phrases enregistrées qui fonctionnent sans connexion, sur iOS et Android, avec reconnaissance de l’écriture manuscrite.',
+      lightclaw:
+        'Des agents de code que l’on supervise depuis un téléphone : chaque mission se termine par des tests, un correctif et un reçu vérifiable.',
     },
   },
   openSource: {
@@ -189,7 +195,8 @@ export const dict: Dict = {
   services: {
     kicker: 'Expertises',
     title: 'Si ça tourne sur un écran, *on le construit*.',
-    intro: 'Huit domaines d’expertise, une seule exigence d’ingénierie. Choisissez un domaine pour voir ce qu’il couvre et les réalisations qui le prouvent.',
+    intro:
+      'Huit domaines d’expertise, une seule exigence d’ingénierie. Choisissez un domaine pour voir ce qu’il couvre et les réalisations qui le prouvent.',
     proof: 'Livré',
     proofNone: 'Disponible sur demande.',
     learnMore: 'En savoir plus sur cette expertise',
@@ -228,7 +235,12 @@ export const dict: Dict = {
       desktop: {
         title: 'Logiciels de bureau',
         lead: 'Des applications de bureau natives pour Windows, macOS et Linux : rapides au démarrage, légères en mémoire, sûres avec les fichiers locaux.',
-        list: ['Apps de bureau multiplateformes', 'Performances natives avec Rust', 'Outils locaux et hors ligne', 'Installeurs et mises à jour automatiques'],
+        list: [
+          'Apps de bureau multiplateformes',
+          'Performances natives avec Rust',
+          'Outils locaux et hors ligne',
+          'Installeurs et mises à jour automatiques',
+        ],
         body: [
           'Nous développons des logiciels de bureau avec Rust et des toolkits modernes comme Tauri et egui : petits installeurs, démarrage instantané et une fraction de la mémoire d’une app Electron typique.',
           'Les fichiers restent sur la machine sauf décision contraire de l’utilisateur, avec des permissions explicites pour tout ce qui touche au réseau.',
@@ -252,7 +264,11 @@ export const dict: Dict = {
           'Nous intégrons l’IA là où elle aide de façon mesurable : rédiger, classer, extraire, assister. Les plans sont validés avant l’exécution, et chaque action laisse une trace vérifiable.',
           'Les coûts sont plafonnés, les clés restent sur le serveur, les réponses s’appuient sur vos données et chaque fonctionnalité a une solution de repli quand le modèle se trompe ou n’est pas disponible.',
         ],
-        outcomes: ['Des cas d’usage classés par valeur et par risque', 'Étapes d’approbation et pistes d’audit intégrées', 'Qualité des réponses évaluée avant le lancement'],
+        outcomes: [
+          'Des cas d’usage classés par valeur et par risque',
+          'Étapes d’approbation et pistes d’audit intégrées',
+          'Qualité des réponses évaluée avant le lancement',
+        ],
       },
       cloud: {
         title: 'Backend, cloud & DevOps',
@@ -262,27 +278,49 @@ export const dict: Dict = {
           'Nous concevons des APIs autour de votre métier, modélisons explicitement les pannes (délais, nouvelles tentatives, files d’attente) et testons les comportements qui comptent, pas seulement le cas idéal.',
           'Chaque déploiement doit être ennuyeux : automatisé, reproductible et réversible, avec des environnements de prévisualisation et une supervision dès le premier jour.',
         ],
-        outcomes: ['Des APIs documentées et versionnées', 'Des pipelines automatisés de build, de test et de déploiement', 'Un plan de migration qui n’arrête jamais l’activité'],
+        outcomes: [
+          'Des APIs documentées et versionnées',
+          'Des pipelines automatisés de build, de test et de déploiement',
+          'Un plan de migration qui n’arrête jamais l’activité',
+        ],
       },
       systems: {
         title: 'Systèmes & performance',
         lead: 'De l’ingénierie bas niveau quand elle compte : runtimes, émulateurs, conteneurs, compilateurs et code qui doit être rapide.',
-        list: ['Ingénierie Rust et Zig', 'Runtimes, émulation et virtualisation', 'Optimisation des performances', 'Travail au niveau du système d’exploitation'],
+        list: [
+          'Ingénierie Rust et Zig',
+          'Runtimes, émulation et virtualisation',
+          'Optimisation des performances',
+          'Travail au niveau du système d’exploitation',
+        ],
         body: [
           'Nous avons écrit des traducteurs binaires, un runtime Android, un moteur de conteneurs et un système d’exploitation en Assembleur. Cette profondeur se retrouve dans les produits du quotidien sous forme de vitesse et de fiabilité.',
           'Quand un produit est lent, nous mesurons d’abord, puis corrigeons le vrai goulot d’étranglement, jusqu’à l’organisation mémoire et aux appels système si nécessaire.',
         ],
-        outcomes: ['Profilage avant toute réécriture', 'Des modules natifs là où ils sont rentables', 'Des gains de performance mesurés et reproductibles'],
+        outcomes: [
+          'Profilage avant toute réécriture',
+          'Des modules natifs là où ils sont rentables',
+          'Des gains de performance mesurés et reproductibles',
+        ],
       },
       automation: {
         title: 'Outils développeur & automatisation',
         lead: 'Outils en ligne de commande, chaînes documentaires et outillage interne qui transforment un travail répétitif en une seule commande fiable.',
-        list: ['Outils internes et CLI', 'Génération de documents (DOCX, PDF, PPTX)', 'Chaînes de traitement médias et données', 'Outillage de tests et de CI'],
+        list: [
+          'Outils internes et CLI',
+          'Génération de documents (DOCX, PDF, PPTX)',
+          'Chaînes de traitement médias et données',
+          'Outillage de tests et de CI',
+        ],
         body: [
           'Un bon outil explique ce qu’il va faire avant de le faire et laisse des preuves après. Les nôtres prévisualisent leur plan, vérifient leur résultat et conservent un reçu.',
           'Nous automatisons le travail que votre équipe répète chaque semaine : rapports, documents, traitement des médias, publications, contrôles.',
         ],
-        outcomes: ['Des heures de travail manuel remplacées par une commande', 'Des résultats vérifiables, pas des scripts silencieux', 'Des outils que votre équipe peut lancer et étendre'],
+        outcomes: [
+          'Des heures de travail manuel remplacées par une commande',
+          'Des résultats vérifiables, pas des scripts silencieux',
+          'Des outils que votre équipe peut lancer et étendre',
+        ],
       },
       design: {
         title: 'Design produit & 3D',
@@ -338,7 +376,8 @@ export const dict: Dict = {
   process: {
     kicker: 'Notre méthode',
     title: 'Huit étapes, *aucune* surprise.',
-    intro: 'Une méthode pensée pour éliminer les risques tôt, vous tenir informé et livrer un logiciel qui continue de fonctionner après le lancement.',
+    intro:
+      'Une méthode pensée pour éliminer les risques tôt, vous tenir informé et livrer un logiciel qui continue de fonctionner après le lancement.',
     steps: [
       {
         title: 'Découverte & besoins',
@@ -399,7 +438,8 @@ export const dict: Dict = {
       ['Multilingue', 'Des produits disponibles dans jusqu’à 46 langues ; ce site en douze.'],
     ],
     ecosystemTitle: 'L’écosystème technologique',
-    ecosystemIntro: 'Les technologies utilisées dans les réalisations ci-dessus, avec le nombre de projets qui les emploient. Sélectionnez-en une pour voir où.',
+    ecosystemIntro:
+      'Les technologies utilisées dans les réalisations ci-dessus, avec le nombre de projets qui les emploient. Sélectionnez-en une pour voir où.',
     ecosystemHint: 'Sélectionnez une technologie',
     usedIn: 'Utilisée dans {n} projets',
     categories: {
@@ -524,7 +564,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   devdna: {
     summary: '',
-    problem: 'Un profil GitHub est une liste de dépôts. Il dit peu de choses sur la façon dont quelqu’un construit, ce qu’il privilégie et comment cela a évolué.',
+    problem:
+      'Un profil GitHub est une liste de dépôts. Il dit peu de choses sur la façon dont quelqu’un construit, ce qu’il privilégie et comment cela a évolué.',
     approach:
       'DevDNA fait au plus sept requêtes à l’API publique par profil, les analyse avec des fonctions pures testées et dessine tout en SVG, réutilisé pour la page et les exports.',
     features: [
@@ -559,7 +600,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   agentoffice: {
     summary: '',
-    problem: 'Comment une équipe logicielle livre vraiment, de la planification à la revue, aux tests et à la mise en production, est difficile à imaginer depuis un backlog.',
+    problem:
+      'Comment une équipe logicielle livre vraiment, de la planification à la revue, aux tests et à la mise en production, est difficile à imaginer depuis un backlog.',
     approach:
       'Un moteur déterministe avance minute simulée par minute pendant que cinq rôles planifient, développent, relisent, testent et publient dans un bureau virtuel.',
     features: [
@@ -576,7 +618,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   netvision: {
     summary: '',
-    problem: 'Charger une page web fait intervenir DNS, TCP, TLS et HTTP sur une douzaine de machines, et presque personne ne l’a jamais vu se produire.',
+    problem:
+      'Charger une page web fait intervenir DNS, TCP, TLS et HTTP sur une douzaine de machines, et presque personne ne l’a jamais vu se produire.',
     approach:
       'Un modèle réseau pédagogique anime chaque paquet sur son vrai chemin, avec une explication en langage clair et un inspecteur de paquets à chaque étape.',
     features: [
@@ -593,8 +636,10 @@ export const projects: Record<string, ProjectCopy> = {
   },
   'computer-inside': {
     summary: '',
-    problem: 'On explique les processeurs avec des schémas-blocs. Lecture, décodage et exécution restent abstraits tant qu’on ne peut pas les parcourir soi-même.',
-    approach: 'Un processeur 8 bits inventé avec son propre jeu d’instructions, un assembleur à deux passes et un débogueur qui annule exactement n’importe quelle instruction.',
+    problem:
+      'On explique les processeurs avec des schémas-blocs. Lecture, décodage et exécution restent abstraits tant qu’on ne peut pas les parcourir soi-même.',
+    approach:
+      'Un processeur 8 bits inventé avec son propre jeu d’instructions, un assembleur à deux passes et un débogueur qui annule exactement n’importe quelle instruction.',
     features: [
       'Assemblez des programmes avec étiquettes, commentaires et directives',
       'Avancez pas à pas dans la lecture, le décodage et l’exécution, avec registres, drapeaux et mémoire',
@@ -609,7 +654,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   'earth-timeline': {
     summary: '',
-    problem: 'L’histoire est souvent enseignée comme des listes de dates, sans idée de l’endroit et du moment des événements les uns par rapport aux autres.',
+    problem:
+      'L’histoire est souvent enseignée comme des listes de dates, sans idée de l’endroit et du moment des événements les uns par rapport aux autres.',
     approach:
       'Quarante-huit événements bilingues sur un globe orthographique dessiné en canvas, avec une échelle de temps qui donne plus de place aux siècles récents qu’au passé lointain.',
     features: [
@@ -627,14 +673,18 @@ export const projects: Record<string, ProjectCopy> = {
   'physics-universe': {
     summary: '',
     problem: 'Les formules de physique s’apprennent sur papier et sont rarement comparées à ce que fait réellement une simulation.',
-    approach: 'Quatre expériences intégrées avec une méthode de Runge–Kutta d’ordre quatre, mesurées en direct et comparées aux formules des manuels.',
+    approach:
+      'Quatre expériences intégrées avec une méthode de Runge–Kutta d’ordre quatre, mesurées en direct et comparées aux formules des manuels.',
     features: [
       'Projectile, pendule, ressort et collisions',
       'Réglez vitesse, angle, gravité et frottement de l’air',
       'Valeurs mesurées à côté des valeurs théoriques',
       'Des relevés d’énergie pour voir ce qui se conserve',
     ],
-    challenges: ['Une numérique stable avec un intégrateur RK4 et des impulsions de collision', 'Périodes et portées mesurées à partir de la simulation elle-même'],
+    challenges: [
+      'Une numérique stable avec un intégrateur RK4 et des impulsions de collision',
+      'Périodes et portées mesurées à partir de la simulation elle-même',
+    ],
     architecture: ['Paramètres', 'Intégrateur RK4', 'Modèles physiques', 'Mesures', 'Canvas'],
   },
   'git-universe': {
@@ -656,7 +706,8 @@ export const projects: Record<string, ProjectCopy> = {
   'sql-xray': {
     summary: '',
     problem: 'Les développeurs écrivent des requêtes sans voir ce que la base de données en fait : index et plans ressemblent à de la magie.',
-    approach: 'Un petit moteur pédagogique avec un tokenizer, un parseur, un planificateur et un exécuteur qui compte les lignes entrant et sortant de chaque étape.',
+    approach:
+      'Un petit moteur pédagogique avec un tokenizer, un parseur, un planificateur et un exécuteur qui compte les lignes entrant et sortant de chaque étape.',
     features: [
       'Tokens, plan et étapes pour chaque requête',
       'Activez un index et comparez les lignes lues',
@@ -672,40 +723,53 @@ export const projects: Record<string, ProjectCopy> = {
   trafficlab: {
     summary: '',
     problem: 'On débat de l’intérêt des feux adaptatifs face aux minuteurs fixes, sans les mesurer.',
-    approach: 'Une simulation déterministe d’une ville en grille où les voitures prennent le plus court chemin, et deux stratégies de feux comparées sur la même demande.',
+    approach:
+      'Une simulation déterministe d’une ville en grille où les voitures prennent le plus court chemin, et deux stratégies de feux comparées sur la même demande.',
     features: [
       'Lancez, avancez pas à pas et réinitialisez la ville',
       'Minuteurs fixes ou feux adaptés aux files d’attente',
       'Une demande de calme à chargée',
       'Les deux stratégies comparées sur 1 500 pas',
     ],
-    challenges: ['Des comparaisons équitables : la même demande déterministe pour les deux stratégies', 'Des pas de simulation purs, testés indépendamment du dessin'],
+    challenges: [
+      'Des comparaisons équitables : la même demande déterministe pour les deux stratégies',
+      'Des pas de simulation purs, testés indépendamment du dessin',
+    ],
     architecture: ['Grille & demande', 'Plus courts chemins', 'Stratégie de feux', 'Pas de simulation', 'Mesures'],
   },
   'web-xray': {
     summary: '',
-    problem: 'Les problèmes de qualité d’une page, comme les scripts bloquants, les niveaux de titres sautés ou les champs sans libellé, se cachent dans le code source.',
-    approach: 'Des fonctions d’analyse pures sur n’importe quel document, analysé avec DOMParser : rien ne s’exécute et rien ne quitte le navigateur.',
+    problem:
+      'Les problèmes de qualité d’une page, comme les scripts bloquants, les niveaux de titres sautés ou les champs sans libellé, se cachent dans le code source.',
+    approach:
+      'Des fonctions d’analyse pures sur n’importe quel document, analysé avec DOMParser : rien ne s’exécute et rien ne quitte le navigateur.',
     features: [
       'Structure : éléments, profondeur, images, scripts, formulaires et taille',
       'Le plan des titres, avec les niveaux sautés comptés',
       'Des conseils triés par importance',
       'Deux pages d’exemple pour commencer',
     ],
-    challenges: ['Analyser du HTML non fiable en sécurité : pas de scripts, pas de réseau', 'Transformer un rapport brut en conseils ordonnés et actionnables'],
+    challenges: [
+      'Analyser du HTML non fiable en sécurité : pas de scripts, pas de réseau',
+      'Transformer un rapport brut en conseils ordonnés et actionnables',
+    ],
     architecture: ['HTML collé', 'DOMParser', 'Analyse', 'Conseils', 'Rapport'],
   },
   algoverse: {
     summary: '',
     problem: 'Les algorithmes sont enseignés avec des images statiques, alors que leur comportement n’apparaît qu’en parcourant chaque étape.',
-    approach: 'Chaque algorithme enregistre des instantanés pendant son exécution ; l’interface les rejoue en avant et en arrière, avec une explication à chaque étape.',
+    approach:
+      'Chaque algorithme enregistre des instantanés pendant son exécution ; l’interface les rejoue en avant et en arrière, avec une explication à chaque étape.',
     features: [
       'Six algorithmes de tri, recherche linéaire et dichotomique',
       'Parcours en largeur, en profondeur et Dijkstra sur une grille avec murs et coûts',
       'Lecture, pause et pas en avant ou en arrière à trois vitesses',
       'Des jeux de données déterministes et reproductibles',
     ],
-    challenges: ['Enregistrer des traces pour pouvoir revenir exactement en arrière', 'Une même boucle de recherche partagée par trois algorithmes de graphe'],
+    challenges: [
+      'Enregistrer des traces pour pouvoir revenir exactement en arrière',
+      'Une même boucle de recherche partagée par trois algorithmes de graphe',
+    ],
     architecture: ['Données déterministes', 'Algorithme', 'Trace d’instantanés', 'Lecture', 'Explication'],
   },
 };

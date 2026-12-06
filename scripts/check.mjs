@@ -52,7 +52,10 @@ for (const page of pages) {
   if (!/<html lang="[^"]+" dir="(ltr|rtl)"/.test(html)) fail(page, 'missing lang/dir');
   if (page.startsWith('ar/') && !html.includes('dir="rtl"')) fail(page, 'Arabic page is not RTL');
   if (!/<title>[^<]{10,}<\/title>/.test(html)) fail(page, 'missing or short title');
-  if (!/<meta name="description" content="[^"]{40,}"/.test(html)) fail(page, 'missing or short description');
+  // Length is weighted: a CJK character carries about as much as two Latin ones.
+  const desc = html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? '';
+  const weight = [...desc].reduce((n, ch) => n + (/[\u3000-\u9fff\uff00-\uffef]/.test(ch) ? 2 : 1), 0);
+  if (weight < 40) fail(page, 'missing or short description');
   const noindex = html.includes('name="robots" content="noindex"');
   if (!noindex) {
     indexable++;

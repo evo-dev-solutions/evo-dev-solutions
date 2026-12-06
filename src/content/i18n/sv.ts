@@ -228,7 +228,12 @@ export const dict: Dict = {
       desktop: {
         title: 'Skrivbordsprogram',
         lead: 'Inbyggda skrivbordsprogram för Windows, macOS och Linux: snabba att starta, snåla med minnet och säkra med lokala filer.',
-        list: ['Plattformsoberoende skrivbordsappar', 'Inbyggd prestanda med Rust', 'Lokala verktyg som fungerar offline', 'Installationsprogram och automatiska uppdateringar'],
+        list: [
+          'Plattformsoberoende skrivbordsappar',
+          'Inbyggd prestanda med Rust',
+          'Lokala verktyg som fungerar offline',
+          'Installationsprogram och automatiska uppdateringar',
+        ],
         body: [
           'Vi bygger skrivbordsprogram med Rust och moderna verktygslådor som Tauri och egui: små installationsfiler, omedelbar start och en bråkdel av minnet som en typisk Electron-app använder.',
           'Filerna stannar på datorn om inte användaren bestämmer något annat, med uttryckliga behörigheter för allt som rör nätverket.',
@@ -252,7 +257,11 @@ export const dict: Dict = {
           'Vi integrerar AI där det hjälper mätbart: skriva utkast, klassificera, extrahera, assistera. Planer godkänns innan något körs, och varje åtgärd lämnar ett spår som går att kontrollera.',
           'Kostnaderna har ett tak, nycklarna stannar på servern, svaren grundas i er data och varje funktion har en reservlösning när modellen har fel eller inte är tillgänglig.',
         ],
-        outcomes: ['Användningsfall rangordnade efter värde och risk', 'Godkännandesteg och spårbarhet inbyggt', 'Svarskvalitet utvärderad före lansering'],
+        outcomes: [
+          'Användningsfall rangordnade efter värde och risk',
+          'Godkännandesteg och spårbarhet inbyggt',
+          'Svarskvalitet utvärderad före lansering',
+        ],
       },
       cloud: {
         title: 'Backend, moln och DevOps',
@@ -262,7 +271,11 @@ export const dict: Dict = {
           'Vi designar API:er kring er verksamhet, modellerar fel uttryckligen (tidsgränser, omförsök, köer) och testar det beteende som spelar roll, inte bara den lyckliga vägen.',
           'Varje driftsättning ska vara tråkig: automatiserad, upprepbar och reversibel, med förhandsmiljöer och övervakning från dag ett.',
         ],
-        outcomes: ['Dokumenterade, versionerade API:er', 'Automatiserade pipelines för bygge, test och driftsättning', 'En migreringsplan som aldrig stoppar verksamheten'],
+        outcomes: [
+          'Dokumenterade, versionerade API:er',
+          'Automatiserade pipelines för bygge, test och driftsättning',
+          'En migreringsplan som aldrig stoppar verksamheten',
+        ],
       },
       systems: {
         title: 'System och prestanda',
@@ -282,7 +295,11 @@ export const dict: Dict = {
           'Bra verktyg förklarar vad de ska göra innan de gör det och lämnar bevis efteråt. Våra förhandsvisar sin plan, verifierar sitt resultat och sparar ett kvitto.',
           'Vi automatiserar det arbete som ert team upprepar varje vecka: rapporter, dokument, mediebearbetning, releaser, kontroller.',
         ],
-        outcomes: ['Timmar av manuellt arbete ersatta av ett kommando', 'Verifierbara resultat, inte tysta skript', 'Verktyg som ert team kan köra och bygga ut'],
+        outcomes: [
+          'Timmar av manuellt arbete ersatta av ett kommando',
+          'Verifierbara resultat, inte tysta skript',
+          'Verktyg som ert team kan köra och bygga ut',
+        ],
       },
       design: {
         title: 'Produktdesign och 3D',
@@ -457,7 +474,14 @@ export const dict: Dict = {
     featuresOther: 'Något annat det måste kunna?',
     budgetQuestion: 'Vilken budget har du i tankarna?',
     budgetNote: 'I euro eller motsvarande i din valuta. Det hjälper oss bara att föreslå rätt omfattning.',
-    budgets: { b1: 'Under 10 000', b2: '10 000 – 25 000', b3: '25 000 – 50 000', b4: '50 000 – 100 000', b5: 'Över 100 000', undecided: 'Inte bestämt än' },
+    budgets: {
+      b1: 'Under 10 000',
+      b2: '10 000 – 25 000',
+      b3: '25 000 – 50 000',
+      b4: '50 000 – 100 000',
+      b5: 'Över 100 000',
+      undecided: 'Inte bestämt än',
+    },
     timelineQuestion: 'När vill du lansera?',
     timelines: { asap: 'Inom en månad', q1: 'Om 1–3 månader', q2: 'Om 3–6 månader', later: 'Om mer än 6 månader', flexible: 'Flexibelt' },
     name: 'Ditt namn',
@@ -559,7 +583,8 @@ export const projects: Record<string, ProjectCopy> = {
   },
   agentoffice: {
     summary: 'Ett mjukvaruföretag som drivs av agenter: planering, kanban, granskningar, tester och releaser i ett virtuellt kontor i realtid.',
-    problem: 'Hur ett mjukvaruteam verkligen levererar, från planering till granskning, test och release, är svårt att föreställa sig utifrån en backlog.',
+    problem:
+      'Hur ett mjukvaruteam verkligen levererar, från planering till granskning, test och release, är svårt att föreställa sig utifrån en backlog.',
     approach:
       'En seedad, tickbaserad motor flyttar fram en simulerad minut i taget medan fem roller planerar, bygger, granskar, testar och släpper i ett virtuellt kontor.',
     features: [
@@ -594,7 +619,8 @@ export const projects: Record<string, ProjectCopy> = {
   'computer-inside': {
     summary: 'Titta in i en processor: assemblera, stega och spola tillbaka en påhittad 8-bitarsprocessor, och lös sedan utmaningar.',
     problem: 'Processorer förklaras med blockdiagram. Hämtning, avkodning och exekvering förblir abstrakta tills man kan stega igenom dem själv.',
-    approach: 'En påhittad 8-bitarsprocessor med egen instruktionsuppsättning, en tvåpassagesassembler och en debugger som kan ångra varje instruktion exakt.',
+    approach:
+      'En påhittad 8-bitarsprocessor med egen instruktionsuppsättning, en tvåpassagesassembler och en debugger som kan ångra varje instruktion exakt.',
     features: [
       'Assemblera program med etiketter, kommentarer och direktiv',
       'Stega genom hämtning, avkodning och exekvering, med register, flaggor och minne',
@@ -683,7 +709,8 @@ export const projects: Record<string, ProjectCopy> = {
     architecture: ['Rutnät och efterfrågan', 'Kortaste vägar', 'Ljusstrategi', 'Simuleringssteg', 'Mätningar'],
   },
   'web-xray': {
-    summary: 'Klistra in en webbsida och se dess struktur, rubrikdisposition och de tips som spelar roll: blockerande skript, saknad alt-text, fält utan etikett.',
+    summary:
+      'Klistra in en webbsida och se dess struktur, rubrikdisposition och de tips som spelar roll: blockerande skript, saknad alt-text, fält utan etikett.',
     problem: 'Kvalitetsproblem på en sida, som blockerande skript, överhoppade rubriknivåer och fält utan etikett, gömmer sig i källkoden.',
     approach: 'Rena analysfunktioner över valfritt dokument, tolkat med DOMParser, så att inget körs och inget lämnar webbläsaren.',
     features: [
@@ -692,13 +719,17 @@ export const projects: Record<string, ProjectCopy> = {
       'Tips ordnade efter hur mycket de betyder',
       'Två exempelsidor att börja med',
     ],
-    challenges: ['Att analysera opålitlig HTML säkert: inga skript, inget nätverk', 'Att göra en rå rapport till råd som är ordnade och går att agera på'],
+    challenges: [
+      'Att analysera opålitlig HTML säkert: inga skript, inget nätverk',
+      'Att göra en rå rapport till råd som är ordnade och går att agera på',
+    ],
     architecture: ['Inklistrad HTML', 'DOMParser', 'Analys', 'Tips', 'Rapport'],
   },
   algoverse: {
     summary: 'Följ sex sorteringar, två sökningar och tre grafsökningar steg för steg, framåt och bakåt, med en förklaring i varje steg.',
     problem: 'Algoritmer lärs ut med statiska bilder, medan deras beteende bara syns när man kan gå igenom varje steg.',
-    approach: 'Varje algoritm sparar ögonblicksbilder medan den körs; gränssnittet spelar upp dem framåt och bakåt, med en förklaring för varje steg.',
+    approach:
+      'Varje algoritm sparar ögonblicksbilder medan den körs; gränssnittet spelar upp dem framåt och bakåt, med en förklaring för varje steg.',
     features: [
       'Sex sorteringsalgoritmer, linjär och binär sökning',
       'Bredden först, djupet först och Dijkstra på ett rutnät med väggar och kostnader',
