@@ -1,0 +1,396 @@
+{
+  "codecity": {
+    "commits": 28,
+    "runtimeDependencies": [
+      "d3-hierarchy"
+    ],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 33,
+    "e2eTests": 9,
+    "jsGzipKB": 24.4,
+    "cssGzipKB": 4,
+    "typescriptLines": 2934,
+    "features": [
+      "webgl2",
+      "canvas2d",
+      "svg",
+      "github-api",
+      "local-storage",
+      "pointer-events",
+      "keyboard",
+      "animation-loop",
+      "clipboard"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "devdna": {
+    "commits": 20,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 23,
+    "e2eTests": 8,
+    "jsGzipKB": 15.1,
+    "cssGzipKB": 3.2,
+    "typescriptLines": 1779,
+    "features": [
+      "canvas2d",
+      "svg",
+      "github-api",
+      "local-storage",
+      "keyboard",
+      "animation-loop",
+      "clipboard",
+      "file-api"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "systemlab": {
+    "commits": 14,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 9,
+    "e2eTests": 10,
+    "jsGzipKB": 22.9,
+    "cssGzipKB": 4.7,
+    "typescriptLines": 2876,
+    "features": [
+      "svg",
+      "workers",
+      "local-storage",
+      "pointer-events",
+      "keyboard",
+      "animation-loop",
+      "clipboard",
+      "file-api"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "agentoffice": {
+    "commits": 15,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 8,
+    "e2eTests": 7,
+    "jsGzipKB": 15.6,
+    "cssGzipKB": 3.4,
+    "typescriptLines": 1826,
+    "features": [
+      "canvas2d",
+      "svg",
+      "local-storage",
+      "keyboard",
+      "animation-loop"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "netvision": {
+    "commits": 13,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 8,
+    "e2eTests": 6,
+    "jsGzipKB": 12.1,
+    "cssGzipKB": 2.9,
+    "typescriptLines": 1514,
+    "features": [
+      "svg",
+      "local-storage",
+      "keyboard",
+      "animation-loop"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "computer-inside": {
+    "commits": 12,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 29,
+    "e2eTests": 7,
+    "jsGzipKB": 7.8,
+    "cssGzipKB": 1.5,
+    "typescriptLines": 1320,
+    "features": [
+      "local-storage"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "earth-timeline": {
+    "commits": 1,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 22,
+    "e2eTests": 5,
+    "jsGzipKB": 13.5,
+    "cssGzipKB": 2,
+    "typescriptLines": 1909,
+    "features": [
+      "canvas2d",
+      "local-storage",
+      "pointer-events",
+      "keyboard",
+      "animation-loop",
+      "clipboard"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "physics-universe": {
+    "commits": 1,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 16,
+    "e2eTests": 5,
+    "jsGzipKB": 6.9,
+    "cssGzipKB": 1.8,
+    "typescriptLines": 992,
+    "features": [
+      "canvas2d",
+      "local-storage",
+      "animation-loop"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "git-universe": {
+    "commits": 1,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 15,
+    "e2eTests": 4,
+    "jsGzipKB": 4.3,
+    "cssGzipKB": 1.7,
+    "typescriptLines": 591,
+    "features": [
+      "svg",
+      "local-storage"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "sql-xray": {
+    "commits": 1,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 10,
+    "e2eTests": 4,
+    "jsGzipKB": 4,
+    "cssGzipKB": 1.7,
+    "typescriptLines": 521,
+    "features": [
+      "local-storage"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "trafficlab": {
+    "commits": 3,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 7,
+    "e2eTests": 4,
+    "jsGzipKB": 3.8,
+    "cssGzipKB": 1.7,
+    "typescriptLines": 547,
+    "features": [
+      "canvas2d",
+      "local-storage",
+      "animation-loop"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "web-xray": {
+    "commits": 2,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "linkedom",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 8,
+    "e2eTests": 5,
+    "jsGzipKB": 4,
+    "cssGzipKB": 1.6,
+    "typescriptLines": 453,
+    "features": [
+      "local-storage"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "algoverse": {
+    "commits": 1,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 17,
+    "e2eTests": 7,
+    "jsGzipKB": 7.6,
+    "cssGzipKB": 1.9,
+    "typescriptLines": 1030,
+    "features": [
+      "canvas2d",
+      "local-storage"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  }
+}
