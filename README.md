@@ -31,8 +31,8 @@ Fifteen open-source web experiences that make complex systems visible, all under
 | 10 | [PhysicsUniverse](https://github.com/evo-dev-solutions/physics-universe) | ✅ Live            | [/physics-universe/](https://evo-dev-solutions.netlify.app/physics-universe/) |
 | 11 | [GitUniverse](https://github.com/evo-dev-solutions/git-universe)         | ✅ Live            | [/git-universe/](https://evo-dev-solutions.netlify.app/git-universe/)         |
 | 12 | [SQL X-Ray](https://github.com/evo-dev-solutions/sql-xray)               | ✅ Live            | [/sql-xray/](https://evo-dev-solutions.netlify.app/sql-xray/)                 |
-| 13 | TrafficLab                                                               | 🛠 In the workshop | —                                                                             |
-| 14 | Web X-Ray                                                                | 🛠 In the workshop | —                                                                             |
+| 13 | [TrafficLab](https://github.com/evo-dev-solutions/trafficlab)            | ✅ Live            | [/trafficlab/](https://evo-dev-solutions.netlify.app/trafficlab/)             |
+| 14 | [Web X-Ray](https://github.com/evo-dev-solutions/web-xray)               | ✅ Live            | [/web-xray/](https://evo-dev-solutions.netlify.app/web-xray/)                 |
 | 15 | AlgoVerse                                                                | 🛠 In the workshop | —                                                                             |
 
 Every demo opens in English and switches to French in one click (`?lang=fr`); the choice is shared across the portal and all projects.
