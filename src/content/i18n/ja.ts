@@ -5,7 +5,7 @@ export const dict: Dict = {
   dir: 'ltr',
   name: '日本語',
   meta: {
-    title: 'Evo Dev Solutions — 非凡を、エンジニアリングする',
+    title: 'EvoDev Solutions — 未来を、あなたの味方に',
     description:
       'Web プラットフォーム、iOS・Android アプリ、Windows・macOS・Linux 向けデスクトップソフト、AI エージェント、システムツールを開発するソフトウェアスタジオ。App Store と Google Play で公開中のアプリと、数十のオープンソースプロジェクト。',
     workTitle: 'ケーススタディ',
@@ -25,12 +25,12 @@ export const dict: Dict = {
     close: '閉じる',
     language: '言語',
     theme: 'ライトテーマとダークテーマを切り替える',
-    home: 'Evo Dev Solutions ホーム',
+    home: 'EvoDev Solutions ホーム',
   },
   langSuggest: { text: 'このサイトは日本語でご覧いただけます。', accept: '日本語で読む', dismiss: '閉じる' },
   hero: {
     kicker: 'ソフトウェアスタジオ · Web · モバイル · デスクトップ · AI',
-    title: '*非凡*を、つくる。',
+    title: '未来を、あなたの*味方*に。',
     subtitle: '世界中の意欲的な企業のために、卓越した Web アプリケーション、モバイル体験、インテリジェントなデジタルプロダクトを設計・開発します。',
     ctaPrimary: 'プロジェクトを相談する',
     ctaSecondary: '実績を見る',
@@ -385,7 +385,7 @@ export const dict: Dict = {
     kicker: 'スタジオについて',
     title: 'ひとつのスタジオで、*すべて*のプラットフォームを。',
     intro:
-      'Evo Dev Solutions は、Web、スマートフォン、デスクトップ、サーバー向けのソフトウェアを設計・開発・リリースします。戦略、デザイン、エンジニアリング、リリースをひとつ屋根の下で行うので、工程の間で何も失われません。',
+      'EvoDev Solutions は、Web、スマートフォン、デスクトップ、サーバー向けのソフトウェアを設計・開発・リリースします。戦略、デザイン、エンジニアリング、リリースをひとつ屋根の下で行うので、工程の間で何も失われません。',
     partner:
       '私たちは技術パートナーとして働きます。ブリーフを問い直し、トレードオフをわかりやすい言葉で説明し、リリース後も責任を持ち続けます。世界中のお客様とリモートで、英語またはフランス語でご一緒しています。',
     principlesTitle: '私たちのつくり方',
@@ -466,7 +466,7 @@ export const dict: Dict = {
     details: 'ほかにお伝えいただきたいことは？',
     detailsPlaceholder: 'リンク、既存システム、制約、締め切りなど…',
     optional: '任意',
-    consent: 'お問い合わせへの回答のために、Evo Dev Solutions がこの情報を保管することに同意します。',
+    consent: 'お問い合わせへの回答のために、EvoDev Solutions がこの情報を保管することに同意します。',
     privacy: 'Netlify Forms により HTTPS で送信されます。回答のためだけに使用し、共有や販売は一切しません。',
     back: '戻る',
     next: '次へ',
@@ -491,7 +491,7 @@ export const dict: Dict = {
     built: 'このサイト自体がケーススタディです：厳格な TypeScript、手書きの WebGL2、フレームワークなし、ランタイム依存なし。',
     source: 'ソースコードを見る',
     languages: '言語',
-    rights: 'Evo Dev Solutions。オープンソースプロジェクトはそれぞれのライセンスに従います。',
+    rights: 'EvoDev Solutions。オープンソースプロジェクトはそれぞれのライセンスに従います。',
     status: 'オープンソースプロダクト',
   },
   thanks: {

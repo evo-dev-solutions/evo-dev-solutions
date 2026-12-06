@@ -1,17 +1,19 @@
 <div align="center">
 
-# Evo Dev Solutions
+<img src="src/public/brand/logo.svg" alt="EvoDev Solutions — L’avenir à votre avantage" width="360">
 
-**Engineering the extraordinary.**
+# EvoDev Solutions
+
+**L'avenir à votre avantage.** · _The future, to your advantage._
 
 The studio website: web platforms, iOS and Android apps, desktop software, AI agents and systems tools, with every piece of work linked and verifiable. Twelve languages, one URL.
 
 [**▶ evo-dev-solutions.netlify.app**](https://evo-dev-solutions.netlify.app/) · [GitHub organization](https://github.com/evo-dev-solutions)
 
 [![CI](https://github.com/evo-dev-solutions/evo-dev-solutions/actions/workflows/ci.yml/badge.svg)](https://github.com/evo-dev-solutions/evo-dev-solutions/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-7cf0d2.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-36618D.svg)](LICENSE)
 
-<img src="docs/portal.jpg" alt="Home page of the Evo Dev Solutions website: the headline “Engineering the extraordinary” beside a drawing of a web dashboard" width="100%">
+<img src="docs/portal.jpg" alt="Home page of the EvoDev Solutions website: the slogan “The future, to your advantage” beside a drawing of a web dashboard" width="100%">
 
 </div>
 
@@ -74,7 +76,7 @@ scripts/     build, assemble, checks, scans, OG renderer, local server
 tests/       unit/ and e2e/
 ```
 
-Further reading: [design system](docs/DESIGN-SYSTEM.md) · [decisions](DECISIONS.md)
+Further reading: [brand charter](docs/CHARTE-GRAPHIQUE.md) · [design system](docs/DESIGN-SYSTEM.md) · [decisions](DECISIONS.md)
 
 ## Performance and accessibility
 
@@ -90,4 +92,4 @@ Changes are tested on branches through free Netlify Deploy Previews. Production 
 
 ## License
 
-[MIT](LICENSE) © Evo Dev Solutions
+[MIT](LICENSE) © EvoDev Solutions

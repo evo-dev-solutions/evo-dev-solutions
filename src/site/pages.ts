@@ -29,7 +29,7 @@ export const homePage = (c: Ctx): Page => ({
   bodyClass: 'page-home',
   body: String(html`${hero(c)}${proof(c)}${services(c)}${work(c)}${openSource(c)}${lab(c)}${process(c)}${studio(c)}${contact(c)}`),
   jsonLd: [
-    { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Evo Dev Solutions', url: absolute(homePath(c.l)), inLanguage: c.dict.tag },
+    { '@context': 'https://schema.org', '@type': 'WebSite', name: 'EvoDev Solutions', url: absolute(homePath(c.l)), inLanguage: c.dict.tag },
     {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
@@ -135,7 +135,7 @@ export const workPage = (c: Ctx, slug: string): Page => {
   `;
   return {
     path: workPath(c.l, slug),
-    title: `${p.name} — ${summary.split(/[:.]/)[0]} | Evo Dev Solutions`,
+    title: `${p.name} — ${summary.split(/[:.]/)[0]} | EvoDev Solutions`,
     description: `${summary} ${copy.approach}`.slice(0, 300),
     alternates: alternatesFor((l) => workPath(l, slug)),
     image: `/og/${slug}.jpg`,
@@ -153,14 +153,14 @@ export const workPage = (c: Ctx, slug: string): Page => {
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
         isAccessibleForFree: true,
         license: 'https://opensource.org/licenses/MIT',
-        author: { '@type': 'Organization', name: 'Evo Dev Solutions', url: `${ORIGIN}/` },
+        author: { '@type': 'Organization', name: 'EvoDev Solutions', url: `${ORIGIN}/` },
         ...(repo ? { sameAs: repo } : {}),
       },
       {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Evo Dev Solutions', item: absolute(homePath(c.l)) },
+          { '@type': 'ListItem', position: 1, name: 'EvoDev Solutions', item: absolute(homePath(c.l)) },
           { '@type': 'ListItem', position: 2, name: c.dict.nav.openSource, item: `${absolute(homePath(c.l))}#open-source` },
           { '@type': 'ListItem', position: 3, name: p.name, item: absolute(workPath(c.l, slug)) },
         ],
@@ -222,7 +222,7 @@ export const servicePage = (c: Ctx, id: ServiceId): Page => {
   `;
   return {
     path: servicePath(c.l, id),
-    title: `${s.title} — Evo Dev Solutions`,
+    title: `${s.title} — EvoDev Solutions`,
     description: `${s.lead} ${s.body[0]}`.slice(0, 300),
     alternates: alternatesFor((l) => servicePath(l, id)),
     bodyClass: 'page-service',
@@ -234,7 +234,7 @@ export const servicePage = (c: Ctx, id: ServiceId): Page => {
         name: s.title,
         description: s.lead,
         serviceType: s.list.join(', '),
-        provider: { '@type': 'Organization', name: 'Evo Dev Solutions', url: `${ORIGIN}/` },
+        provider: { '@type': 'Organization', name: 'EvoDev Solutions', url: `${ORIGIN}/` },
         areaServed: 'Worldwide',
       },
     ],
@@ -243,7 +243,7 @@ export const servicePage = (c: Ctx, id: ServiceId): Page => {
 
 export const thanksPage = (c: Ctx): Page => ({
   path: thanksPath(c.l),
-  title: `${plain(c.dict.thanks.title)} — Evo Dev Solutions`,
+  title: `${plain(c.dict.thanks.title)} — EvoDev Solutions`,
   description: c.dict.thanks.text,
   noindex: true,
   alternates: alternatesFor(thanksPath),
@@ -254,7 +254,7 @@ export const thanksPage = (c: Ctx): Page => ({
 
 export const notFoundPage = (c: Ctx): Page => ({
   path: '/404.html',
-  title: `${c.dict.notFound.title} — Evo Dev Solutions`,
+  title: `${c.dict.notFound.title} — EvoDev Solutions`,
   description: c.dict.notFound.text,
   noindex: true,
   bodyClass: 'page-plain',

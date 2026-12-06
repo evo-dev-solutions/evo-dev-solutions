@@ -1,32 +1,38 @@
-/* Design tokens. Documented in docs/DESIGN-SYSTEM.md.
-   Colour: one luminous signal (phosphor teal) on graphite, or a deep teal on drafting paper.
-   Every text colour pair below meets WCAG AA (4.5:1) on --bg, --bg-2 and --bg-3. */
+/* Design tokens: the brand charter (docs/CHARTE-GRAPHIQUE.md) translated to CSS.
+   Colour comes from the logo: EvoDev ink #222931 and Solutions blue #36618D, on white.
+   Dark theme: the ink becomes the surface and the blue is lifted to Blue 300 for contrast.
+   Every text colour pair below meets WCAG AA (4.5:1) on --bg, --bg-2 and --bg-3 (checked by tests/unit/brand.test.ts). */
 :root {
-  /* Colour (dark, the default) */
-  --bg: #0b0c0e;
-  --bg-2: #111215;
-  --bg-3: #18191d;
-  --ink: #edebe6;
-  --ink-2: #a8a7a1;
-  --ink-3: #8b8a85;
-  --line: rgba(237, 235, 230, 0.1);
-  --line-2: rgba(237, 235, 230, 0.2);
-  --signal: #7cf0d2;
-  --signal-2: #55dcbb;
-  --signal-soft: rgba(124, 240, 210, 0.12);
-  --on-signal: #052019;
-  --warm: #ffb86b;
-  --danger: #ff8f80;
-  --shadow: 0 40px 90px -40px rgba(0, 0, 0, 0.75);
-  --canvas-ink: 237, 235, 230;
-  --canvas-signal: 124, 240, 210;
+  /* Brand colours, fixed in both themes (logo): fills such as primary buttons use the exact logo blue. */
+  --brand-ink: #222931;
+  --brand-blue: #36618d;
+  --brand-blue-hover: #4675a8;
+  --on-brand: #ffffff;
+
+  /* Colour (dark): ink surfaces, Blue 300 signal */
+  --bg: #1a2028;
+  --bg-2: #222931;
+  --bg-3: #2a323c;
+  --ink: #f5f7f9;
+  --ink-2: #c9ced4;
+  --ink-3: #a3abb5;
+  --line: rgba(245, 247, 249, 0.1);
+  --line-2: rgba(245, 247, 249, 0.2);
+  --signal: #8fb0d6;
+  --signal-2: #b8cde5;
+  --signal-soft: rgba(143, 176, 214, 0.14);
+  --on-signal: #17283a;
+  --warm: #f2b46b;
+  --danger: #ff9a8c;
+  --shadow: 0 40px 90px -40px rgba(10, 14, 19, 0.8);
+  --canvas-ink: 245, 247, 249;
+  --canvas-signal: 143, 176, 214;
   color-scheme: dark;
 
   /* Typography */
   --font-sans:
-    'Hanken Grotesk', 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans', 'Noto Sans CJK SC',
-    'Microsoft YaHei', sans-serif;
-  --font-serif: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
+    'Montserrat', 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans', 'Noto Sans CJK SC', 'Microsoft YaHei',
+    sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --step--2: clamp(0.72rem, 0.7rem + 0.1vw, 0.78rem);
   --step--1: clamp(0.84rem, 0.8rem + 0.15vw, 0.92rem);
@@ -35,11 +41,11 @@
   --step-2: clamp(1.5rem, 1.2rem + 1.3vw, 2.3rem);
   --step-3: clamp(2rem, 1.4rem + 2.6vw, 3.6rem);
   --step-4: clamp(2.6rem, 1.5rem + 4.8vw, 6rem);
-  --step-hero: clamp(3.1rem, 0.9rem + 9vw, 10.5rem);
-  --leading-tight: 0.94;
+  --step-hero: clamp(2.5rem, 0.8rem + 6.4vw, 7.6rem);
+  --leading-tight: 1.02;
   --leading-snug: 1.15;
   --leading-body: 1.6;
-  --tracking-display: -0.045em;
+  --tracking-display: -0.03em;
   --tracking-mono: 0.14em;
 
   /* Space (4px base) */
@@ -75,63 +81,65 @@
      --bp-s: 600px; --bp-m: 900px; --bp-l: 1200px; --bp-xl: 1600px */
 }
 
-/* Light theme: drafting paper. Applied when chosen, or when the system prefers light and no choice was made. */
+/* Light theme: the logo's own setting, ink and blue on white. Applied when chosen, or when the system prefers light and no choice was made. */
 :root[data-theme='light'] {
-  --bg: #f3f1ea;
-  --bg-2: #ebe8df;
-  --bg-3: #e2ded3;
-  --ink: #121316;
-  --ink-2: #4a4a47;
-  --ink-3: #62615c;
-  --line: rgba(18, 19, 22, 0.12);
-  --line-2: rgba(18, 19, 22, 0.24);
-  --signal: #0a7864;
-  --signal-2: #075f4f;
-  --signal-soft: rgba(10, 120, 100, 0.1);
+  --bg: #ffffff;
+  --bg-2: #f5f7f9;
+  --bg-3: #ebeff3;
+  --ink: #222931;
+  --ink-2: #4a5360;
+  --ink-3: #5c6571;
+  --line: rgba(34, 41, 49, 0.12);
+  --line-2: rgba(34, 41, 49, 0.24);
+  --signal: #36618d;
+  --signal-2: #2b4e72;
+  --signal-soft: rgba(54, 97, 141, 0.1);
   --on-signal: #ffffff;
+  --brand-blue-hover: #2b4e72;
   --warm: #9a5200;
   --danger: #b3261e;
-  --shadow: 0 40px 80px -45px rgba(40, 30, 10, 0.35);
-  --canvas-ink: 18, 19, 22;
-  --canvas-signal: 10, 120, 100;
+  --shadow: 0 40px 80px -45px rgba(34, 41, 49, 0.3);
+  --canvas-ink: 34, 41, 49;
+  --canvas-signal: 54, 97, 141;
   color-scheme: light;
 }
 @media (prefers-color-scheme: light) {
   :root:not([data-theme]) {
-    --bg: #f3f1ea;
-    --bg-2: #ebe8df;
-    --bg-3: #e2ded3;
-    --ink: #121316;
-    --ink-2: #4a4a47;
-    --ink-3: #62615c;
-    --line: rgba(18, 19, 22, 0.12);
-    --line-2: rgba(18, 19, 22, 0.24);
-    --signal: #0a7864;
-    --signal-2: #075f4f;
-    --signal-soft: rgba(10, 120, 100, 0.1);
+    --bg: #ffffff;
+    --bg-2: #f5f7f9;
+    --bg-3: #ebeff3;
+    --ink: #222931;
+    --ink-2: #4a5360;
+    --ink-3: #5c6571;
+    --line: rgba(34, 41, 49, 0.12);
+    --line-2: rgba(34, 41, 49, 0.24);
+    --signal: #36618d;
+    --signal-2: #2b4e72;
+    --signal-soft: rgba(54, 97, 141, 0.1);
     --on-signal: #ffffff;
+    --brand-blue-hover: #2b4e72;
     --warm: #9a5200;
     --danger: #b3261e;
-    --shadow: 0 40px 80px -45px rgba(40, 30, 10, 0.35);
-    --canvas-ink: 18, 19, 22;
-    --canvas-signal: 10, 120, 100;
+    --shadow: 0 40px 80px -45px rgba(34, 41, 49, 0.3);
+    --canvas-ink: 34, 41, 49;
+    --canvas-signal: 54, 97, 141;
     color-scheme: light;
   }
 }
 
-/* Scripts without Latin italics: emphasis is carried by colour and weight instead of a serif italic. */
+/* CJK and Arabic: system or self-hosted script fonts, Montserrat for Latin words. */
 :root[data-locale='ja'] {
-  --font-sans: 'Hanken Grotesk', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Noto Sans JP', 'Noto Sans CJK JP', 'Meiryo', sans-serif;
+  --font-sans: 'Montserrat', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Noto Sans JP', 'Noto Sans CJK JP', 'Meiryo', sans-serif;
   --tracking-display: -0.02em;
   --leading-tight: 1.08;
 }
 :root[data-locale='zh'] {
-  --font-sans: 'Hanken Grotesk', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
+  --font-sans: 'Montserrat', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
   --tracking-display: -0.02em;
   --leading-tight: 1.08;
 }
 :root[data-locale='ar'] {
-  --font-sans: 'IBM Plex Sans Arabic', 'Hanken Grotesk', 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+  --font-sans: 'IBM Plex Sans Arabic', 'Montserrat', 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
   --tracking-display: 0;
   --tracking-mono: 0.04em;
   --leading-tight: 1.15;

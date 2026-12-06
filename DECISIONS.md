@@ -2,9 +2,18 @@
 
 Choices made while redesigning the studio website (branch `feat/portfolio-redesign`), with the reason for each.
 
+## Brand (logo and charter)
+
+- **The provided logo is the source of the identity** ([docs/CHARTE-GRAPHIQUE.md](docs/CHARTE-GRAPHIQUE.md)): ink `#222931` and blue `#36618D`, sampled from the logo, on white, in Montserrat. The logo was supplied as a raster, so it was redrawn as vector SVGs: monogram geometry measured, wordmark from Montserrat's own outlines. The original is kept in `docs/brand-logo-original.png`.
+- **The name is written "EvoDev Solutions"**, as in the logo. Technical addresses keep `evo-dev-solutions`.
+- **The slogan "L'avenir à votre avantage" replaces the old headline** in all 12 languages. Each version follows the address form already used on the site in that language (votre, Ihrem, tu, tuo, din, 你).
+- **Montserrat replaces Hanken Grotesk and Instrument Serif.** Emphasis is now the logo blue in the same face, like "Solutions", instead of a serif italic.
+- **Dark theme kept**, built from the logo ink. The logo blue is too dark on ink for text (2.27:1), so dark-theme accents use Blue 300 `#8FB0D6`, while filled buttons keep the exact logo blue with white text.
+- **The site still follows the system theme.** The light theme is the logo's own setting and the version used for share images.
+
 ## Content and claims
 
-- **Every work item is real and linked.** The portfolio covers three sources, all presented as Evo Dev Solutions work: the 13 live open-source products of the `evo-dev-solutions` organization, the public repositories of the studio's lead engineer on GitHub, and the published mobile apps (Google Play developer "Stack Attack", App Store developer id6826295588). As the brief asked, no person is named. Each item links to its repository, store listing or live demo, and a unit test fails if a link is missing or not HTTPS.
+- **Every work item is real and linked.** The portfolio covers three sources, all presented as EvoDev Solutions work: the 13 live open-source products of the `evo-dev-solutions` organization, the public repositories of the studio's lead engineer on GitHub, and the published mobile apps (Google Play developer "Stack Attack", App Store developer id6826295588). As the brief asked, no person is named. Each item links to its repository, store listing or live demo, and a unit test fails if a link is missing or not HTTPS.
 - **No invented clients, testimonials or business metrics.** Figures on the site come from public sources and are rounded down: 7 store apps, 6,600+ installs (6,630 counted), 49 projects, 572 GitHub stars, 6 platforms. Snapshot data lives in `src/content/generated/`: `node scripts/scan-catalog.mjs` refreshes the repositories and store listings, and `npm run scan` refreshes the measured facts (tests, bundle sizes) of the live products.
 - **The organization's 13 products share one section** ("Open source"), as asked, rather than repeating them in the main work index.
 - **Fewer screenshots, more drawn illustrations.** Capabilities, services and case pages use hand-written SVG drawings (`src/site/art.ts`) that animate only on screen. Screenshots remain only where they prove a shipped product (store apps, live demos).

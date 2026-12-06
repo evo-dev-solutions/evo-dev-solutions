@@ -128,6 +128,22 @@ test('no horizontal overflow on a small phone, in any language', async () => {
     const { page } = await open(path, { width: 375 });
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     assert.ok(overflow <= 1, `${path}: ${overflow}px horizontal overflow`);
+    // Right-to-left pages overflow to the left, which scrollWidth doesn't show: look for clipped text instead.
+    const clipped = await page.evaluate(() => {
+      const w = document.documentElement.clientWidth;
+      const out: string[] = [];
+      for (const el of document.querySelectorAll('main a, main h1, main h2, main h3, main p, footer a, footer p')) {
+        if (el.closest('[aria-hidden="true"], .sr-only, .skip, [hidden]')) continue;
+        // Inside a scroller or a clipping box, off-screen items are intended.
+        let p = el.parentElement;
+        while (p && p !== document.body && !/(auto|scroll|hidden|clip)/.test(getComputedStyle(p).overflowX)) p = p.parentElement;
+        if (p && p !== document.body) continue;
+        const r = el.getBoundingClientRect();
+        if (r.width > 0 && r.height > 0 && (r.left < -1 || r.right > w + 1)) out.push((el.textContent ?? '').trim().slice(0, 30));
+      }
+      return out;
+    });
+    assert.deepEqual(clipped, [], `${path}: text clipped at the viewport edge`);
     await page.close();
   }
 });

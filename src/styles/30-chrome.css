@@ -30,20 +30,28 @@
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
-  font-weight: 650;
-  letter-spacing: -0.01em;
+  gap: 0.55rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
   text-decoration: none;
   white-space: nowrap;
 }
+/* Logo colours: ink and blue in the light theme, white and Blue 300 on dark (CHARTE-GRAPHIQUE.md). */
 .logo {
-  width: 1.75rem;
-  height: 1.75rem;
-  fill: none;
-  stroke: var(--signal);
-  stroke-width: 2.4;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  width: auto;
+  height: 1.45rem;
+  aspect-ratio: 438 / 304;
+}
+.logo__ink {
+  fill: var(--ink);
+}
+.logo__blue,
+.brand__sol {
+  fill: var(--signal);
+  color: var(--signal);
+}
+.brand__evo {
+  color: var(--ink);
 }
 .nav {
   margin-inline: auto;
@@ -222,20 +230,54 @@
   border-top: var(--hairline);
   overflow: hidden;
 }
-.site-footer__wordmark {
-  font-size: clamp(3.5rem, 15vw, 15rem);
-  font-weight: 650;
-  line-height: 0.86;
-  letter-spacing: -0.055em;
-  color: transparent;
-  -webkit-text-stroke: 1px var(--line-2);
+/* The full logo lockup, as drawn in docs/brand-logo-original.png: monogram, name, slogan between two rules.
+   The slogan is the page language's version of "L'avenir à votre avantage". */
+.lockup {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-s);
   margin-block-end: var(--space-2xl);
-  user-select: none;
+  text-align: center;
+}
+.lockup .logo {
+  height: clamp(4.5rem, 3rem + 6vw, 8rem);
+}
+.lockup__name {
+  font-size: clamp(2rem, 1rem + 4.4vw, 4.6rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+.lockup__tagline {
+  display: flex;
+  align-items: center;
+  gap: var(--space-m);
+  font-size: clamp(0.95rem, 0.75rem + 0.9vw, 1.5rem);
+  text-wrap: balance;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+}
+.lockup__tagline::before,
+.lockup__tagline::after {
+  content: '';
+  flex: none;
+  width: clamp(1rem, 5vw, 4rem);
+  border-top: 2px solid var(--signal);
 }
 .site-footer__grid {
   display: grid;
   grid-template-columns: 2fr 1fr 1.6fr 1fr;
   gap: var(--space-xl);
+}
+.site-footer__grid > * {
+  min-width: 0;
+}
+@media (max-width: 600px) {
+  /* The two-column product list needs the full width on phones. */
+  .site-footer__grid > :nth-child(3) {
+    grid-column: 1 / -1;
+  }
 }
 .site-footer__tagline {
   font-size: var(--step-1);

@@ -6,7 +6,7 @@ export const dict: Dict = {
   dir: 'ltr',
   name: 'Norsk',
   meta: {
-    title: 'Evo Dev Solutions — Ingeniørkunst for det ekstraordinære',
+    title: 'EvoDev Solutions — Fremtiden til din fordel',
     description:
       'Programvarestudio som bygger nettplattformer, apper for iOS og Android, skrivebordsprogrammer for Windows, macOS og Linux, KI-agenter og systemverktøy. Apper på App Store og Google Play, dusinvis av åpen kildekode-prosjekter.',
     workTitle: 'casestudie',
@@ -26,12 +26,12 @@ export const dict: Dict = {
     close: 'Lukk',
     language: 'Språk',
     theme: 'Bytt mellom lyst og mørkt tema',
-    home: 'Evo Dev Solutions, forsiden',
+    home: 'EvoDev Solutions, forsiden',
   },
   langSuggest: { text: 'Dette nettstedet finnes på norsk.', accept: 'Les på norsk', dismiss: 'Lukk' },
   hero: {
     kicker: 'Programvarestudio · nett · mobil · skrivebord · KI',
-    title: 'Ingeniørkunst for det *ekstraordinære*.',
+    title: 'Fremtiden til din *fordel*.',
     subtitle:
       'Vi designer og utvikler enestående nettapplikasjoner, mobile opplevelser og intelligente digitale produkter for ambisiøse virksomheter over hele verden.',
     ctaPrimary: 'Start et prosjekt',
@@ -405,7 +405,7 @@ export const dict: Dict = {
     kicker: 'Studioet',
     title: 'Ett studio, *alle* plattformer.',
     intro:
-      'Evo Dev Solutions designer, utvikler og leverer programvare for nettet, mobiler, datamaskiner og servere. Strategi, design, utvikling og lansering er under samme tak, så ingenting går tapt underveis.',
+      'EvoDev Solutions designer, utvikler og leverer programvare for nettet, mobiler, datamaskiner og servere. Strategi, design, utvikling og lansering er under samme tak, så ingenting går tapt underveis.',
     partner:
       'Vi jobber som teknisk partner: vi utfordrer briefen, forklarer avveiningene på klart språk og er fortsatt ansvarlige etter lansering. Vi jobber eksternt med kunder over hele verden, på engelsk eller fransk.',
     principlesTitle: 'Slik bygger vi',
@@ -493,7 +493,7 @@ export const dict: Dict = {
     details: 'Noe mer vi bør vite?',
     detailsPlaceholder: 'Lenker, eksisterende systemer, begrensninger, frister…',
     optional: 'valgfritt',
-    consent: 'Jeg godtar at Evo Dev Solutions lagrer disse opplysningene for å svare på henvendelsen min.',
+    consent: 'Jeg godtar at EvoDev Solutions lagrer disse opplysningene for å svare på henvendelsen min.',
     privacy: 'Sendt over HTTPS med Netlify Forms. Brukes bare til å svare deg, deles eller selges aldri.',
     back: 'Tilbake',
     next: 'Fortsett',
@@ -518,7 +518,7 @@ export const dict: Dict = {
     built: 'Dette nettstedet er sin egen casestudie: streng TypeScript, håndskrevet WebGL2, ingen rammeverk, ingen kjøretidsavhengigheter.',
     source: 'Les kildekoden',
     languages: 'Språk',
-    rights: 'Evo Dev Solutions. Åpen kildekode-prosjekter under egne lisenser.',
+    rights: 'EvoDev Solutions. Åpen kildekode-prosjekter under egne lisenser.',
     status: 'Åpen kildekode-produkter',
   },
   thanks: {

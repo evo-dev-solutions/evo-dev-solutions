@@ -23,6 +23,7 @@ export const icons = {
 };
 
 /** The studio mark: a delta (change) drawn as an open "A", from the original favicon. */
+/** The ED monogram of the logo (docs/CHARTE-GRAPHIQUE.md): E in ink, D in blue. Colours come from CSS. */
 export const logo = raw(
-  '<svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M6 25 16 6l10 19"/><path d="M11 18.5h10"/></svg>',
+  '<svg class="logo" viewBox="0 0 438 304" aria-hidden="true" focusable="false"><path class="logo__ink" d="M0 0H201V50H60V121H200V171H60V253H201V304H0Z"/><path class="logo__blue" d="M225 0H286A152 152 0 0 1 286 304H225V253H286A101 101 0 0 0 286 51H225Z"/></svg>',
 );

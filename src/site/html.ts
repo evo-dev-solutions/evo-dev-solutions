@@ -23,7 +23,7 @@ const render = (v: Value): string => {
 export const html = (strings: TemplateStringsArray, ...values: Value[]) =>
   raw(strings.reduce((out, s, i) => out + s + (i < values.length ? render(values[i]!) : ''), ''));
 
-/** Renders "Engineering the *extraordinary*." with the starred part in <em>. */
+/** Renders "The future, to your *advantage*." with the starred part in <em>. */
 export const emphasis = (s: string) => raw(escape(s).replace(/\*([^*]+)\*/g, '<em>$1</em>'));
 
 /** Plain text of an emphasised string (for meta tags and labels). */

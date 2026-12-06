@@ -5,7 +5,7 @@ export const dict: Dict = {
   dir: 'ltr',
   name: 'Deutsch',
   meta: {
-    title: 'Evo Dev Solutions — Das Außergewöhnliche, präzise entwickelt',
+    title: 'EvoDev Solutions — Die Zukunft zu Ihrem Vorteil',
     description:
       'Softwarestudio für Webplattformen, iOS- und Android-Apps, Desktop-Software für Windows, macOS und Linux, KI-Agenten und Systemwerkzeuge. Apps im App Store und bei Google Play, dutzende Open-Source-Projekte.',
     workTitle: 'Fallstudie',
@@ -25,12 +25,12 @@ export const dict: Dict = {
     close: 'Schließen',
     language: 'Sprache',
     theme: 'Zwischen hellem und dunklem Design wechseln',
-    home: 'Evo Dev Solutions, Startseite',
+    home: 'EvoDev Solutions, Startseite',
   },
   langSuggest: { text: 'Diese Website ist auf Deutsch verfügbar.', accept: 'Auf Deutsch lesen', dismiss: 'Schließen' },
   hero: {
     kicker: 'Softwarestudio · Web · Mobile · Desktop · KI',
-    title: 'Wir entwickeln das *Außergewöhnliche*.',
+    title: 'Die Zukunft zu Ihrem *Vorteil*.',
     subtitle:
       'Wir konzipieren und entwickeln herausragende Webanwendungen, mobile Erlebnisse und intelligente digitale Produkte für ambitionierte Unternehmen weltweit.',
     ctaPrimary: 'Projekt starten',
@@ -407,7 +407,7 @@ export const dict: Dict = {
     kicker: 'Das Studio',
     title: 'Ein Studio, *jede* Plattform.',
     intro:
-      'Evo Dev Solutions konzipiert, entwickelt und veröffentlicht Software für das Web, Smartphones, Desktops und Server. Strategie, Design, Engineering und Release bleiben unter einem Dach, damit zwischen ihnen nichts verloren geht.',
+      'EvoDev Solutions konzipiert, entwickelt und veröffentlicht Software für das Web, Smartphones, Desktops und Server. Strategie, Design, Engineering und Release bleiben unter einem Dach, damit zwischen ihnen nichts verloren geht.',
     partner:
       'Wir arbeiten als technischer Partner: Wir hinterfragen das Briefing, erklären Abwägungen in klarer Sprache und bleiben nach dem Start verantwortlich. Kunden weltweit sind willkommen; wir arbeiten remote auf Englisch oder Französisch.',
     principlesTitle: 'Wie wir bauen',
@@ -496,7 +496,7 @@ export const dict: Dict = {
     details: 'Was sollten wir sonst noch wissen?',
     detailsPlaceholder: 'Links, bestehende Systeme, Einschränkungen, Fristen…',
     optional: 'optional',
-    consent: 'Ich bin einverstanden, dass Evo Dev Solutions diese Angaben speichert, um meine Anfrage zu beantworten.',
+    consent: 'Ich bin einverstanden, dass EvoDev Solutions diese Angaben speichert, um meine Anfrage zu beantworten.',
     privacy: 'Per HTTPS über Netlify Forms gesendet. Nur zur Beantwortung verwendet, nie weitergegeben oder verkauft.',
     back: 'Zurück',
     next: 'Weiter',
@@ -521,7 +521,7 @@ export const dict: Dict = {
     built: 'Diese Website ist ihre eigene Fallstudie: striktes TypeScript, handgeschriebenes WebGL2, kein Framework, keine Laufzeitabhängigkeit.',
     source: 'Quellcode lesen',
     languages: 'Sprachen',
-    rights: 'Evo Dev Solutions. Open-Source-Projekte unter ihren eigenen Lizenzen.',
+    rights: 'EvoDev Solutions. Open-Source-Projekte unter ihren eigenen Lizenzen.',
     status: 'Open-Source-Produkte',
   },
   thanks: {
