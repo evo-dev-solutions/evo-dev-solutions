@@ -118,16 +118,12 @@
   }
 }
 .hero__title {
-  max-width: 12ch;
+  max-width: 13ch;
   font-size: var(--step-hero);
-  font-weight: 640;
+  font-weight: 700;
   line-height: var(--leading-tight);
   letter-spacing: var(--tracking-display);
   text-wrap: balance;
-}
-.hero__title em {
-  letter-spacing: -0.03em;
-  padding-inline-end: 0.04em;
 }
 /* CJK glyphs are square and wrap anywhere: a narrower measure keeps the title clear of the 3D figure. */
 :root[data-locale='ja'] .hero__title,
@@ -226,7 +222,7 @@
     top: calc(var(--header-h) + 4rem);
   }
   .hero[data-hero-fallback] .hero__fallback {
-    opacity: 0.4; /* a backdrop behind the text, as the particles are on phones */
+    opacity: 0.22; /* a faint backdrop behind the text, as the particles are on phones */
   }
   .hero__meta {
     display: none;

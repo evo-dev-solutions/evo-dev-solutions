@@ -356,9 +356,9 @@ export const heroGlyph = (id: ServiceId) => {
     .replace(/<animate(?:Motion)?\b[^>]*>.*?<\/animate(?:Motion)?>/g, '');
   const style = `
     .ln,.ln2,.sig{fill:none;stroke-linecap:round;stroke-linejoin:round}
-    .ln{stroke:#9aa3a7;stroke-width:1.6} .ln2{stroke:#ffffff;stroke-width:2.6} .sig{stroke:#7cf0d2;stroke-width:3.2}
-    .bg{fill:#101315} .soft,.soft-bg{fill:#1b2225} .mute{fill:#6d777b} .ink{fill:#ffffff} .fsig{fill:#7cf0d2} .fsig-soft{fill:#2a5a50}
+    .ln{stroke:#9aa2ac;stroke-width:1.6} .ln2{stroke:#f5f7f9;stroke-width:2.6} .sig{stroke:#8fb0d6;stroke-width:3.2}
+    .bg{fill:#1a2028} .soft,.soft-bg{fill:#2a323c} .mute{fill:#6b7480} .ink{fill:#f5f7f9} .fsig{fill:#8fb0d6} .fsig-soft{fill:#2b4e72}
     .grid,.dash{display:none} .anim{display:none}
-    text{font:600 11px monospace;fill:#c8d0d3} .tx-big{font-size:15px;fill:#fff} .tx-sig{fill:#7cf0d2} .tx-on{fill:#0b0c0e}`;
+    text{font:600 11px monospace;fill:#c9ced4} .tx-big{font-size:15px;fill:#fff} .tx-sig{fill:#8fb0d6} .tx-on{fill:#17283a}`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420"><style>${style}</style>${body}</svg>`;
 };

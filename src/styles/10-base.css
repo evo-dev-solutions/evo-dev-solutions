@@ -81,19 +81,10 @@ button {
 main:focus {
   outline: none;
 }
+/* Emphasis follows the logo: the key word in Solutions blue, same face and weight ("EvoDev Solutions"). */
 em {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: -0.01em;
-  color: var(--signal);
-}
-:root[data-locale='ja'] em,
-:root[data-locale='zh'] em,
-:root[data-locale='ar'] em {
-  font-family: inherit;
   font-style: normal;
-  font-weight: inherit;
+  color: var(--signal);
 }
 strong {
   font-weight: 650;
@@ -164,4 +155,12 @@ strong {
   word-break: auto-phrase;
   /* A single long phrase (ソフトウェアアーキテクチャ) may still break rather than overflow a narrow screen. */
   overflow-wrap: anywhere;
+}
+
+/* Long compound words (Norwegian, German, Swedish) can be wider than a phone in Montserrat: hyphenate headings there. */
+@media (max-width: 600px) {
+  :is(h1, h2, h3, h4) {
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
 }

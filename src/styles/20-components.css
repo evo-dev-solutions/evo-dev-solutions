@@ -48,13 +48,13 @@
   transform: translateY(1px);
 }
 .btn--signal {
-  background: var(--signal);
-  border-color: var(--signal);
-  color: var(--on-signal);
+  background: var(--brand-blue);
+  border-color: var(--brand-blue);
+  color: var(--on-brand);
 }
 .btn--signal:hover {
-  background: var(--signal-2);
-  border-color: var(--signal-2);
+  background: var(--brand-blue-hover);
+  border-color: var(--brand-blue-hover);
 }
 .btn--ghost:hover {
   border-color: var(--ink);
@@ -283,7 +283,7 @@ a:hover > .link-arrow .icon {
   padding: 0.35rem;
   border: 1px solid var(--line-2);
   border-radius: 1.1rem;
-  background: #050506;
+  background: #12171d;
   box-shadow: var(--shadow);
   transform: translateZ(40px);
 }

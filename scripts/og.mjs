@@ -14,24 +14,28 @@ const art = (id) => `data:image/svg+xml;base64,${readFileSync(join(ROOT, 'dist/a
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const projects = JSON.parse(readFileSync(join(ROOT, 'projects.json'), 'utf8')).filter((p) => p.status === 'live');
 
+const MARK =
+  '<svg viewBox="0 0 438 304"><path fill="#222931" d="M0 0H201V50H60V121H200V171H60V253H201V304H0Z"/><path fill="#36618D" d="M225 0H286A152 152 0 0 1 286 304H225V253H286A101 101 0 0 0 286 51H225Z"/></svg>';
+
+// Brand charter (docs/CHARTE-GRAPHIQUE.md): white, EvoDev ink #222931, Solutions blue #36618D, Montserrat.
 const card = ({ kicker, title, text, glyph }) => `<!doctype html><html><head><style>
-@font-face{font-family:H;src:url(${font('hanken-grotesk-latin.woff2')});font-weight:100 900}
-@font-face{font-family:S;src:url(${font('instrument-serif-latin-italic.woff2')});font-style:italic}
-@font-face{font-family:M;src:url(${font('jetbrains-mono-latin.woff2')})}
+@font-face{font-family:M;src:url(${font('montserrat-latin-wght-normal.woff2')});font-weight:100 900}
+@font-face{font-family:J;src:url(${font('jetbrains-mono-latin.woff2')})}
 *{margin:0;box-sizing:border-box}
-body{width:1200px;height:630px;background:#0b0c0d;color:#efece4;font-family:H;position:relative;overflow:hidden}
-.grid{position:absolute;inset:0;background-image:linear-gradient(#1b1d1f 1px,transparent 1px),linear-gradient(90deg,#1b1d1f 1px,transparent 1px);background-size:40px 40px;opacity:.7}
-.glyph{position:absolute;right:-30px;top:110px;width:600px;opacity:.95;border-radius:18px}
-.fade{position:absolute;inset:0;background:linear-gradient(90deg,#0b0c0d 38%,transparent 80%)}
-.in{position:absolute;inset:64px 72px;display:flex;flex-direction:column}
-.brand{display:flex;gap:14px;align-items:center;font-size:26px;font-weight:600}
-.brand svg{width:34px}
-.k{margin-top:auto;font-family:M;font-size:19px;letter-spacing:.12em;text-transform:uppercase;color:#7de8cf}
-h1{margin-top:18px;font-size:76px;line-height:1.02;font-weight:640;letter-spacing:-.03em;max-width:780px}
-h1 em{font-family:S;font-weight:400;color:#7de8cf}
-p{margin-top:22px;font-size:26px;line-height:1.35;color:#b9b6ae;max-width:700px}
-</style></head><body><div class="grid"></div><img class="glyph" src="${glyph}"><div class="fade"></div>
-<div class="in"><div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="#7de8cf" stroke-width="2"><path d="M3 21 12 3l9 18M7 14h10"/></svg>Evo Dev Solutions</div>
+body{width:1200px;height:630px;background:#fff;color:#222931;font-family:M;position:relative;overflow:hidden}
+.band{position:absolute;inset:auto 0 0 0;height:10px;background:linear-gradient(90deg,#222931 0 50%,#36618D 50% 100%)}
+.panel{position:absolute;right:56px;top:150px;width:470px;height:310px;border-radius:14px;overflow:hidden;background:#1a2028}
+.panel img{width:100%;height:100%;object-fit:cover}
+.in{position:absolute;inset:60px 600px 70px 72px;display:flex;flex-direction:column}
+.brand{display:flex;gap:16px;align-items:center;font-size:30px;font-weight:700;letter-spacing:-.015em;white-space:nowrap}
+.brand svg{width:56px}
+.brand b{color:#36618D;font-weight:700}
+.k{margin-top:auto;font-family:J;font-size:17px;letter-spacing:.12em;text-transform:uppercase;color:#36618D}
+h1{margin-top:16px;font-size:60px;line-height:1.04;font-weight:700;letter-spacing:-.03em}
+h1 em{font-style:normal;color:#36618D}
+p{margin-top:18px;font-size:23px;line-height:1.4;color:#4a5360}
+</style></head><body><div class="panel"><img src="${glyph}"></div><div class="band"></div>
+<div class="in"><div class="brand">${MARK}<span>EvoDev <b>Solutions</b></span></div>
 <div class="k">${esc(kicker)}</div><h1>${title}</h1>${text ? `<p>${esc(text)}</p>` : ''}</div></body></html>`;
 
 const browser = await chromium.launch();
@@ -43,9 +47,9 @@ const shoot = async (name, opts) => {
 };
 
 await shoot('default', {
-  kicker: 'Software studio · web · mobile · desktop · AI',
-  title: 'Engineering the <em>extraordinary</em>.',
-  text: 'Web platforms, iOS and Android apps, desktop software, AI agents and systems tools.',
+  kicker: 'Web · mobile · desktop · AI',
+  title: 'The future, to your <em>advantage</em>.',
+  text: 'Web platforms, iOS and Android apps, desktop software and AI agents.',
   glyph: art('web'),
 });
 const glyphs = ['design', 'systems', 'cloud', 'ai', 'automation', 'web', 'desktop', 'mobile'];

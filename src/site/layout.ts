@@ -4,11 +4,11 @@ import { live } from '../content/projects';
 import { LINKS, ORIGIN } from '../content/studio';
 import type { Locale } from '../content/types';
 import type { Ctx, Page } from './context';
-import { escape, html, raw } from './html';
+import { escape, html, plain, raw } from './html';
 import { icons, logo } from './icons';
 import { absolute, homePath, translatePath } from './urls';
 
-const FONT_PRELOAD = ['/fonts/hanken-grotesk-latin.woff2', '/fonts/instrument-serif-latin-italic.woff2'];
+const FONT_PRELOAD = ['/fonts/montserrat-latin-wght-normal.woff2'];
 
 const langMenu = (c: Ctx, page: Page) => html`
   <details class="lang" data-lang-menu>
@@ -40,7 +40,7 @@ const header = (c: Ctx, page: Page) => {
     <a class="skip" href="#main">${n.skip}</a>
     <header class="site-header" data-header>
       <div class="site-header__inner">
-        <a class="brand" href="${home}" aria-label="${n.home}">${logo}<span class="brand__name">Evo Dev Solutions</span></a>
+        <a class="brand" href="${home}" aria-label="${n.home}">${logo}<span class="brand__name"><span class="brand__evo">EvoDev</span> <span class="brand__sol">Solutions</span></span></a>
         <nav class="nav" aria-label="${n.menu}" id="site-nav" data-nav>
           <ul role="list" class="nav__list">
             ${links.map(([href, label]) => html`<li><a class="nav__link" href="${href}">${label}</a></li>`)}
@@ -66,7 +66,11 @@ const footer = (c: Ctx, page: Page) => {
   return html`
     <footer class="site-footer">
       <div class="container">
-        <p class="site-footer__wordmark" aria-hidden="true">Evo Dev<br />Solutions</p>
+        <div class="lockup" aria-hidden="true">
+          ${logo}
+          <p class="lockup__name"><span class="brand__evo">EvoDev</span> <span class="brand__sol">Solutions</span></p>
+          <p class="lockup__tagline">${plain(c.dict.hero.title).replace(/[.。]$/, '')}</p>
+        </div>
         <div class="site-footer__grid">
           <div>
             <p class="site-footer__tagline">${f.tagline}</p>
@@ -110,9 +114,9 @@ const footer = (c: Ctx, page: Page) => {
 const organization = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
-  name: 'Evo Dev Solutions',
+  name: 'EvoDev Solutions',
   url: `${ORIGIN}/`,
-  logo: `${ORIGIN}/favicon.svg`,
+  logo: `${ORIGIN}/brand/avatar.png`,
   sameAs: [LINKS.github],
 };
 
@@ -134,11 +138,11 @@ ${(Object.entries(alternates) as [Locale, string][])
   .map(([l, p]) => `<link rel="alternate" hreflang="${data(l).dict.tag}" href="${absolute(p)}" />`)
   .join('\n')}
 ${alternates.en ? `<link rel="alternate" hreflang="x-default" href="${absolute(alternates.en)}" />` : ''}
-<meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)" />
-<meta name="theme-color" content="#f3f1ea" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1a2028" media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
 <meta name="color-scheme" content="dark light" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Evo Dev Solutions" />
+<meta property="og:site_name" content="EvoDev Solutions" />
 <meta property="og:title" content="${escape(page.title)}" />
 <meta property="og:description" content="${escape(page.description)}" />
 <meta property="og:url" content="${url}" />
@@ -148,6 +152,7 @@ ${alternates.en ? `<link rel="alternate" hreflang="x-default" href="${absolute(a
 <meta property="og:locale" content="${t.tag.replace('-', '_')}" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <link rel="manifest" href="/site.webmanifest" />
 ${fontsFor.map((f) => `<link rel="preload" href="${f}" as="font" type="font/woff2" crossorigin />`).join('\n')}
 <link rel="stylesheet" href="${c.assets.css}" />

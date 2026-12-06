@@ -117,13 +117,17 @@ async function build() {
     join(DIST, 'site.webmanifest'),
     JSON.stringify(
       {
-        name: 'Evo Dev Solutions',
-        short_name: 'Evo Dev',
+        name: 'EvoDev Solutions',
+        short_name: 'EvoDev',
         start_url: '/',
         display: 'browser',
-        background_color: '#0b0c0e',
-        theme_color: '#0b0c0e',
-        icons: [{ src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml' }],
+        background_color: '#ffffff',
+        theme_color: '#222931',
+        icons: [
+          { src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml' },
+          { src: '/brand/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: '/brand/icon-512.png', sizes: '512x512', type: 'image/png' },
+        ],
       },
       null,
       2,
