@@ -72,9 +72,10 @@
   {
     "slug": "physics-universe",
     "name": "PhysicsUniverse",
-    "status": "soon",
-    "en": "An interactive physics laboratory inside the browser.",
-    "fr": "Un laboratoire de physique interactif dans le navigateur."
+    "status": "live",
+    "en": "A physics lab in your browser: launch a projectile, swing a pendulum, bounce a spring and measure against the formulas.",
+    "fr": "Un labo de physique dans le navigateur : lancez un projectile, balancez un pendule, faites rebondir un ressort et mesurez par rapport aux formules.",
+    "repo": "evo-dev-solutions/physics-universe"
   },
   {
     "slug": "git-universe",
