@@ -18,5 +18,5 @@ export const LINKS = {
   repo: 'https://github.com/evo-dev-solutions/evo-dev-solutions',
 };
 
-/** Production origin. Set SITE_ORIGIN=https://evodev-solutions.com once the domain points at the Netlify site. */
-export const ORIGIN = (process.env.SITE_ORIGIN ?? 'https://evo-dev-solutions.netlify.app').replace(/\/$/, '');
+/** Production origin (GitHub Pages). Set SITE_ORIGIN=https://evodev-solutions.com once a custom domain points at it. */
+export const ORIGIN = (process.env.SITE_ORIGIN ?? 'https://evo-dev-solutions.github.io').replace(/\/$/, '');

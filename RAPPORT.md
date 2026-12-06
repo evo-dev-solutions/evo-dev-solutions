@@ -1,6 +1,6 @@
 # Rapport : refonte du site du studio
 
-Production : https://evo-dev-solutions.netlify.app · PR : https://github.com/evo-dev-solutions/evo-dev-solutions/pull/7
+Production : https://evo-dev-solutions.github.io (GitHub Pages depuis le 2026-12-06 ; l'ancienne adresse Netlify n'est plus mise à jour) · PR : https://github.com/evo-dev-solutions/evo-dev-solutions/pull/7
 
 ## Fait
 
