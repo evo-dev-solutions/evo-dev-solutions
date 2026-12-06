@@ -30,7 +30,7 @@ for (const p of projects.filter((p) => p.status === 'live')) {
     dir = join(ROOT, '.projects', p.slug);
     rmSync(dir, { recursive: true, force: true });
     execSync(`git clone --depth 1 https://github.com/${p.repo}.git ${JSON.stringify(dir)}`, { stdio: 'inherit' });
-    execSync('npm ci --no-audit --no-fund', { cwd: dir, stdio: 'inherit' });
+    execSync(existsSync(join(dir, 'package-lock.json')) ? 'npm ci --no-audit --no-fund' : 'npm install --no-audit --no-fund', { cwd: dir, stdio: 'inherit' });
   }
   if (!skipBuild || dir.includes('.projects')) execSync('npm run build', { cwd: dir, stdio: 'inherit' });
   const dist = join(dir, 'dist');
