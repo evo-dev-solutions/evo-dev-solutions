@@ -1,6 +1,6 @@
 // Entry module. Small, always-loaded behaviour lives here; every heavy experience (hero, capability stage,
 // lab experiments, technology map, inquiry) is a separate chunk loaded only when it is about to be seen.
-import { onVisible, prefersReducedMotion, qs, qsa } from './util';
+import { onVisible, prefersReducedMotion, qs, qsa, syncSmil } from './util';
 
 const root = document.documentElement;
 
@@ -282,11 +282,17 @@ function artHosts() {
   if (!hosts.length) return;
   const io = new IntersectionObserver(
     (entries) => {
-      for (const e of entries) e.target.toggleAttribute('data-shown', e.isIntersecting);
+      for (const e of entries) {
+        e.target.toggleAttribute('data-shown', e.isIntersecting);
+        syncSmil(e.target);
+      }
     },
     { rootMargin: '0px 0px -10% 0px' },
   );
-  hosts.forEach((h) => io.observe(h));
+  hosts.forEach((h) => {
+    syncSmil(h);
+    io.observe(h);
+  });
 }
 
 function lazy() {

@@ -1,4 +1,5 @@
 // Capability explorer: WAI-ARIA tabs (arrow keys, Home/End); the selected capability's illustration is shown.
+import { syncSmil } from './util';
 export function tabs(root: HTMLElement) {
   const list = [...root.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
   const label = root.querySelector('[data-stage-label]');
@@ -13,6 +14,7 @@ export function tabs(root: HTMLElement) {
     const n = list.indexOf(tab) + 1;
     if (label) label.textContent = `FIG. ${String(n).padStart(2, '0')} — ${tab.querySelector('.explorer__name')?.textContent ?? ''}`;
     root.querySelectorAll<HTMLElement>('[data-art]').forEach((a) => a.toggleAttribute('data-inactive', a.dataset.art !== tab.dataset.service));
+    root.querySelectorAll('[data-art-stage], [data-art-host]').forEach(syncSmil);
     tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   };
   list.forEach((tab, i) => {

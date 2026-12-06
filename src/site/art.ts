@@ -350,7 +350,10 @@ export const heroGlyph = (id: ServiceId) => {
   const body = CAPABILITY_ART[id]()
     .replace(/^<svg[^>]*>/, '')
     .replace(/<\/svg>$/, '')
-    .replace(/<circle r="[\d.]+" class="fsig anim">.*?<\/circle>/g, '');
+    .replace(/<circle r="[\d.]+" class="fsig anim">.*?<\/circle>/g, '')
+    // Stills: no SMIL at all (a hidden SMIL element still ticks and repaints every frame).
+    .replace(/<animate(?:Motion)?\b[^>]*\/>/g, '')
+    .replace(/<animate(?:Motion)?\b[^>]*>.*?<\/animate(?:Motion)?>/g, '');
   const style = `
     .ln,.ln2,.sig{fill:none;stroke-linecap:round;stroke-linejoin:round}
     .ln{stroke:#9aa3a7;stroke-width:1.6} .ln2{stroke:#ffffff;stroke-width:2.6} .sig{stroke:#7cf0d2;stroke-width:3.2}

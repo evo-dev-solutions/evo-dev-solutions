@@ -110,3 +110,13 @@ export class CanvasLoop {
     document.removeEventListener('visibilitychange', this.onVisibility);
   }
 }
+
+/** SMIL ignores display:none and keeps repainting, so it is paused unless its host is on screen, its panel is
+ *  the active one and motion is welcome. */
+export const syncSmil = (host: Element) => {
+  const on = host.hasAttribute('data-shown') && !prefersReducedMotion();
+  host.querySelectorAll<SVGSVGElement>('svg').forEach((svg) => {
+    if (on && !svg.closest('[data-inactive]')) svg.unpauseAnimations();
+    else svg.pauseAnimations();
+  });
+};

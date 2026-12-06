@@ -232,7 +232,11 @@ export async function mount(hero: HTMLElement) {
       return { slug: slug!, name: name!, src: src!, href: href! };
     });
   const gl = canvas.getContext('webgl2', { antialias: false, alpha: true, premultipliedAlpha: false, powerPreference: 'high-performance' });
-  if (!gl || !shots.length) {
+  // A software rasteriser (no GPU: SwiftShader, llvmpipe) would spend the CPU on every frame; the static art is better there.
+  const info = gl?.getExtension('WEBGL_debug_renderer_info');
+  const renderer = gl && info ? String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL)) : '';
+  if (!gl || !shots.length || /swiftshader|llvmpipe|softpipe|software/i.test(renderer)) {
+    gl?.getExtension('WEBGL_lose_context')?.loseContext();
     hero.setAttribute('data-hero-fallback', '');
     return;
   }

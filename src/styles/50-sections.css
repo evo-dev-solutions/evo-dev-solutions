@@ -1104,3 +1104,17 @@
     grid-column: 1;
   }
 }
+
+/* Below-the-fold sections skip style, layout and paint until they near the viewport:
+   the home page carries ~3,000 elements of work index, illustrations and form.
+   `auto` keeps the last measured size so the scrollbar doesn't jump back. */
+.services,
+.work,
+.opensource,
+.lab,
+.process,
+.studio,
+.contact {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1400px;
+}
