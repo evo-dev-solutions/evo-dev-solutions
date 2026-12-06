@@ -66,9 +66,9 @@ export const workPage = (c: Ctx, slug: string): Page => {
   const body = html`
     <article class="case" data-hue="${HUE[slug] ?? 170}">
       <header class="case__hero container">
-        <a class="link-back mono-label" href="${homePath(c.l)}#open-source">${icons.arrowLeft}${t.back}</a>
-        <p class="mono-label case__kicker">${String(records.indexOf(p) + 1).padStart(2, '0')} · ${w.kinds[KIND[slug]!]}</p>
+        <a class="link-back" href="${homePath(c.l)}#open-source">${icons.arrowLeft}${t.back}</a>
         <h1 class="case__title">${p.name}</h1>
+        <p class="mono-label case__kind">${w.kinds[KIND[slug]!]}</p>
         <p class="case__summary">${summary}</p>
         <div class="case__actions">
           <a class="btn btn--signal btn--lg" href="${demoUrl(slug, c.l)}">${w.openDemo}${icons.external}</a>
@@ -176,8 +176,7 @@ export const servicePage = (c: Ctx, id: ServiceId): Page => {
   const body = html`
     <article class="service-page">
       <header class="container case__hero">
-        <a class="link-back mono-label" href="${homePath(c.l)}#services">${icons.arrowLeft}${t.kicker}</a>
-        <p class="mono-label case__kicker">${String(SERVICES.indexOf(meta) + 1).padStart(2, '0')} · ${t.kicker}</p>
+        <a class="link-back" href="${homePath(c.l)}#services">${icons.arrowLeft}${t.kicker}</a>
         <h1 class="case__title case__title--service">${s.title}</h1>
         <p class="case__summary">${s.lead}</p>
         <a class="btn btn--signal btn--lg" href="${homePath(c.l)}#contact">${t.pageCta}${icons.arrow}</a>
@@ -248,7 +247,7 @@ export const thanksPage = (c: Ctx): Page => ({
   noindex: true,
   alternates: alternatesFor(thanksPath),
   bodyClass: 'page-plain',
-  body: String(html`<section class="plain container"><p class="mono-label">${icons.check} 200</p><h1 class="plain__title">${emphasis(c.dict.thanks.title)}</h1>
+  body: String(html`<section class="plain container"><h1 class="plain__title">${emphasis(c.dict.thanks.title)}</h1>
     <p class="plain__text">${c.dict.thanks.text}</p><a class="btn btn--signal" href="${homePath(c.l)}">${c.dict.thanks.home}${icons.arrow}</a></section>`),
 });
 
@@ -258,6 +257,6 @@ export const notFoundPage = (c: Ctx): Page => ({
   description: c.dict.notFound.text,
   noindex: true,
   bodyClass: 'page-plain',
-  body: String(html`<section class="plain container"><p class="mono-label">404</p><h1 class="plain__title">${c.dict.notFound.title}</h1>
+  body: String(html`<section class="plain container"><h1 class="plain__title">${c.dict.notFound.title}</h1>
     <p class="plain__text">${c.dict.notFound.text}</p><a class="btn btn--signal" href="${homePath(c.l)}">${c.dict.notFound.home}${icons.arrow}</a></section>`),
 });

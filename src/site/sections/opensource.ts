@@ -29,7 +29,6 @@ export const openSource = (c: Ctx) => {
     <section class="section opensource" id="open-source" aria-labelledby="os-title">
       <div class="container">
         <header class="section-head">
-          <p class="mono-label section-head__kicker">${t.kicker}</p>
           <h2 class="section-title" id="os-title">${emphasis(t.title)}</h2>
           <p class="section-head__intro">${t.intro}</p>
         </header>
@@ -40,7 +39,7 @@ export const openSource = (c: Ctx) => {
             return html`<li class="os-item reveal">
               <a class="os-item__main" href="${workPath(c.l, p.slug)}">
                 ${raw(mark(p.slug, i))}
-                <span class="mono-label os-item__kind">${String(i + 1).padStart(2, '0')} · ${t.kinds[KIND[p.slug]!]}</span>
+                <span class="mono-label os-item__kind">${t.kinds[KIND[p.slug]!]}</span>
                 <span class="os-item__name">${p.name}</span>
                 <span class="os-item__text">${summaryOf(c.l, p.slug)}</span>
                 <span class="link-arrow os-item__cta">${t.caseStudy}${icons.arrow}</span>

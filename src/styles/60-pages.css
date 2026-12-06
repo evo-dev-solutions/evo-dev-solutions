@@ -9,8 +9,8 @@
   justify-items: start;
   padding-block-end: var(--space-2xl);
 }
-.case__kicker .icon {
-  vertical-align: middle;
+.case__kind {
+  color: var(--signal);
 }
 .case__title {
   font-size: var(--step-hero);
@@ -97,7 +97,7 @@
   height: 7px;
   border-radius: 50%;
   background: var(--signal);
-  box-shadow: 0 0 18px var(--signal);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--signal) 22%, transparent);
   animation: travel 4.5s var(--ease-in-out) infinite;
 }
 @keyframes travel {

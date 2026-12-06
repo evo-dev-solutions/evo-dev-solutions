@@ -88,7 +88,6 @@ export const lab = (c: Ctx) => {
     <section class="section lab" id="lab" aria-labelledby="lab-title">
       <div class="container">
         <header class="section-head">
-          <p class="mono-label section-head__kicker">${t.kicker}</p>
           <h2 class="section-title" id="lab-title">${emphasis(t.title)}</h2>
           <p class="section-head__intro">${t.intro}</p>
         </header>

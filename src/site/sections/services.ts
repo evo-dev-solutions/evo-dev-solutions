@@ -21,7 +21,6 @@ export const services = (c: Ctx) => {
     <section class="section services" id="services" aria-labelledby="services-title">
       <div class="container">
         <header class="section-head">
-          <p class="mono-label section-head__kicker">${t.kicker}</p>
           <h2 class="section-title" id="services-title">${emphasis(t.title)}</h2>
           <p class="section-head__intro">${t.intro}</p>
         </header>

@@ -124,6 +124,9 @@ a:hover > .link-arrow .icon {
   display: inline-flex;
   align-items: center;
   gap: 0.5em;
+  font-size: var(--step--1);
+  font-weight: 500;
+  color: var(--ink-2);
   text-decoration: none;
 }
 .link-back:hover {

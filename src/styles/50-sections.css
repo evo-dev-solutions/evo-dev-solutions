@@ -12,9 +12,6 @@
   row-gap: var(--space-m);
   margin-block-end: var(--space-2xl);
 }
-.section-head__kicker {
-  grid-column: 1 / -1;
-}
 .section-title {
   grid-column: 1 / span 8;
   font-size: var(--step-4);
@@ -118,9 +115,6 @@
 .feature--flip .feature__body {
   grid-column: 1 / span 4;
   grid-row: 1;
-}
-.feature__index {
-  color: var(--signal);
 }
 .feature__title {
   font-size: var(--step-4);

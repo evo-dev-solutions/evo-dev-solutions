@@ -35,7 +35,6 @@ export const work = (c: Ctx) => {
     <section class="section work" id="work" aria-labelledby="work-title">
       <div class="container">
         <header class="section-head">
-          <p class="mono-label section-head__kicker">${t.kicker}</p>
           <h2 class="section-title" id="work-title">${emphasis(t.title)}</h2>
           <p class="section-head__intro">${t.intro}</p>
         </header>
@@ -47,7 +46,7 @@ export const work = (c: Ctx) => {
                 <article class="feature ${i % 2 ? 'feature--flip' : ''}" aria-labelledby="f-${w.id}">
                   <div class="feature__media feature__media--art" data-art-host>${raw(FEATURED_ART[w.id]!())}</div>
                   <div class="feature__body">
-                    <p class="mono-label"><span class="feature__index">${String(i + 1).padStart(2, '0')}</span> · ${t.kinds[w.kind]}</p>
+                    <p class="mono-label">${t.kinds[w.kind]}</p>
                     <h3 class="feature__title" id="f-${w.id}">${w.icon ? html`<img class="app-icon app-icon--lg" src="${w.icon}" alt="" width="56" height="56" loading="lazy" />` : ''}${w.name}</h3>
                     <p class="feature__summary">${t.items[w.id]}</p>
                     <p class="feature__detail">${t.featured[w.id]}</p>
