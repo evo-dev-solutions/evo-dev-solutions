@@ -1,0 +1,228 @@
+.hero {
+  position: relative;
+  display: grid;
+  align-content: end;
+  min-height: max(40rem, min(100svh, 70rem));
+  padding-block: calc(var(--header-h) + var(--space-2xl)) var(--space-3xl);
+  overflow: hidden;
+  isolation: isolate;
+}
+.hero__stage {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.hero__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity var(--dur-cinematic) var(--ease-out);
+}
+.hero[data-hero-ready] .hero__canvas {
+  opacity: 1;
+}
+/* Shown when WebGL2 is unavailable: a still of a live product, framed like a drawing. */
+.hero__fallback {
+  position: absolute;
+  inset-inline-end: 4vw;
+  top: 18%;
+  width: min(46vw, 44rem);
+  opacity: 0;
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+.hero__fallback img {
+  width: 100%;
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius-l);
+  filter: saturate(0.8);
+}
+.hero[data-hero-fallback] .hero__fallback {
+  opacity: 0.85;
+}
+.hero__grid {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: calc(100% / 12) 8rem;
+  mask-image: radial-gradient(ellipse 80% 70% at 60% 40%, #000 0%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 60% 40%, #000 0%, transparent 75%);
+  opacity: 0.55;
+}
+.hero::after {
+  /* Keeps the headline readable over the particles. */
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to top, var(--bg) 4%, transparent 45%), linear-gradient(to right, var(--bg) 0%, transparent 55%);
+  pointer-events: none;
+}
+[dir='rtl'] .hero::after {
+  background: linear-gradient(to top, var(--bg) 4%, transparent 45%), linear-gradient(to left, var(--bg) 0%, transparent 55%);
+}
+.hero__inner {
+  position: relative;
+}
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-block-end: var(--space-l);
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+:root[data-locale='ar'] .eyebrow,
+:root[data-locale='ja'] .eyebrow,
+:root[data-locale='zh'] .eyebrow {
+  font-family: var(--font-sans);
+  text-transform: none;
+  font-size: var(--step--1);
+}
+.pulse {
+  position: relative;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--signal);
+}
+.pulse::after {
+  content: '';
+  position: absolute;
+  inset: -0.35rem;
+  border-radius: 50%;
+  border: 1px solid var(--signal);
+  animation: pulse 2.4s var(--ease-out) infinite;
+}
+@keyframes pulse {
+  from {
+    transform: scale(0.4);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+.hero__title {
+  max-width: 12ch;
+  font-size: var(--step-hero);
+  font-weight: 640;
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+  text-wrap: balance;
+}
+.hero__title em {
+  letter-spacing: -0.03em;
+  padding-inline-end: 0.04em;
+}
+:root[data-locale='ja'] .hero__title,
+:root[data-locale='zh'] .hero__title {
+  max-width: 14em;
+  font-size: clamp(2.6rem, 1rem + 6.2vw, 7.5rem);
+}
+:root[data-locale='de'] .hero__title {
+  max-width: 14ch;
+}
+.hero__sub {
+  max-width: 40ch;
+  margin-block: var(--space-l) var(--space-xl);
+  font-size: var(--step-1);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.hero__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+.hero__figure {
+  position: absolute;
+  inset-inline-end: var(--gutter);
+  top: calc(var(--header-h) + var(--space-xl));
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.45rem var(--space-s) 0.5rem;
+  border-inline-start: 1px solid var(--signal);
+  background: color-mix(in srgb, var(--bg) 78%, transparent);
+  backdrop-filter: blur(6px);
+  text-decoration: none;
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+.hero__figure-name {
+  font-size: var(--step-1);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.hero__figure:hover .hero__figure-name {
+  color: var(--signal);
+}
+.hero__figure[data-switching] {
+  opacity: 0;
+}
+.hero__meta {
+  position: absolute;
+  inset-inline: 0;
+  bottom: var(--space-l);
+  display: flex;
+  justify-content: space-between;
+}
+.hero__scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.hero__scroll-line {
+  position: relative;
+  width: 3rem;
+  height: 1px;
+  background: var(--line-2);
+  overflow: hidden;
+}
+.hero__scroll-line::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--signal);
+  transform: translateX(-100%);
+  animation: scroll-line 2.2s var(--ease-in-out) infinite;
+}
+@keyframes scroll-line {
+  to {
+    transform: translateX(100%);
+  }
+}
+@media (max-width: 900px) {
+  .hero {
+    align-content: end;
+    padding-block-end: var(--space-2xl);
+  }
+  .hero::after {
+    background: linear-gradient(to top, var(--bg) 10%, color-mix(in srgb, var(--bg) 55%, transparent) 60%, transparent 100%);
+  }
+  .hero__figure {
+    top: calc(var(--header-h) + var(--space-m));
+  }
+  .hero__fallback {
+    inset-inline: var(--gutter);
+    width: auto;
+    top: calc(var(--header-h) + 5rem);
+  }
+  .hero__meta {
+    display: none;
+  }
+}
+/* Once the WebGL scene runs, the figure label is pinned to the product's corner in screen space. */
+@media (min-width: 901px) {
+  .hero[data-hero-ready]:not([data-hero-fallback]) .hero__figure {
+    left: 0;
+    right: auto;
+    top: 0;
+    transform: translate(var(--fx, 60vw), var(--fy, 30vh));
+    transition: opacity var(--dur-slow) var(--ease-out);
+  }
+}
