@@ -22,7 +22,6 @@ export const hero = (c: Ctx) => {
         <div class="hero__grid"></div>
       </div>
       <div class="container hero__inner">
-        <p class="eyebrow reveal"><span class="pulse" aria-hidden="true"></span>${t.kicker}</p>
         <h1 class="hero__title" id="hero-title">${emphasis(t.title)}</h1>
         <p class="hero__sub reveal">${t.subtitle}</p>
         <div class="hero__ctas reveal">

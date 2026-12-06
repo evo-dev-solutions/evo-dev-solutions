@@ -42,3 +42,22 @@ Choices made while redesigning the studio website (branch `feat/portfolio-redesi
 - **Inquiry form:** Netlify Forms (`project-inquiry`), five steps, honeypot plus a timing check, validated in `inquiry-logic.ts` (unit-tested). Form detection had to be turned on for the site (it was off: `ignore_html_forms`). It's free.
 - **Open Graph images** are rendered by `scripts/og.mjs` (Playwright) from the site's own fonts and drawings, committed in `src/public/og/`, and checked to exist for every page that references one.
 - **Release policy unchanged:** branch, then pull request, then a Netlify preview (`--alias test-portal`); production only after merge to `main`.
+
+## Impeccable design pass (December 2026)
+
+- **The pass runs on the Impeccable design skill** (impeccable.style), at the user's request. The brand charter wins wherever the two disagree: Montserrat, the logo colours and the JetBrains Mono labels stay, even though the detector calls Montserrat overused.
+- **No label above a heading.** Impeccable treats a small label above a heading as a ban that no brief earns back, and the charter defines the label style without asking for that position. Removed:
+  - the section labels above the seven home-page headings and the chip above the hero title;
+  - the "01 · …" labels above case-study and service titles; a case study keeps its category, now under the title;
+  - the "200" and "404" codes above the thank-you and not-found titles.
+    The labels stay where they carry information: figure numbers, process steps, experiment numbers, product categories and tech stacks.
+- **Numbers only where the order means something.** The 01–13 numbers on product cards and the 01–04 numbers on the selected work are gone. The capability tabs keep theirs, because each matches its "FIG." drawing.
+- **The open-source stats line is a sentence, not a label.** It stays in monospace for the figures but drops the capitals, which made 90 characters hard to read.
+- **Smaller fixes:**
+  - Arabic, Japanese and Chinese labels lose the +0.14em tracking meant for Latin capitals;
+  - the footer slogan gets 1.3 line height;
+  - paragraphs use `text-wrap: pretty`;
+  - the back link looks like a link;
+  - the pipeline's travelling dot uses a ring instead of a blurred glow.
+- **Kept on purpose:** the 0.06em tracking of the logo slogan in the footer lockup, which reproduces the logo.
+- **Result:** the detector found 13 to 21 issues per home page; it now reports only those two brand choices, on every page checked in English, French, Japanese, Chinese and Arabic, at 1440 × 900 and 390 × 844.

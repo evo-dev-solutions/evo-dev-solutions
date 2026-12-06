@@ -46,6 +46,10 @@ dd,
 figure {
   margin: 0;
 }
+/* No single word stranded on a paragraph's last line. */
+p {
+  text-wrap: pretty;
+}
 ul[role='list'],
 ol[role='list'] {
   list-style: none;
@@ -139,6 +143,8 @@ strong {
 :root[data-locale='zh'] .mono-label {
   font-family: var(--font-sans);
   text-transform: none;
+  /* The +0.14em label tracking is for Latin capitals; Arabic and CJK scripts read best untracked. */
+  letter-spacing: 0;
   font-size: var(--step--1);
 }
 [dir='rtl'] .icon--flip,
