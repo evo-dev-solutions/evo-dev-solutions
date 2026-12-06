@@ -66,7 +66,8 @@ const ios = (name: string) => catalog.apps.appStore.find((a) => a.name === name)
 const fromRepo = (name: string, kind: WorkKind, platforms: Platform[], tech: string[], id = name.toLowerCase()): WorkItem => {
   const r = repo(name);
   const links: WorkItem['links'] = [{ kind: 'source', url: r.url }];
-  if (r.homepage && !r.homepage.includes('github.com')) links.unshift({ kind: 'site', url: r.homepage });
+  // Homepages are linked over HTTPS only (GitHub Pages and the hosts in the catalogue all serve it).
+  if (r.homepage && !r.homepage.includes('github.com')) links.unshift({ kind: 'site', url: r.homepage.replace(/^http:\/\//, 'https://') });
   return {
     id,
     name: displayName(name),
