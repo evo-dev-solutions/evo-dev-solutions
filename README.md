@@ -39,7 +39,7 @@ Pre-rendered static HTML, with no framework at runtime.
 ```bash
 npm ci
 npm run dev            # build dist/ and rebuild on change
-npm run serve          # serve dist/ locally (Netlify-like: pretty URLs, 404 page)
+npm run serve -- dist  # serve dist/ locally (Netlify-like: pretty URLs, 404 page)
 npm run build:portal   # website only, into dist/
 npm run build          # website + every live product mounted at /<slug>/, into site/ (what Netlify deploys)
 ```
