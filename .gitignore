@@ -1,4 +1,7 @@
 node_modules/
-site/
-.projects/
+/site/
+/dist/
+/.projects/
+/.shots-tmp/
+.netlify/
 .DS_Store

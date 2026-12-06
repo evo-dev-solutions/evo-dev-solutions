@@ -1,9 +1,9 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
-# One site, one URL: the portal at /, every live project at /<slug>/.
+# One site, one URL: the studio website at / (12 languages), every live product at /<slug>/.
 # Branches and pull requests get free Deploy Previews; production is only updated from validated releases on main.
 [build]
-  command = "node scripts/assemble.mjs"
+  command = "npm run build"
   publish = "site"
 
 [build.environment]

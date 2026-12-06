@@ -1,0 +1,304 @@
+/* Selected work (featured panels with illustrations, app shelf, filterable cards), open-source grid,
+   technology chips and capability pages. */
+
+/* Featured panels */
+.feature__media--art {
+  position: relative;
+  padding: var(--space-m);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--bg-2);
+  background-image: radial-gradient(circle at 1px 1px, var(--line) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+.feature__title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-s);
+}
+.feature__detail {
+  color: var(--ink-2);
+  max-width: 48ch;
+}
+.feature__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs);
+}
+.metric {
+  font-size: var(--step--1);
+  color: var(--ink-2);
+  margin-inline-end: var(--space-xs);
+  white-space: nowrap;
+}
+.metric strong {
+  color: var(--signal);
+  font-weight: 650;
+}
+.platforms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.platform {
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+}
+.app-icon {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 22%;
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+  object-fit: cover;
+}
+.app-icon--lg {
+  width: 56px;
+  height: 56px;
+}
+.app-icon--sm {
+  width: 40px;
+  height: 40px;
+}
+
+/* App shelf */
+.shelf {
+  margin-block-start: var(--section);
+}
+.shelf__title {
+  margin-block-end: var(--space-m);
+}
+.shelf__count,
+.os-stats {
+  color: var(--signal);
+}
+.shelf__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+  gap: var(--space-m);
+}
+.shelf__item {
+  display: grid;
+  justify-items: start;
+  gap: 0.35rem;
+  padding: var(--space-s);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  transition:
+    border-color var(--dur-fast),
+    transform var(--dur) var(--ease-out);
+}
+.shelf__item:hover {
+  border-color: var(--signal);
+  transform: translateY(-2px);
+}
+.shelf__item .app-icon {
+  margin-block-end: var(--space-2xs);
+}
+.shelf__name {
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+.shelf__meta {
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  color: var(--ink-3);
+}
+.shelf__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.75rem;
+  font-size: var(--step--1);
+}
+
+/* Cards (work index and capability pages) */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: var(--space-s);
+  margin-block-start: var(--space-m);
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+  padding: var(--space-m);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--bg);
+  transition:
+    border-color var(--dur-fast),
+    background-color var(--dur-fast);
+}
+.card:hover {
+  border-color: var(--line-2);
+  background: var(--bg-2);
+}
+.card[hidden] {
+  display: none;
+}
+.card__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  margin-block-end: var(--space-2xs);
+}
+.card__head .metric {
+  margin-inline-start: auto;
+  margin-inline-end: 0;
+}
+.card__emblem {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 7px;
+}
+.card__kind {
+  color: var(--ink-3);
+}
+.card__title {
+  font-size: var(--step-1);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+.card__text {
+  color: var(--ink-2);
+  font-size: var(--step--1);
+  line-height: 1.5;
+}
+.card__tech {
+  color: var(--ink-3);
+  margin-block-start: auto;
+  padding-block-start: var(--space-xs);
+}
+.card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  font-size: var(--step--1);
+}
+
+/* Open-source products */
+.os-stats {
+  margin-block-end: var(--space-m);
+}
+.os-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  border-top: var(--hairline);
+  border-inline-start: var(--hairline);
+}
+.os-item {
+  display: flex;
+  flex-direction: column;
+  border-bottom: var(--hairline);
+  border-inline-end: var(--hairline);
+  transition: background-color var(--dur-fast);
+}
+.os-item:hover {
+  background: var(--bg-2);
+}
+.os-item__main {
+  display: grid;
+  gap: 0.4rem;
+  padding: var(--space-m) var(--space-m) var(--space-xs);
+  color: inherit;
+  text-decoration: none;
+  flex: 1;
+}
+.os-mark {
+  width: 40px;
+  height: 40px;
+  margin-block-end: var(--space-2xs);
+  fill: none;
+  stroke: var(--signal);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.os-mark circle {
+  fill: var(--signal);
+  stroke: none;
+}
+.os-item__kind {
+  color: var(--ink-3);
+}
+.os-item__name {
+  font-size: var(--step-1);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+.os-item__text {
+  font-size: var(--step--1);
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+.os-item__cta {
+  margin-block-start: var(--space-2xs);
+  font-size: var(--step--1);
+}
+.os-item__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  padding: 0 var(--space-m) var(--space-m);
+  font-size: var(--step--1);
+}
+
+/* Technology chips */
+.eco__nodes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: var(--space-l) var(--space-m);
+}
+.eco__n {
+  margin-inline-start: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  color: var(--signal);
+}
+.eco__node[aria-pressed='true'] .eco__n {
+  color: inherit;
+}
+.eco.is-active .eco__node:not([aria-pressed='true']) {
+  opacity: 0.55;
+}
+
+/* Capability pages */
+.service-page__art {
+  max-width: 980px;
+  margin-block: var(--space-l) var(--space-xl);
+  padding: var(--space-l);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--bg-2);
+  background-image: radial-gradient(circle at 1px 1px, var(--line) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+.cards--proof {
+  margin-block-start: var(--space-l);
+}
+
+.js .cards:not([data-expanded]) .card[data-more] {
+  display: none;
+}
+.cards__more {
+  margin-block-start: var(--space-l);
+  text-align: center;
+}
+.no-js .cards__more,
+html:not(.js) .cards__more {
+  display: none;
+}
+.work .feature__title {
+  font-size: var(--step-3);
+}

@@ -1,15 +1,42 @@
 {
   "name": "evo-dev-solutions",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
-  "description": "The Evo Dev Solutions portal: one URL for every open-source project.",
+  "description": "Evo Dev Solutions: the studio website and portfolio, plus every open-source project under one URL.",
   "type": "module",
   "license": "MIT",
+  "author": "Evo Dev Solutions",
   "homepage": "https://evo-dev-solutions.netlify.app/",
   "repository": "github:evo-dev-solutions/evo-dev-solutions",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "node scripts/assemble.mjs",
+    "build:portal": "tsx scripts/build.ts",
+    "dev": "tsx scripts/build.ts --watch",
+    "serve": "node scripts/serve.mjs",
+    "scan": "node scripts/scan-projects.mjs",
+    "scan:catalog": "node scripts/scan-catalog.mjs",
+    "shots": "node scripts/capture-shots.mjs",
+    "og": "node scripts/og.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "tsx --test tests/unit/*.test.ts",
+    "test:e2e": "tsx --test --test-concurrency=1 tests/e2e/*.test.ts",
     "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.1.0",
+    "playwright": "^1.63.0",
+    "prettier": "3.8.1",
+    "tsx": "^4.23.12",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.50.0"
   }
 }

@@ -1,0 +1,262 @@
+/* Illustrations (src/site/art.ts). Colours follow the theme tokens; motion starts when the drawing is shown
+   ([data-shown] is set by the client when the art scrolls into view, or when its tab is selected). */
+.art {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  /* Drawings are laid out left to right in every language: labels, numbers and URLs keep their anchors. */
+  direction: ltr;
+  --art-line: var(--line-2);
+  --art-strong: color-mix(in srgb, var(--ink) 55%, transparent);
+  --art-mute: color-mix(in srgb, var(--ink) 16%, transparent);
+  --art-soft: color-mix(in srgb, var(--ink) 4%, var(--bg-2));
+}
+.art .ln,
+.art .ln2,
+.art .sig {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.art .ln {
+  stroke: var(--art-line);
+  stroke-width: 1;
+}
+.art .ln2 {
+  stroke: var(--art-strong);
+  stroke-width: 1.4;
+}
+.art .sig {
+  stroke: var(--signal);
+  stroke-width: 2;
+}
+.art .grid {
+  stroke: color-mix(in srgb, var(--ink) 6%, transparent);
+}
+.art .dash {
+  stroke-dasharray: 3 5;
+}
+/* Fills come after strokes so "bg ln2" draws a filled, outlined shape. */
+.art .bg {
+  fill: var(--bg-2);
+}
+.art .soft,
+.art .soft-bg {
+  fill: var(--art-soft);
+}
+.art .soft-bg {
+  fill: var(--bg);
+}
+.art .mute {
+  fill: var(--art-mute);
+}
+.art .ink {
+  fill: var(--ink);
+}
+.art .fsig {
+  fill: var(--signal);
+}
+.art .fsig-soft {
+  fill: color-mix(in srgb, var(--signal) 22%, transparent);
+}
+.art .bg.ln,
+.art .bg.ln2,
+.art .soft.ln,
+.art .soft.ln2,
+.art .fsig-soft.sig,
+.art .bg.sig {
+  stroke-linecap: round;
+}
+.art .bg.ln2,
+.art .soft.ln2 {
+  stroke: var(--art-strong);
+  stroke-width: 1.2;
+}
+.art .bg.ln,
+.art .soft.ln {
+  stroke: var(--art-line);
+  stroke-width: 1;
+}
+.art .fsig-soft.sig,
+.art .bg.sig {
+  stroke: var(--signal);
+  stroke-width: 1.6;
+}
+.art text {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  fill: var(--ink-3);
+}
+.art .tx-big {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  fill: var(--ink);
+}
+.art .tx-sig {
+  fill: var(--signal);
+}
+.art .tx-code {
+  fill: var(--ink-2);
+}
+.art .tx-on {
+  fill: var(--on-signal);
+  font-weight: 700;
+}
+.art .cursor {
+  stroke: var(--bg);
+  stroke-width: 1;
+}
+
+/* Motion. Everything below is gated on [data-shown] and disabled with reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-shown] .art .draw {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: art-draw 2.4s var(--ease-out) 0.2s forwards;
+  }
+  [data-shown] .art .fl1 {
+    animation: art-float 7s ease-in-out infinite;
+  }
+  [data-shown] .art .fl2 {
+    animation: art-float 8.5s ease-in-out -2s infinite;
+  }
+  [data-shown] .art .fl3 {
+    animation: art-float 10s ease-in-out -5s infinite reverse;
+  }
+  [data-shown] .art .pulse {
+    animation: art-pulse 2.4s ease-in-out infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  [data-shown] .art .blink {
+    animation: art-blink 1.1s steps(1) infinite;
+  }
+  [data-shown] .art .grow {
+    transform-box: fill-box;
+    transform-origin: bottom;
+    animation: art-grow 1.2s var(--ease-out) both;
+  }
+  [data-shown] .art .g1 {
+    animation-delay: 0.15s;
+  }
+  [data-shown] .art .g2 {
+    animation-delay: 0.3s;
+  }
+  [data-shown] .art .g3 {
+    animation-delay: 0.45s;
+  }
+  [data-shown] .art .type {
+    animation: art-type 0.5s var(--ease-out) both;
+  }
+  [data-shown] .art .t1 {
+    animation-delay: 0.5s;
+  }
+  [data-shown] .art .t2 {
+    animation-delay: 1s;
+  }
+  [data-shown] .art .t3 {
+    animation-delay: 1.5s;
+  }
+  [data-shown] .art .t4 {
+    animation-delay: 2s;
+  }
+  [data-shown] .art .t5 {
+    animation-delay: 2.5s;
+  }
+  [data-shown] .art .spin {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: art-spin 14s linear infinite;
+  }
+  [data-shown] .art .spin-rev {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: art-spin 10s linear infinite reverse;
+  }
+  [data-shown] .art .stage-shape {
+    animation: art-stage 6s steps(1) infinite;
+    stroke: var(--art-strong);
+  }
+  [data-shown] .art .s1 .stage-shape {
+    animation-delay: 1.5s;
+  }
+  [data-shown] .art .s2 .stage-shape {
+    animation-delay: 3s;
+  }
+  [data-shown] .art .s3 .stage-shape {
+    animation-delay: 4.5s;
+  }
+  [data-shown] .art .scan {
+    animation: art-scan 2.6s ease-in-out infinite alternate;
+  }
+}
+/* SMIL packets and the rotating cube: only where motion is welcome and the art is on screen. */
+.art .anim {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-shown] .art .anim {
+    display: inline;
+  }
+}
+
+@keyframes art-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes art-float {
+  50% {
+    transform: translateY(-6px);
+  }
+}
+@keyframes art-pulse {
+  50% {
+    transform: scale(1.35);
+    opacity: 0.6;
+  }
+}
+@keyframes art-blink {
+  50% {
+    opacity: 0;
+  }
+}
+@keyframes art-grow {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes art-type {
+  from {
+    opacity: 0;
+    transform: translateX(-6px);
+  }
+}
+@keyframes art-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes art-stage {
+  0%,
+  25% {
+    fill: color-mix(in srgb, var(--signal) 22%, transparent);
+  }
+  26%,
+  100% {
+    fill: var(--bg-2);
+  }
+}
+@keyframes art-scan {
+  from {
+    transform: translateY(-40px);
+  }
+  to {
+    transform: translateY(40px);
+  }
+}

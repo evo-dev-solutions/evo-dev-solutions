@@ -1,0 +1,75 @@
+/* Reveal on scroll: only once JavaScript is running, so content is never hidden without it. */
+.js .reveal {
+  opacity: 0;
+  transform: translate3d(0, 1.5rem, 0);
+  transition:
+    opacity var(--dur-cinematic) var(--ease-out),
+    transform var(--dur-cinematic) var(--ease-out);
+  transition-delay: var(--delay, 0ms);
+}
+.js .reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* The hero title arrives line by line (words wrapped by the client). */
+.js .hero__title .word {
+  display: inline-block;
+  opacity: 0;
+  transform: translate3d(0, 0.35em, 0);
+  transition:
+    opacity 900ms var(--ease-out),
+    transform 1100ms var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 70ms + 120ms);
+}
+.js .hero__title.is-in .word {
+  opacity: 1;
+  transform: none;
+}
+
+/* Cross-document transitions between pages (browsers that support them). */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root) {
+  animation: vt-out 380ms var(--ease-in-out) both;
+}
+::view-transition-new(root) {
+  animation: vt-in 620ms var(--ease-out) both;
+}
+@keyframes vt-out {
+  to {
+    opacity: 0;
+    transform: translateY(-1.5rem);
+  }
+}
+@keyframes vt-in {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+  .js .reveal,
+  .js .hero__title .word {
+    opacity: 1;
+    transform: none;
+  }
+  .devices {
+    transform: none !important;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
+}
