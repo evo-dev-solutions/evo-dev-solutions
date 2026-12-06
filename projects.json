@@ -56,16 +56,18 @@
   {
     "slug": "computer-inside",
     "name": "ComputerInside",
-    "status": "soon",
-    "en": "Explore the internal architecture of a computer interactively.",
-    "fr": "Explorer de façon interactive l'architecture interne d'un ordinateur."
+    "status": "live",
+    "en": "Look inside a processor: assemble, step and rewind an invented 8-bit CPU, then solve challenges.",
+    "fr": "Regarde à l'intérieur d'un processeur : assemble, exécute pas à pas et remonte le temps sur un CPU 8 bits inventé.",
+    "repo": "evo-dev-solutions/computer-inside"
   },
   {
     "slug": "earth-timeline",
     "name": "EarthTimeline",
-    "status": "soon",
-    "en": "Explore the history of human civilization through an interactive globe.",
-    "fr": "Explorer l'histoire de la civilisation humaine sur un globe interactif."
+    "status": "live",
+    "en": "Twelve thousand years of human history on a globe you can turn: move through time and watch events light up where they happened.",
+    "fr": "Douze mille ans d'histoire humaine sur un globe que l'on fait tourner : avance dans le temps et vois les événements s'allumer là où ils ont eu lieu.",
+    "repo": "evo-dev-solutions/earth-timeline"
   },
   {
     "slug": "physics-universe",
