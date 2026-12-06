@@ -1,4 +1,4 @@
-// Assembles the single Netlify site: the studio website at / (built into dist/ by scripts/build.ts) and every
+// Assembles the single website (published to GitHub Pages by evo-dev-solutions/evo-dev-solutions.github.io): the studio website at / (built into dist/ by scripts/build.ts) and every
 // live product at /<slug>/. Usage: node scripts/assemble.mjs [--skip-build]
 // Products are taken from a sibling checkout (../<slug>) when present, otherwise cloned from their public repository.
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';

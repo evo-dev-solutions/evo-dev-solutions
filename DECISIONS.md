@@ -61,3 +61,16 @@ Choices made while redesigning the studio website (branch `feat/portfolio-redesi
   - the pipeline's travelling dot uses a ring instead of a blurred glow.
 - **Kept on purpose:** the 0.06em tracking of the logo slogan in the footer lockup, which reproduces the logo.
 - **Result:** the detector found 13 to 21 issues per home page; it now reports only those two brand choices, on every page checked in English, French, Japanese, Chinese and Arabic, at 1440 × 900 and 390 × 844.
+
+## Hosting moves to GitHub Pages (6 December 2026)
+
+- **Why:** the owner asked to stop using Netlify. Its free credits ran out on 6 December, so production stayed on an old build for hours.
+- **How it works now:** <https://evo-dev-solutions.github.io/> is served by GitHub Pages from the repository `evo-dev-solutions/evo-dev-solutions.github.io`.
+  - Its workflow checks out this repository on `main` and runs `npm run build`, which clones and builds every live product from its own `main`.
+  - It then runs `scripts/check.mjs site` and publishes the result.
+  - It runs on demand, on every push to that repository, and every two hours.
+  - Nothing unmerged can reach production.
+- **Origin:** `ORIGIN` now defaults to the GitHub Pages address, so canonical links, the sitemap and the device frames name it.
+- **Lost in the move:** GitHub Pages does not read `_headers`, so the Content-Security-Policy and other headers are not sent there. Netlify Forms does not exist there either.
+- **Inquiry form:** posting it to GitHub Pages fails, and the page says to try again. It needs a destination chosen by the owner, because it means publishing a contact address or opening an account with a form service. Until then, the old Netlify site still serves a working copy of the form.
+- **The Netlify site is left in place**, not deleted, so old links keep working.

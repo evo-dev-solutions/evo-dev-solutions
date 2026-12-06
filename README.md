@@ -8,7 +8,7 @@
 
 The studio website: web platforms, iOS and Android apps, desktop software, AI agents and systems tools, with every piece of work linked and verifiable. Twelve languages, one URL.
 
-[**▶ evo-dev-solutions.netlify.app**](https://evo-dev-solutions.netlify.app/) · [GitHub organization](https://github.com/evo-dev-solutions)
+[**▶ evo-dev-solutions.github.io**](https://evo-dev-solutions.github.io/) · [GitHub organization](https://github.com/evo-dev-solutions)
 
 [![CI](https://github.com/evo-dev-solutions/evo-dev-solutions/actions/workflows/ci.yml/badge.svg)](https://github.com/evo-dev-solutions/evo-dev-solutions/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-36618D.svg)](LICENSE)
@@ -41,9 +41,9 @@ Pre-rendered static HTML, with no framework at runtime.
 ```bash
 npm ci
 npm run dev            # build dist/ and rebuild on change
-npm run serve -- dist  # serve dist/ locally (Netlify-like: pretty URLs, 404 page)
+npm run serve -- dist  # serve dist/ locally (pretty URLs, 404 page)
 npm run build:portal   # website only, into dist/
-npm run build          # website + every live product mounted at /<slug>/, into site/ (what Netlify deploys)
+npm run build          # website + every live product mounted at /<slug>/, into site/ (what GitHub Pages serves)
 ```
 
 Quality gates (all in CI):
@@ -88,7 +88,13 @@ Lighthouse (mobile, simulated slow 4G and 4× CPU), measured on the deployed sit
 
 ## Release policy
 
-Changes are tested on branches through free Netlify Deploy Previews. Production is only updated from validated releases on `main`, to keep build credits for real traffic.
+Changes are tested on branches by CI and merged into `main` about every two hours. The site is published to GitHub Pages at <https://evo-dev-solutions.github.io/> by [evo-dev-solutions/evo-dev-solutions.github.io](https://github.com/evo-dev-solutions/evo-dev-solutions.github.io), which always builds the studio site and every product from their `main` branches. Publish again at any time:
+
+```bash
+gh workflow run deploy.yml -R evo-dev-solutions/evo-dev-solutions.github.io
+```
+
+GitHub Pages ignores `_headers`, so the security headers listed there only apply where a host reads them. The project inquiry form still posts to Netlify Forms paths and needs a new destination on GitHub Pages (see `DECISIONS.md`).
 
 ## License
 

@@ -6,7 +6,7 @@
   "type": "module",
   "license": "MIT",
   "author": "Evo Dev Solutions",
-  "homepage": "https://evo-dev-solutions.netlify.app/",
+  "homepage": "https://evo-dev-solutions.github.io/",
   "repository": "github:evo-dev-solutions/evo-dev-solutions",
   "engines": {
     "node": ">=22"
