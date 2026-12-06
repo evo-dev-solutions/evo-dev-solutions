@@ -17,7 +17,7 @@ export default tseslint.config(
   },
   {
     files: ['scripts/**', 'tests/**/*.ts', 'eslint.config.js'],
-    languageOptions: { globals: { process: 'readonly', console: 'readonly', window: 'readonly', document: 'readonly' } },
+    languageOptions: { globals: { process: 'readonly', console: 'readonly', window: 'readonly', document: 'readonly', fetch: 'readonly', Buffer: 'readonly', URL: 'readonly' } },
     rules: { 'no-console': 'off' },
   },
 );
