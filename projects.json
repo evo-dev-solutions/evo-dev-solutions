@@ -88,9 +88,10 @@
   {
     "slug": "sql-xray",
     "name": "SQL X-Ray",
-    "status": "soon",
-    "en": "Understand what happens inside a database when executing SQL.",
-    "fr": "Comprendre ce qui se passe dans une base de données quand on exécute du SQL."
+    "status": "live",
+    "en": "Understand what a database does with your query: tokens, plan, index lookups and rows read at each step.",
+    "fr": "Comprendre ce qu'une base de données fait avec votre requête : jetons, plan, index et lignes lues à chaque étape.",
+    "repo": "evo-dev-solutions/sql-xray"
   },
   {
     "slug": "trafficlab",

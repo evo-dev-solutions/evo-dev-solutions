@@ -30,7 +30,7 @@ Fifteen open-source web experiences that make complex systems visible, all under
 | 09 | [EarthTimeline](https://github.com/evo-dev-solutions/earth-timeline)     | ✅ Live            | [/earth-timeline/](https://evo-dev-solutions.netlify.app/earth-timeline/)     |
 | 10 | [PhysicsUniverse](https://github.com/evo-dev-solutions/physics-universe) | ✅ Live            | [/physics-universe/](https://evo-dev-solutions.netlify.app/physics-universe/) |
 | 11 | [GitUniverse](https://github.com/evo-dev-solutions/git-universe)         | ✅ Live            | [/git-universe/](https://evo-dev-solutions.netlify.app/git-universe/)         |
-| 12 | SQL X-Ray                                                                | 🛠 In the workshop | —                                                                             |
+| 12 | [SQL X-Ray](https://github.com/evo-dev-solutions/sql-xray)               | ✅ Live            | [/sql-xray/](https://evo-dev-solutions.netlify.app/sql-xray/)                 |
 | 13 | TrafficLab                                                               | 🛠 In the workshop | —                                                                             |
 | 14 | Web X-Ray                                                                | 🛠 In the workshop | —                                                                             |
 | 15 | AlgoVerse                                                                | 🛠 In the workshop | —                                                                             |
