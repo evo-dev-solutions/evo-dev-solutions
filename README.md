@@ -4,57 +4,89 @@
 
 **Engineering the extraordinary.**
 
-Fifteen open-source web experiences that make complex systems visible, all under one URL.
+The studio website: web platforms, iOS and Android apps, desktop software, AI agents and systems tools, with every piece of work linked and verifiable. Twelve languages, one URL.
 
 [**▶ evo-dev-solutions.netlify.app**](https://evo-dev-solutions.netlify.app/) · [GitHub organization](https://github.com/evo-dev-solutions)
 
 [![CI](https://github.com/evo-dev-solutions/evo-dev-solutions/actions/workflows/ci.yml/badge.svg)](https://github.com/evo-dev-solutions/evo-dev-solutions/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-7cf0d2.svg)](LICENSE)
 
-<img src="docs/portal.jpg" alt="The Evo Dev Solutions portal listing the fifteen projects" width="100%">
+<img src="docs/portal.jpg" alt="Home page of the Evo Dev Solutions website: the headline “Engineering the extraordinary” beside a drawing of a web dashboard" width="100%">
 
 </div>
 
-## Projects
+## What's on the site
 
-| #   | Project                                                                  | Status             | Demo                                                                          |
-| --- | ------------------------------------------------------------------------ | ------------------ | ----------------------------------------------------------------------------- |
-| 01  | [CodeCity](https://github.com/evo-dev-solutions/codecity)                | ✅ Live            | [/codecity/](https://evo-dev-solutions.netlify.app/codecity/)                 |
-| 02  | [DevDNA](https://github.com/evo-dev-solutions/devdna)                    | ✅ Live            | [/devdna/](https://evo-dev-solutions.netlify.app/devdna/)                     |
-| 03  | [SystemLab](https://github.com/evo-dev-solutions/systemlab)              | ✅ Live            | [/systemlab/](https://evo-dev-solutions.netlify.app/systemlab/)               |
-| 04  | [AgentOffice](https://github.com/evo-dev-solutions/agentoffice)          | ✅ Live            | [/agentoffice/](https://evo-dev-solutions.netlify.app/agentoffice/)           |
-| 05  | [NetVision](https://github.com/evo-dev-solutions/netvision)              | ✅ Live            | [/netvision/](https://evo-dev-solutions.netlify.app/netvision/)               |
-| 06  | EvoOS                                                                    | 🛠 In the workshop | —                                                                             |
-| 07  | AI Inside                                                                | 🛠 In the workshop | —                                                                             |
-| 08  | [ComputerInside](https://github.com/evo-dev-solutions/computer-inside)   | ✅ Live            | [/computer-inside/](https://evo-dev-solutions.netlify.app/computer-inside/)   |
-| 09  | [EarthTimeline](https://github.com/evo-dev-solutions/earth-timeline)     | ✅ Live            | [/earth-timeline/](https://evo-dev-solutions.netlify.app/earth-timeline/)     |
-| 10  | [PhysicsUniverse](https://github.com/evo-dev-solutions/physics-universe) | ✅ Live            | [/physics-universe/](https://evo-dev-solutions.netlify.app/physics-universe/) |
-| 11  | [GitUniverse](https://github.com/evo-dev-solutions/git-universe)         | ✅ Live            | [/git-universe/](https://evo-dev-solutions.netlify.app/git-universe/)         |
-| 12  | [SQL X-Ray](https://github.com/evo-dev-solutions/sql-xray)               | ✅ Live            | [/sql-xray/](https://evo-dev-solutions.netlify.app/sql-xray/)                 |
-| 13  | [TrafficLab](https://github.com/evo-dev-solutions/trafficlab)            | ✅ Live            | [/trafficlab/](https://evo-dev-solutions.netlify.app/trafficlab/)             |
-| 14  | [Web X-Ray](https://github.com/evo-dev-solutions/web-xray)               | ✅ Live            | [/web-xray/](https://evo-dev-solutions.netlify.app/web-xray/)                 |
-| 15  | [AlgoVerse](https://github.com/evo-dev-solutions/algoverse)              | ✅ Live            | [/algoverse/](https://evo-dev-solutions.netlify.app/algoverse/)               |
+- **Hero:** a real-time WebGL2 particle scene that redraws itself as each capability (web, mobile, desktop, AI, cloud, systems, automation, design).
+- **Capabilities explorer:** eight services, each with a living SVG drawing and links to the shipped work that proves it.
+- **Work index:** 49 projects across 6 platforms, including 7 published store apps (6,600+ installs), filterable by platform.
+- **Open source:** the organization's 13 live products, each running at `/<slug>/` on this same site, with its own case page in every language.
+- **Lab:** small interactive experiments that run in the page.
+- **Process and studio:** how a project runs, from first call to launch.
+- **Inquiry:** a five-step project brief on Netlify Forms, with spam protection and no third-party scripts.
 
-Every demo opens in English and switches to French in one click (`?lang=fr`); the choice is shared across the portal and all projects.
+Languages: English (default), Français, Italiano, Português (Brasil), Español, Español (Latinoamérica), العربية (RTL), Deutsch, Svenska, Norsk, 日本語 and 简体中文.
 
-## How this site is built
+## Built with
 
-One Netlify site serves everything:
+Pre-rendered static HTML, with no framework at runtime.
 
-- `/` is this portal (plain HTML, CSS and a few lines of JavaScript, no framework).
-- `/<slug>/` is each live project, built from its own repository by [`scripts/assemble.mjs`](scripts/assemble.mjs).
-- Each project's security headers (CSP included) are re-scoped under its path in the root `_headers`.
+- `scripts/build.ts` (TypeScript and esbuild) writes 277 pages into `dist/`.
+- Hand-written WebGL2 for the hero, SVG for the illustrations, small per-feature scripts loaded on demand.
+- A strict Content-Security-Policy (`script-src 'self'; style-src 'self'`, no inline code), HSTS and cache headers generated into `_headers`.
+- Self-hosted fonts and images: no external requests.
 
 ```bash
-npm run build   # clones or reuses ../<slug>, builds each live project, writes site/
-npm run check   # sanity checks on the assembled site
+npm ci
+npm run dev            # build dist/ and rebuild on change
+npm run serve          # serve dist/ locally (Netlify-like: pretty URLs, 404 page)
+npm run build:portal   # website only, into dist/
+npm run build          # website + every live product mounted at /<slug>/, into site/ (what Netlify deploys)
 ```
 
-To add a project, set its `status` to `live` in [`projects.json`](projects.json).
+Quality gates (all in CI):
+
+```bash
+npm run typecheck && npm run lint && npm run format:check
+npm test               # unit: i18n completeness in 12 languages, inquiry validation, URLs, portfolio data
+npm run check -- dist  # every page: one h1, lang/dir, canonical, hreflang, descriptions, alt text, links, OG images, CSP-safe markup
+npm run test:e2e       # Playwright: every language, theme, filters, tabs, lab, inquiry, 375px overflow, 404
+```
+
+Data and assets:
+
+```bash
+npm run scan:catalog   # snapshot repositories and store listings into src/content/generated/catalog.json
+npm run scan           # measure facts (tests, bundle sizes) of the live products
+npm run og             # render Open Graph cards into src/public/og/ (after build:portal)
+```
+
+## Layout
+
+```
+src/
+  content/   copy and data: i18n/<locale>.ts, services, portfolio, generated/ snapshots
+  site/      page templates (layout, pages, sections/, art.ts drawings)
+  client/    browser code: main.ts plus lazy hero, explorer, lab, inquiry…
+  styles/    CSS layers, tokens in 01-tokens.css
+  public/    fonts, icons, OG images, copied as is
+scripts/     build, assemble, checks, scans, OG renderer, local server
+tests/       unit/ and e2e/
+```
+
+Further reading: [design system](docs/DESIGN-SYSTEM.md) · [decisions](DECISIONS.md)
+
+## Performance and accessibility
+
+Lighthouse (mobile, simulated slow 4G and 4× CPU), measured on the deployed site. Details are in [RAPPORT.md](RAPPORT.md).
+
+- Accessibility, best practices and SEO: 100.
+- No layout shift (CLS 0).
+- Animations pause off screen, and `prefers-reduced-motion` is honoured everywhere.
 
 ## Release policy
 
-Fixes and new projects are tested on branches through free Netlify Deploy Previews. The production site is only updated from validated releases on `main`, to keep build credits for real traffic.
+Changes are tested on branches through free Netlify Deploy Previews. Production is only updated from validated releases on `main`, to keep build credits for real traffic.
 
 ## License
 
