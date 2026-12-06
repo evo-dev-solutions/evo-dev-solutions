@@ -26,9 +26,9 @@
 /* Shown when WebGL2 is unavailable: a still of a live product, framed like a drawing. */
 .hero__fallback {
   position: absolute;
-  inset-inline-end: 4vw;
-  top: 18%;
-  width: min(46vw, 44rem);
+  inset-inline-end: var(--gutter);
+  bottom: 13%; /* beside the intro and buttons, clear of the headline */
+  width: min(34vw, 30rem);
   opacity: 0;
   transition: opacity var(--dur-slow) var(--ease-out);
 }
@@ -40,6 +40,15 @@
 }
 .hero[data-hero-fallback] .hero__fallback {
   opacity: 0.85;
+}
+/* The still is drawn for the dark theme; inverting with a half-turn of hue keeps its signal green-blue on paper. */
+:root[data-theme='light'] .hero__fallback img {
+  filter: invert(1) hue-rotate(180deg) saturate(0.8);
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) .hero__fallback img {
+    filter: invert(1) hue-rotate(180deg) saturate(0.8);
+  }
 }
 .hero__grid {
   position: absolute;
@@ -213,7 +222,11 @@
   .hero__fallback {
     inset-inline: var(--gutter);
     width: auto;
-    top: calc(var(--header-h) + 5rem);
+    bottom: auto;
+    top: calc(var(--header-h) + 4rem);
+  }
+  .hero[data-hero-fallback] .hero__fallback {
+    opacity: 0.4; /* a backdrop behind the text, as the particles are on phones */
   }
   .hero__meta {
     display: none;
