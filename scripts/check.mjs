@@ -7,6 +7,7 @@ const dir = process.argv[2] ?? (existsSync('site/index.html') ? 'site' : 'dist')
 const projects = JSON.parse(readFileSync('projects.json', 'utf8'));
 const live = projects.filter((p) => p.status === 'live').map((p) => p.slug);
 const assembled = live.every((s) => existsSync(join(dir, s, 'index.html')));
+const LOCALE_COUNT = readdirSync(dir).filter((d) => /^[a-z]{2}(-\d{3})?$/.test(d) && existsSync(join(dir, d, 'index.html'))).length + 1;
 const errors = [];
 const fail = (page, msg) => errors.push(`${page}: ${msg}`);
 
@@ -59,7 +60,7 @@ for (const page of pages) {
     if (!canonical) fail(page, 'no canonical');
     else if (!sitemap.includes(`<loc>${canonical}</loc>`)) fail(page, `canonical not in sitemap: ${canonical}`);
     const alternates = (html.match(/rel="alternate" hreflang=/g) ?? []).length;
-    if (alternates !== 10) fail(page, `${alternates} hreflang links (expected 9 languages + x-default)`);
+    if (alternates !== LOCALE_COUNT + 1) fail(page, `${alternates} hreflang links (expected ${LOCALE_COUNT} languages + x-default)`);
   }
   for (const m of html.matchAll(/<img\b([^>]*)>/g)) {
     if (!/\salt="/.test(m[1])) fail(page, `img without alt: ${m[1].slice(0, 60)}`);

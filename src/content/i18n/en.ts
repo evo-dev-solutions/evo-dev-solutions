@@ -396,7 +396,7 @@ export const dict: Dict = {
       ['Tested before claimed', 'Unit and end-to-end tests run in continuous integration; results are reproducible.'],
       ['Secure by default', 'Strict security policies, approval steps for AI actions, secrets kept on the server.'],
       ['Accessible', 'Keyboard support, screen-reader semantics and reduced motion are part of the definition of done.'],
-      ['Multilingual', 'Products available in up to 46 languages; this site in nine.'],
+      ['Multilingual', 'Products available in up to 46 languages; this site in twelve.'],
     ],
     ecosystemTitle: 'The technology ecosystem',
     ecosystemIntro: 'Technologies used in the shipped work above, with the number of projects that use each one. Select one to see where.',

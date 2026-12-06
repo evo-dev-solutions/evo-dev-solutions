@@ -17,23 +17,23 @@ Fifteen open-source web experiences that make complex systems visible, all under
 
 ## Projects
 
-| #  | Project                                                                  | Status            | Demo                                                                          |
-| -- | ------------------------------------------------------------------------ | ----------------- | ----------------------------------------------------------------------------- |
-| 01 | [CodeCity](https://github.com/evo-dev-solutions/codecity)                | ✅ Live            | [/codecity/](https://evo-dev-solutions.netlify.app/codecity/)                 |
-| 02 | [DevDNA](https://github.com/evo-dev-solutions/devdna)                    | ✅ Live            | [/devdna/](https://evo-dev-solutions.netlify.app/devdna/)                     |
-| 03 | [SystemLab](https://github.com/evo-dev-solutions/systemlab)              | ✅ Live            | [/systemlab/](https://evo-dev-solutions.netlify.app/systemlab/)               |
-| 04 | [AgentOffice](https://github.com/evo-dev-solutions/agentoffice)          | ✅ Live            | [/agentoffice/](https://evo-dev-solutions.netlify.app/agentoffice/)           |
-| 05 | [NetVision](https://github.com/evo-dev-solutions/netvision)              | ✅ Live            | [/netvision/](https://evo-dev-solutions.netlify.app/netvision/)               |
-| 06 | EvoOS                                                                    | 🛠 In the workshop | —                                                                             |
-| 07 | AI Inside                                                                | 🛠 In the workshop | —                                                                             |
-| 08 | [ComputerInside](https://github.com/evo-dev-solutions/computer-inside)   | ✅ Live            | [/computer-inside/](https://evo-dev-solutions.netlify.app/computer-inside/)   |
-| 09 | [EarthTimeline](https://github.com/evo-dev-solutions/earth-timeline)     | ✅ Live            | [/earth-timeline/](https://evo-dev-solutions.netlify.app/earth-timeline/)     |
-| 10 | [PhysicsUniverse](https://github.com/evo-dev-solutions/physics-universe) | ✅ Live            | [/physics-universe/](https://evo-dev-solutions.netlify.app/physics-universe/) |
-| 11 | [GitUniverse](https://github.com/evo-dev-solutions/git-universe)         | ✅ Live            | [/git-universe/](https://evo-dev-solutions.netlify.app/git-universe/)         |
-| 12 | [SQL X-Ray](https://github.com/evo-dev-solutions/sql-xray)               | ✅ Live            | [/sql-xray/](https://evo-dev-solutions.netlify.app/sql-xray/)                 |
-| 13 | [TrafficLab](https://github.com/evo-dev-solutions/trafficlab)            | ✅ Live            | [/trafficlab/](https://evo-dev-solutions.netlify.app/trafficlab/)             |
-| 14 | [Web X-Ray](https://github.com/evo-dev-solutions/web-xray)               | ✅ Live            | [/web-xray/](https://evo-dev-solutions.netlify.app/web-xray/)                 |
-| 15 | [AlgoVerse](https://github.com/evo-dev-solutions/algoverse)              | ✅ Live            | [/algoverse/](https://evo-dev-solutions.netlify.app/algoverse/)               |
+| #   | Project                                                                  | Status             | Demo                                                                          |
+| --- | ------------------------------------------------------------------------ | ------------------ | ----------------------------------------------------------------------------- |
+| 01  | [CodeCity](https://github.com/evo-dev-solutions/codecity)                | ✅ Live            | [/codecity/](https://evo-dev-solutions.netlify.app/codecity/)                 |
+| 02  | [DevDNA](https://github.com/evo-dev-solutions/devdna)                    | ✅ Live            | [/devdna/](https://evo-dev-solutions.netlify.app/devdna/)                     |
+| 03  | [SystemLab](https://github.com/evo-dev-solutions/systemlab)              | ✅ Live            | [/systemlab/](https://evo-dev-solutions.netlify.app/systemlab/)               |
+| 04  | [AgentOffice](https://github.com/evo-dev-solutions/agentoffice)          | ✅ Live            | [/agentoffice/](https://evo-dev-solutions.netlify.app/agentoffice/)           |
+| 05  | [NetVision](https://github.com/evo-dev-solutions/netvision)              | ✅ Live            | [/netvision/](https://evo-dev-solutions.netlify.app/netvision/)               |
+| 06  | EvoOS                                                                    | 🛠 In the workshop | —                                                                             |
+| 07  | AI Inside                                                                | 🛠 In the workshop | —                                                                             |
+| 08  | [ComputerInside](https://github.com/evo-dev-solutions/computer-inside)   | ✅ Live            | [/computer-inside/](https://evo-dev-solutions.netlify.app/computer-inside/)   |
+| 09  | [EarthTimeline](https://github.com/evo-dev-solutions/earth-timeline)     | ✅ Live            | [/earth-timeline/](https://evo-dev-solutions.netlify.app/earth-timeline/)     |
+| 10  | [PhysicsUniverse](https://github.com/evo-dev-solutions/physics-universe) | ✅ Live            | [/physics-universe/](https://evo-dev-solutions.netlify.app/physics-universe/) |
+| 11  | [GitUniverse](https://github.com/evo-dev-solutions/git-universe)         | ✅ Live            | [/git-universe/](https://evo-dev-solutions.netlify.app/git-universe/)         |
+| 12  | [SQL X-Ray](https://github.com/evo-dev-solutions/sql-xray)               | ✅ Live            | [/sql-xray/](https://evo-dev-solutions.netlify.app/sql-xray/)                 |
+| 13  | [TrafficLab](https://github.com/evo-dev-solutions/trafficlab)            | ✅ Live            | [/trafficlab/](https://evo-dev-solutions.netlify.app/trafficlab/)             |
+| 14  | [Web X-Ray](https://github.com/evo-dev-solutions/web-xray)               | ✅ Live            | [/web-xray/](https://evo-dev-solutions.netlify.app/web-xray/)                 |
+| 15  | [AlgoVerse](https://github.com/evo-dev-solutions/algoverse)              | ✅ Live            | [/algoverse/](https://evo-dev-solutions.netlify.app/algoverse/)               |
 
 Every demo opens in English and switches to French in one click (`?lang=fr`); the choice is shared across the portal and all projects.
 

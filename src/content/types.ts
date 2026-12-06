@@ -3,7 +3,8 @@ import type { LinkKind, Platform, WorkKind } from './portfolio';
 // Content model shared by the pre-renderer and the tests. Every locale implements `Dict`, so a missing
 // translation is a type error, not a blank on the page.
 
-export const LOCALES = ['en', 'fr', 'ar', 'es', 'de', 'it', 'pt', 'zh', 'ja'] as const;
+/** English first (default, served at /); the others under /<code>/. es = Spain, es-419 = Latin America, pt = Brazil, no = Norwegian Bokmål. */
+export const LOCALES = ['en', 'fr', 'it', 'pt', 'es', 'es-419', 'ar', 'de', 'sv', 'no', 'ja', 'zh'] as const;
 export type Locale = (typeof LOCALES)[number];
 
 export const SERVICE_IDS = ['web', 'mobile', 'desktop', 'ai', 'cloud', 'systems', 'automation', 'design'] as const;

@@ -11,6 +11,9 @@ import * as it from './it';
 import * as pt from './pt';
 import * as zh from './zh';
 import * as ja from './ja';
+import * as es419 from './es-419';
+import * as sv from './sv';
+import * as no from './no';
 
 export interface LocaleData {
   dict: Dict;
@@ -18,7 +21,7 @@ export interface LocaleData {
   soon: Record<string, string>;
 }
 
-const DATA: Record<Locale, LocaleData> = { en, fr, ar, es, de, it, pt, zh, ja };
+const DATA: Record<Locale, LocaleData> = { en, fr, it, pt, es, 'es-419': es419, ar, de, sv, no, ja, zh };
 
 export const locales = LOCALES;
 export const data = (l: Locale) => DATA[l];
