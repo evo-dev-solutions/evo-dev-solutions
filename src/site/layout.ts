@@ -12,7 +12,7 @@ const FONT_PRELOAD = ['/fonts/hanken-grotesk-latin.woff2', '/fonts/instrument-se
 
 const langMenu = (c: Ctx, page: Page) => html`
   <details class="lang" data-lang-menu>
-    <summary class="icon-btn" aria-label="${c.dict.nav.language}">${icons.globe}<span class="lang__code">${c.l.toUpperCase()}</span></summary>
+    <summary class="icon-btn" aria-label="${c.dict.nav.language} ${c.l.toUpperCase()}">${icons.globe}<span class="lang__code">${c.l.toUpperCase()}</span></summary>
     <ul class="lang__list" role="list">
       ${locales.map((l) => {
         const href = page.alternates?.[l] ?? homePath(l);
