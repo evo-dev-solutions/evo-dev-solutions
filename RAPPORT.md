@@ -1,3 +1,21 @@
+# Rapport : logo officiel, site sombre aux couleurs du logo, tout sur GitHub Pages (2026-12-09, soir)
+
+## Fait
+
+- **Logo officiel** (transmis par la direction) : ED italique, E encre `#161C26`, D en dégradé bleu (`#3474D0` → `#1F4E91` → `#0E2A57`) traversé d'un trait courbe ; « EvoDev » encre, « Solutions » bleu, slogan entre deux filets bleus. Il remplace la version cyan et violet publiée par erreur plus tôt dans la journée. Source : `docs/brand-logo.jpg`.
+  - Monogramme vectorisé avec potrace (`scripts/brand-src/mark.json`), nom et slogan en contours Montserrat ; `node scripts/brand.mjs` régénère tous les fichiers (SVG clair et sombre, favicon, avatar, icônes, monogramme du site).
+  - Appliqué sur : le site (en-tête, badge du hero, pied de page, favicon, 16 images de partage), les 14 produits qui créditent le studio, le README et **l'avatar de l'organisation GitHub**.
+- **Site sombre par défaut**, palette tirée du logo : surfaces encre, bleus éclaircis pour le texte, dégradé bleu pour les mots clés et les animations. Le thème clair reproduit le logo tel quel. Contrastes AA testés.
+- **Plus de Netlify :** `netlify.toml` retiré du site et des 15 produits, mentions corrigées (la note de confidentialité du formulaire cite Google Forms dans les 12 langues). Tout est publié sur https://evo-dev-solutions.github.io/ (site + 15 produits) et https://chaimaaaouloul.github.io/ (Regex-For-Humans, blob-physarum).
+- **CI réparée** pour ai-inside et evoos (erreurs ESLint présentes depuis la création de leur CI) ; les 15 produits sont au vert.
+- **Vérifications :** 73 tests unitaires + 9 tests end-to-end, typecheck, lint, build ; pages en ligne contrôlées dans le navigateur (thèmes sombre et clair).
+
+## Reste
+
+- **Anciennes adresses `*.netlify.app` :** Netlify bloque tout déploiement jusqu'à la remise à zéro des crédits gratuits (10 déc. 2026, 08:00 UTC). Le timer `netlify-redirects.timer` posera alors des redirections 301 vers github.io et se désactivera seul (journal : `~/projects/evo/netlify-redirects/deploy.log`).
+
+---
+
 # Rapport : nouveau logo, refonte animée et migration GitHub Pages (2026-12-09)
 
 ## Fait
