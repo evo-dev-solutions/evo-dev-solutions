@@ -1,5 +1,5 @@
 // Inquiry configurator: turns the single form into five steps with validation, a review screen and a real
-// submission to Netlify Forms (fetch POST, urlencoded). Success is only shown when the server says so.
+// submission to the studio's private Google Form (fetch POST, urlencoded, no-cors). A network failure shows the retry state.
 import { looksAutomated, validateStep } from './inquiry-logic';
 
 export function mount(root: HTMLElement) {
@@ -154,14 +154,25 @@ export function mount(root: HTMLElement) {
     const label = submit.firstChild;
     if (label) label.textContent = msg('sending');
     try {
+      // The brief: every answered field as "name: value" lines, in form order (checkbox groups joined).
+      const lines = new Map<string, string[]>();
+      for (const [k, v] of data) {
+        if (typeof v !== 'string' || !v.trim() || k === 'bot-field' || k === 'form-name') continue;
+        lines.set(k, [...(lines.get(k) ?? []), v.trim()]);
+      }
+      const brief = [...lines].map(([k, v]) => `${k}: ${v.join(', ')}`).join('\n');
       const body = new URLSearchParams();
-      for (const [k, v] of data) if (typeof v === 'string') body.append(k, v);
-      const res = await fetch(form.getAttribute('action') ?? '/', {
+      body.append(form.dataset.entryEmail ?? '', String(data.get('email') ?? ''));
+      body.append(form.dataset.entryBrief ?? '', `${brief}\npage: ${location.href}`);
+      // Google Forms answers without CORS headers: the response is opaque, so a resolved request counts as sent
+      // and only a network failure is reported (the visitor is then asked to try again).
+      const res = await fetch(form.dataset.endpoint ?? '', {
         method: 'POST',
+        mode: 'no-cors',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: body.toString(),
       });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      if (res.type !== 'opaque' && !res.ok) throw new Error(`HTTP ${res.status}`);
       form.hidden = true;
       result.hidden = false;
       success.hidden = false;
