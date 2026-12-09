@@ -20,7 +20,8 @@ def fix(im):
     w, h = x1 - x0 + 1, y1 - y0 + 1
     box = np.zeros(vis.shape, bool)
     box[y0:y0 + int(h * .44), x0:x0 + int(w * .30)] = True
-    m = box & vis
+    # Only the bluish pixels change (the ink itself is only slightly blue), so nothing else in the E is touched.
+    m = box & vis & (b - r > 24)
     cov = np.clip((255 - lum) / 120, 0, 1)[..., None]
     out = rgb.copy()
     if rgba:
