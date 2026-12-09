@@ -1,3 +1,27 @@
+# Rapport : nouveau logo, refonte animée et migration GitHub Pages (2026-12-09)
+
+## Fait
+
+- **Nouveau logo** récupéré dans le dernier mail Gmail (« Photo from Diablo », 9 déc. 2026) : E cyan `#04ACD1`, D violet `#6E2BD0`, fond marine `#0C182E`. Copie d'origine : `docs/brand-logo.jpg`.
+  - `scripts/brand.mjs` régénère tous les fichiers de marque : logos SVG (clair, sombre, wordmark, monogramme), favicon, avatar 1024 px, icônes PNG, `logo-on-dark.png`.
+  - Remplacé sur : le site (en-tête, pied de page, favicon, manifeste, images de partage des 16 pages produit), les 14 produits (crédit « EvoDev Solutions » avec le nouveau monogramme, lien vers le site), le README de l'organisation GitHub, et l'**avatar de l'organisation GitHub**.
+  - Charte mise à jour (`docs/CHARTE-GRAPHIQUE.md`).
+- **Refonte du site** (PR #12, fusionnée) : thème marine par défaut comme le logo, accents cyan et violet, contrastes AA testés. Animations : logo qui s'assemble, aurore cyan/violet dans le hero, badge vivant, dégradé qui coule dans les mots clés, barre de progression, lueur sous le pointeur, cartes avec projecteur et bord en dégradé, boutons magnétiques avec reflet, chiffres qui défilent, titres de section qui se dessinent. Tout est coupé avec `prefers-reduced-motion`.
+- **Migration GitHub Pages :**
+  - https://evo-dev-solutions.github.io/ : le site et les **15 produits**, dont **EvoOS** (`/evoos/`) et **AI Inside** (`/ai-inside/`), mis en ligne aujourd'hui avec leur fiche en 12 langues.
+  - https://chaimaaaouloul.github.io/Regex-For-Humans/ (construit depuis `rewrite/v2`, ancien aperçu Netlify `regex-for-humans-rosetta`).
+  - https://chaimaaaouloul.github.io/blob-physarum/ (ancien `blob-physarum.netlify.app`).
+  - Tous les liens `*.netlify.app` des 15 dépôts produits remplacés par github.io ; champ « Website » de chaque dépôt et de l'organisation mis à jour.
+- **Vérifications :** 73 tests unitaires, typecheck, lint, build (301 pages) ; tests de chacun des 15 produits ; CI verte ; pages en ligne contrôlées dans le navigateur.
+
+## Reste / blocages
+
+- **Anciennes adresses Netlify :** Netlify refuse tout déploiement (HTTP 403, crédits gratuits épuisés). Impossible d'y poser une redirection 301 vers github.io sans offre payante : elles montrent encore l'ancien logo.
+- **Formulaire de contact :** il postait vers Netlify Forms, absent de GitHub Pages. Il faut choisir une destination (adresse e-mail publique ou service de formulaires gratuit) : décision au propriétaire.
+- `pdf-editor-offline` pointe déjà vers une page github.io (celle du dépôt amont) : laissé tel quel.
+
+---
+
 # Rapport : refonte du site du studio
 
 Production : https://evo-dev-solutions.github.io (GitHub Pages depuis le 2026-12-06 ; l'ancienne adresse Netlify n'est plus mise à jour) · PR : https://github.com/evo-dev-solutions/evo-dev-solutions/pull/7
