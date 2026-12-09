@@ -19,7 +19,7 @@ cpSync(DIST, OUT, { recursive: true });
 // Source maps stay out of production.
 execSync(`find ${JSON.stringify(join(OUT, 'assets'))} -name '*.map' -delete`);
 
-// 2. The products. Each keeps its own security headers, re-scoped under its path (Netlify reads only the root file).
+// 2. The products. Each keeps its own security headers, re-scoped under its path (kept for hosts that read _headers; GitHub Pages ignores it).
 const headers = [readFileSync(join(OUT, '_headers'), 'utf8').trim()];
 const mounted = [];
 for (const p of projects.filter((p) => p.status === 'live')) {
@@ -47,5 +47,5 @@ for (const p of projects.filter((p) => p.status === 'live')) {
   mounted.push(p.slug);
 }
 writeFileSync(join(OUT, '_headers'), headers.join('\n\n') + '\n');
-// No _redirects: Netlify rules ignore trailing slashes, so /x -> /x/ would loop; pretty URLs handle /x itself.
+// No _redirects: GitHub Pages serves /x/ for /x itself.
 console.log(`site/ ready: studio website + ${mounted.length} products (${mounted.map((s) => '/' + s + '/').join(' ')})`);

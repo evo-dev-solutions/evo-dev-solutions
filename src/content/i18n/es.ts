@@ -500,7 +500,7 @@ export const dict: Dict = {
     detailsPlaceholder: 'Enlaces, sistemas existentes, limitaciones, plazos…',
     optional: 'opcional',
     consent: 'Acepto que EvoDev Solutions conserve estos datos para responder a mi solicitud.',
-    privacy: 'Enviado por HTTPS con Netlify Forms. Solo se usa para responderte; nunca se comparte ni se vende.',
+    privacy: 'Enviado por HTTPS con Google Forms. Solo se usa para responderte; nunca se comparte ni se vende.',
     back: 'Atrás',
     next: 'Continuar',
     review: 'Revisar',

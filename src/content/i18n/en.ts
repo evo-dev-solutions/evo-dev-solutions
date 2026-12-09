@@ -468,7 +468,7 @@ export const dict: Dict = {
     detailsPlaceholder: 'Links, existing systems, constraints, deadlines…',
     optional: 'optional',
     consent: 'I agree that EvoDev Solutions keeps these details to answer my request.',
-    privacy: 'Sent over HTTPS with Netlify Forms. Used only to answer you, never shared or sold.',
+    privacy: 'Sent over HTTPS with Google Forms. Used only to answer you, never shared or sold.',
     back: 'Back',
     next: 'Continue',
     review: 'Review',

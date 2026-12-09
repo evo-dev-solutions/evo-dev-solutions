@@ -25,7 +25,7 @@ The studio website: web platforms, iOS and Android apps, desktop software, AI ag
 - **Open source:** the organization's 13 live products, each running at `/<slug>/` on this same site, with its own case page in every language.
 - **Lab:** small interactive experiments that run in the page.
 - **Process and studio:** how a project runs, from first call to launch.
-- **Inquiry:** a five-step project brief on Netlify Forms, with spam protection and no third-party scripts.
+- **Inquiry:** a five-step project brief sent to the studio's private Google Form, with spam protection and no third-party scripts.
 
 Languages: English (default), Français, Italiano, Português (Brasil), Español, Español (Latinoamérica), العربية (RTL), Deutsch, Svenska, Norsk, 日本語 and 简体中文.
 
@@ -94,7 +94,7 @@ Changes are tested on branches by CI and merged into `main` about every two hour
 gh workflow run deploy.yml -R evo-dev-solutions/evo-dev-solutions.github.io
 ```
 
-GitHub Pages ignores `_headers`, so the security headers listed there only apply where a host reads them. The project inquiry form still posts to Netlify Forms paths and needs a new destination on GitHub Pages (see `DECISIONS.md`).
+GitHub Pages ignores `_headers`, so the security headers listed there only apply where a host reads them. The project inquiry form posts to a private Google Form (see `DECISIONS.md`). Netlify is no longer used.
 
 ## License
 

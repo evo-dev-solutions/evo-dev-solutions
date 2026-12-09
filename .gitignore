@@ -3,5 +3,4 @@ node_modules/
 /dist/
 /.projects/
 /.shots-tmp/
-.netlify/
 .DS_Store

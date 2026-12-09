@@ -467,7 +467,7 @@ export const dict: Dict = {
     detailsPlaceholder: 'リンク、既存システム、制約、締め切りなど…',
     optional: '任意',
     consent: 'お問い合わせへの回答のために、EvoDev Solutions がこの情報を保管することに同意します。',
-    privacy: 'Netlify Forms により HTTPS で送信されます。回答のためだけに使用し、共有や販売は一切しません。',
+    privacy: 'Google Forms により HTTPS で送信されます。回答のためだけに使用し、共有や販売は一切しません。',
     back: '戻る',
     next: '次へ',
     review: '確認',
