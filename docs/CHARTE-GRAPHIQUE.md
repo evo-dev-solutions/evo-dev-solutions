@@ -50,7 +50,7 @@ Les fichiers SVG sont redessinés en vecteurs à partir du logo fourni : mêmes 
 
 ## 2. Nom et slogan
 
-- **Nom :** **EvoDev Solutions**, en un mot pour « EvoDev », comme dans le logo. Les adresses techniques gardent `evo-dev-solutions` (GitHub, Netlify).
+- **Nom :** **EvoDev Solutions**, en un mot pour « EvoDev », comme dans le logo. Les adresses techniques gardent `evo-dev-solutions` (GitHub, GitHub Pages).
 - **Slogan officiel :** **L'avenir à votre avantage.** Il est traduit dans chaque langue du site, avec le même mot mis en bleu :
 
 | Langue                  | Slogan                             |
