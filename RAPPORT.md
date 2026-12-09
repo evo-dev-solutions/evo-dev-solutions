@@ -16,8 +16,8 @@
 
 ## Reste / blocages
 
-- **Anciennes adresses Netlify :** Netlify refuse tout déploiement (HTTP 403, crédits gratuits épuisés). Impossible d'y poser une redirection 301 vers github.io sans offre payante : elles montrent encore l'ancien logo.
-- **Formulaire de contact : réparé.** Les demandes arrivent dans un Google Form privé du compte Google du studio, avec une notification par e-mail (voir `DECISIONS.md`). Testé de bout en bout.
+- **Anciennes adresses Netlify : redirection programmée.** Netlify bloque les déploiements jusqu'à la remise à zéro des crédits gratuits (`next_usage_period_start` : 2026-12-10 08:00 UTC), sans paiement. Le timer systemd utilisateur `netlify-redirects.timer` lance `~/projects/evo/netlify-redirects/deploy.sh` chaque heure : il remplace les 5 anciens sites (evo-dev-solutions, evo-devdna, evo-codecity, regex-for-humans-rosetta, blob-physarum) par une redirection 301 vers leur adresse github.io, vérifie le 301, puis se désactive. Journal : `~/projects/evo/netlify-redirects/deploy.log`.
+- **Formulaire de contact : réparé.** Les demandes arrivent dans un Google Form privé du compte Google du studio, avec une notification par e-mail (voir `DECISIONS.md`). Testé de bout en bout, notification Gmail reçue.
 - `pdf-editor-offline` pointe déjà vers une page github.io (celle du dépôt amont) : laissé tel quel.
 
 ---
