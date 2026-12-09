@@ -22,10 +22,6 @@ Les fichiers SVG sont redessinés en vecteurs à partir du logo fourni : mêmes 
 | ----------------------------------------------------------------------- | ----------------------------------------------------------- |
 | `logo.svg`                                                              | Logo complet (monogramme, nom, slogan) sur fond clair       |
 | `logo-on-dark.svg`                                                      | Logo complet sur fond sombre                                |
-| `logo-wordmark.svg`                                                     | Monogramme et nom, sans slogan, sur fond clair              |
-| `logo-wordmark-on-dark.svg`                                             | Monogramme et nom sur fond sombre                           |
-| `mark.svg`                                                              | Monogramme ED seul (favicon, avatar, petits formats)        |
-| `mark-on-dark.svg`                                                      | Monogramme seul sur fond sombre                             |
 | `avatar.svg` / `avatar.png`                                             | Avatar carré 1024 px, fond blanc (GitHub, réseaux, JSON-LD) |
 | `icon-192.png`, `icon-512.png`, `/apple-touch-icon.png`, `/favicon.svg` | Icônes d'application et de navigateur                       |
 
@@ -157,3 +153,7 @@ Précis, factuel, confiant, sans superlatifs creux. Les chiffres sont vérifiabl
 - **Images de partage :** `scripts/og.mjs` génère `src/public/og/*.jpg` aux couleurs de la charte.
 - **GitHub :** l'avatar de l'organisation (`avatar.png`) et le profil (`evo-dev-solutions/.github`).
 - **Navigateur :** favicon, icône Apple, manifeste (`theme_color` `#222931`).
+
+## Règle d'or : le logo n'est jamais redessiné
+
+Les fichiers de `src/public/brand/` sont découpés dans l'image fournie par l'entreprise (`docs/brand-logo-validated-2026-12-09.jpg`), sans retracé. Une seule retouche validée : la pointe du E, qui avait un reflet bleu, est entièrement noire (`scripts/brand-src/e-black.py`). Le générateur vectoriel `scripts/brand.mjs` est abandonné.

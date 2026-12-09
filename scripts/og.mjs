@@ -14,7 +14,8 @@ const art = (id) => `data:image/svg+xml;base64,${readFileSync(join(ROOT, 'dist/a
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const projects = JSON.parse(readFileSync(join(ROOT, 'projects.json'), 'utf8')).filter((p) => p.status === 'live');
 
-const MARK = readFileSync(join(ROOT, 'src/public/brand/mark-on-dark.svg'), 'utf8');
+// The supplied logo itself (monogram on its white plate), never a redrawn version.
+const MARK = `<img alt="" src="data:image/png;base64,${readFileSync(join(ROOT, 'src/public/brand/mark-on-dark.png')).toString('base64')}">`;
 
 // Brand charter (docs/CHARTE-GRAPHIQUE.md), dark version: ink ground #10151D, white E and name, blue D and Solutions, Montserrat.
 const card = ({ kicker, title, text, glyph }) => `<!doctype html><html><head><style>
@@ -27,7 +28,7 @@ body{width:1200px;height:630px;background:radial-gradient(60% 80% at 85% 30%,rgb
 .panel img{width:100%;height:100%;object-fit:cover}
 .in{position:absolute;inset:60px 600px 70px 72px;display:flex;flex-direction:column}
 .brand{display:flex;gap:16px;align-items:center;font-size:30px;font-weight:700;letter-spacing:-.015em;white-space:nowrap}
-.brand svg{width:84px;height:auto}
+.brand img{height:64px;width:auto;border-radius:8px}
 .brand b{color:#6FA3F0;font-weight:700}
 .k{margin-top:auto;font-family:J;font-size:17px;letter-spacing:.12em;text-transform:uppercase;color:#6FA3F0}
 h1{margin-top:16px;font-size:60px;line-height:1.04;font-weight:700;letter-spacing:-.03em}
