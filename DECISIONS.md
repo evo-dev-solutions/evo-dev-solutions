@@ -82,3 +82,9 @@ Choices made while redesigning the studio website (branch `feat/portfolio-redesi
 - **Couleurs de texte :** cyan relevé `#2FC4E6` en accent sur marine, violet `#6E2BD0` en accent sur blanc ; boutons principaux cyan avec texte marine (6,6:1). Contrastes AA vérifiés par `tests/unit/brand.test.ts`.
 - **Animations** (`src/styles/92-flair.css`, `flair()` dans `main.ts`) : logo qui s'assemble, aurore cyan/violet dans le hero, dégradé qui coule dans les mots clés, barre de progression, lueur du pointeur, cartes avec projecteur et bord en dégradé, boutons magnétiques, chiffres qui défilent. Toutes coupées par `prefers-reduced-motion`.
 - **Formulaire de contact (2026-12-09) :** Netlify Forms n'existe pas sur GitHub Pages. Les demandes partent maintenant vers un Google Form privé créé dans le compte Google déjà connecté du studio (« EvoDev Solutions - Project inquiries (website) », 2 champs : e-mail de réponse et brief complet). Aucune adresse publiée, aucun nouveau compte, notifications e-mail activées. Google Forms ne renvoie pas d'en-têtes CORS : l'envoi se fait en `no-cors` et seule une panne réseau affiche l'état « réessayer ». Testé de bout en bout (une réponse de test marquée « TEST » est dans le formulaire).
+
+## 2026-12-09 (soir) — Logo officiel
+
+- **Le logo cyan et violet était une erreur.** Le logo officiel, transmis par la direction, est l'ED italique : E encre, D en dégradé bleu traversé d'un trait courbe, « EvoDev » encre, « Solutions » bleu, slogan entre deux filets bleus (`docs/brand-logo.jpg`).
+- **Vectorisation :** le monogramme est tracé depuis l'image avec potrace (deux calques : encre et bleu, ×3), le dégradé est reconstitué en SVG. Le nom et le slogan reprennent les contours Montserrat déjà dessinés pour la charte.
+- **Site :** sombre par défaut, couleurs tirées du logo (surfaces encre, bleus éclaircis pour le texte) ; le thème clair reproduit le logo tel quel. Boutons principaux : blanc sur `#2A63B8` (5,9:1).

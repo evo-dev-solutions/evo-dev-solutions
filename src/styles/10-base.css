@@ -85,7 +85,7 @@ button {
 main:focus {
   outline: none;
 }
-/* Emphasis follows the logo: the key word carries the cyan-to-violet gradient of the monogram. */
+/* Emphasis follows the logo: the key word carries the blue gradient of the monogram's D. */
 em {
   font-style: normal;
   color: var(--signal);

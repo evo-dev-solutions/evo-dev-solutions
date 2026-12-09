@@ -4,38 +4,37 @@ Le logo est la source de toute l'identité : ses deux couleurs, sa typographie e
 
 ![Logo EvoDev Solutions](brand-logo.jpg)
 
-> **Nouveau logo du 9 décembre 2026.** Il remplace le logo encre et bleu (`brand-logo-original.png`, gardé pour l'historique). Même monogramme ED, nouvelles couleurs : E cyan, D violet, sur fond marine.
+> **Logo officiel (transmis le 9 décembre 2026 par la direction).** Il remplace le monogramme droit encre et bleu (`brand-logo-original.png`) et la version cyan et violet publiée brièvement le même jour par erreur.
 
 ## 1. Le logo
 
 ### Composition
 
-- **Monogramme ED :** un E cyan `#04ACD1` et un D violet `#6E2BD0`, séparés par un fin espace. Le D n'a pas de fût : sa barre haute et sa barre basse rejoignent un arc.
-- **Nom :** « EvoDev Solutions » d'une seule couleur (blanc sur marine, marine sur fond clair), en Montserrat Bold.
-- **Slogan :** « L'avenir à votre avantage », en Montserrat Medium, sans filets.
+- **Monogramme ED :** en italique. Un E en encre `#161C26` et un D en dégradé bleu (`#3474D0` en haut, `#1F4E91`, `#0E2A57` en bas), traversé par un trait courbe qui le sépare du E. Tracé vectoriel : `scripts/brand-src/mark.json` (vectorisé depuis le logo avec potrace). Le D n'a pas de fût : sa barre haute et sa barre basse rejoignent un arc.
+- **Nom :** « EvoDev » en encre, « Solutions » en bleu `#1F4E91`, en Montserrat Bold.
+- **Slogan :** « L'avenir à votre avantage », en Montserrat Medium espacé, encadré de deux filets bleus.
 
 ### Fichiers de référence (`src/public/brand/`)
 
 Les fichiers SVG sont redessinés en vecteurs à partir du logo fourni : mêmes proportions, couleurs et police. Ils servent de référence pour toute reproduction.
 
-| Fichier                                                                 | Usage                                                        |
-| ----------------------------------------------------------------------- | ------------------------------------------------------------ |
-| `logo.svg`                                                              | Logo complet (monogramme, nom, slogan) sur fond clair        |
-| `logo-on-dark.svg`                                                      | Logo complet sur fond sombre                                 |
-| `logo-wordmark.svg`                                                     | Monogramme et nom, sans slogan, sur fond clair               |
-| `logo-wordmark-on-dark.svg`                                             | Monogramme et nom sur fond sombre                            |
-| `mark.svg`                                                              | Monogramme ED seul (favicon, avatar, petits formats)         |
-| `mark-on-dark.svg`                                                      | Monogramme seul sur fond sombre                              |
-| `avatar.svg` / `avatar.png`                                             | Avatar carré 1024 px, fond marine (GitHub, réseaux, JSON-LD) |
-| `icon-192.png`, `icon-512.png`, `/apple-touch-icon.png`, `/favicon.svg` | Icônes d'application et de navigateur                        |
+| Fichier                                                                 | Usage                                                       |
+| ----------------------------------------------------------------------- | ----------------------------------------------------------- |
+| `logo.svg`                                                              | Logo complet (monogramme, nom, slogan) sur fond clair       |
+| `logo-on-dark.svg`                                                      | Logo complet sur fond sombre                                |
+| `logo-wordmark.svg`                                                     | Monogramme et nom, sans slogan, sur fond clair              |
+| `logo-wordmark-on-dark.svg`                                             | Monogramme et nom sur fond sombre                           |
+| `mark.svg`                                                              | Monogramme ED seul (favicon, avatar, petits formats)        |
+| `mark-on-dark.svg`                                                      | Monogramme seul sur fond sombre                             |
+| `avatar.svg` / `avatar.png`                                             | Avatar carré 1024 px, fond blanc (GitHub, réseaux, JSON-LD) |
+| `icon-192.png`, `icon-512.png`, `/apple-touch-icon.png`, `/favicon.svg` | Icônes d'application et de navigateur                       |
 
 ### Versions de couleur
 
-- **Fond marine (version principale) :** fond `#0C182E`, E cyan `#04ACD1`, D violet `#6E2BD0`, nom et slogan en blanc `#FFFFFF`.
-- **Fond clair :** même monogramme cyan et violet, nom et slogan en marine `#0C182E`.
-- **Dégradé de marque :** du cyan `#04ACD1` au violet `#6E2BD0`, pour les mots mis en avant, les filets et les lueurs du site. Jamais sur le logo lui-même.
-- **Monochrome** (gravure, tampon, fax) : tout en marine, ou tout en blanc.
-- Les fichiers sont générés par `node scripts/brand.mjs` (SVG, favicon et icônes PNG).
+- **Fond clair (version principale, celle du logo) :** E et « EvoDev » en encre `#161C26`, D en dégradé bleu, « Solutions » et filets en bleu `#1F4E91`.
+- **Fond sombre (thème par défaut du site) :** fond encre `#10151D`, E et « EvoDev » en blanc cassé `#F2F5F9`, bleus éclaircis (D `#9CC2F7` → `#6FA3F0` → `#3474D0`, « Solutions » `#6FA3F0`) pour garder le contraste.
+- **Monochrome** (gravure, tampon, fax) : tout en encre, ou tout en blanc.
+- Tous les fichiers sont générés par `node scripts/brand.mjs` (SVG, favicon, icônes PNG, monogramme du site).
 
 ### Zone de protection et taille minimale
 
