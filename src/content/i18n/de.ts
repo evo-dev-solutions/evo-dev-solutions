@@ -609,6 +609,40 @@ export const projects: Record<string, ProjectCopy> = {
     ],
     architecture: ['Briefing & Einstellungen', 'Tick-Engine', 'Agentenverhalten', 'Kanban & Zeitleiste', 'Wiedergabe'],
   },
+  evoos: {
+    summary: 'Eine vollständige Desktop-Umgebung in einem Browser-Tab: Fenster, virtuelles Dateisystem, Shell und isoliertes JavaScript.',
+    problem: 'Wir nutzen jeden Tag ein Betriebssystem, ohne es arbeiten zu sehen: Fenster, Dateien, Shell und Programme bleiben eine Blackbox.',
+    approach:
+      'Eine Desktop-Umgebung, neu gebaut in einem Tab, mit einer dauerhaften virtuellen Festplatte, echter Shell-Grammatik und einem isolierten JavaScript-Runner, quelloffen.',
+    features: [
+      'Verschieb- und skalierbare Fenster mit Tastaturbedienung',
+      'Eine virtuelle Festplatte in IndexedDB, die das Neuladen übersteht, mit JSON-Export und -Import',
+      'Eine Shell mit Pipes, Umleitungen, Globs, Verlauf und Vervollständigung',
+      'Ein Editor, der JavaScript in einem isolierten Worker ausführt und nach 3 Sekunden stoppt',
+    ],
+    challenges: [
+      'Nutzercode sicher ausführen: ein Worker ohne Netzwerkzugriff und mit hartem Zeitlimit',
+      'Ein Befehlsparser, der Anführungszeichen, Pipes und Umleitungen wie eine POSIX-Shell behandelt',
+    ],
+    architecture: ['Fenstermanager', 'Virtuelles Dateisystem', 'Shell & Befehle', 'Apps', 'Sandbox-Worker'],
+  },
+  'ai-inside': {
+    summary: 'Ein Blick in einen winzigen Transformer: Tokenisierung, Embeddings, Attention und die Wahl des nächsten Tokens, Schritt für Schritt.',
+    problem: 'Sprachmodelle werden mit Metaphern erklärt. Tokens, Attention und Sampling bleiben hinter einem Chatfenster unsichtbar.',
+    approach:
+      'Ein winziger Transformer, von Grund auf in TypeScript geschrieben, läuft im Browser und zeigt jeden Schritt seiner Berechnung, von Bytes bis zum nächsten Token.',
+    features: [
+      'BPE-Tokenisierung, die jeden Text verlustfrei zurückgibt, auch Emoji',
+      'Token- und Positions-Embeddings, Dimension für Dimension',
+      'Eine kausale Attention-Matrix für jede Schicht und jeden Kopf',
+      'Wahrscheinlichkeiten des nächsten Tokens mit Temperatur, Top-k und Top-p',
+    ],
+    challenges: [
+      'Tensorrechnung ohne Bibliotheken: Matrixprodukt, Softmax, Layer Norm und GELU auf typisierten Arrays',
+      'Ehrlich bleiben: Die Gewichte stammen aus einem festen Seed, sind nicht trainiert, und die Seite sagt das',
+    ],
+    architecture: ['Tokenizer', 'Embeddings', 'Attention-Schichten', 'Sampling', 'Trace & Ansichten'],
+  },
   netvision: {
     summary: 'Jedes Paket eines Seitenaufrufs, Schritt für Schritt: DNS, TCP, TLS und HTTP über Router, Firewalls und Load Balancer.',
     problem:

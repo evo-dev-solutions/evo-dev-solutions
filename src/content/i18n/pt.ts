@@ -612,6 +612,39 @@ export const projects: Record<string, ProjectCopy> = {
     ],
     architecture: ['Briefing e configurações', 'Motor por ticks', 'Comportamento dos agentes', 'Kanban e linha do tempo', 'Replay'],
   },
+  evoos: {
+    summary: 'Um ambiente de desktop completo em uma aba do navegador: janelas, sistema de arquivos virtual, shell e JavaScript isolado.',
+    problem: 'Usamos um sistema operacional todo dia sem vê-lo trabalhar: janelas, arquivos, shell e programas continuam uma caixa-preta.',
+    approach:
+      'Um ambiente de desktop recriado em uma aba, com disco virtual persistente, uma gramática de shell real e um executor de JavaScript isolado, em código aberto.',
+    features: [
+      'Janelas arrastáveis e redimensionáveis, com navegação por teclado',
+      'Um disco virtual no IndexedDB que sobrevive ao recarregamento, com exportação e importação em JSON',
+      'Um shell com pipes, redirecionamentos, globs, histórico e autocompletar',
+      'Um editor que executa JavaScript em um worker isolado, interrompido após 3 segundos',
+    ],
+    challenges: [
+      'Executar o código do usuário com segurança: um worker sem rede e um limite de tempo rígido',
+      'Um parser de comandos que trata aspas, pipes e redirecionamentos como um shell POSIX',
+    ],
+    architecture: ['Gerenciador de janelas', 'Sistema de arquivos virtual', 'Shell e comandos', 'Apps', 'Worker isolado'],
+  },
+  'ai-inside': {
+    summary: 'Por dentro de um pequeno transformer: tokenização, embeddings, atenção e escolha do próximo token, passo a passo.',
+    problem: 'Modelos de linguagem são explicados com metáforas. Tokens, atenção e amostragem ficam invisíveis atrás de um chat.',
+    approach: 'Um pequeno transformer escrito do zero em TypeScript roda no navegador e mostra cada passo do cálculo, dos bytes ao próximo token.',
+    features: [
+      'Tokenização BPE que reconstrói qualquer texto, inclusive emoji',
+      'Embeddings de token e de posição, dimensão por dimensão',
+      'Uma matriz de atenção causal para cada camada e cabeça',
+      'Probabilidades do próximo token com temperatura, top-k e top-p',
+    ],
+    challenges: [
+      'Cálculo tensorial sem bibliotecas: multiplicação de matrizes, softmax, layer norm e GELU em arrays tipados',
+      'Ser honesto: os pesos vêm de uma semente fixa, não são treinados, e a página diz isso',
+    ],
+    architecture: ['Tokenizador', 'Embeddings', 'Camadas de atenção', 'Amostragem', 'Rastro e visões'],
+  },
   netvision: {
     summary:
       'Cada pacote do carregamento de uma página, passo a passo: DNS, TCP, TLS e HTTP passando por roteadores, firewalls e balanceadores de carga.',

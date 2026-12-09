@@ -599,6 +599,40 @@ export const projects: Record<string, ProjectCopy> = {
     ],
     architecture: ['Brief och inställningar', 'Tickmotor', 'Agentbeteenden', 'Kanban och tidslinje', 'Uppspelning'],
   },
+  evoos: {
+    summary: 'En komplett skrivbordsmiljö i en webbläsarflik: fönster, virtuellt filsystem, skal och isolerad JavaScript.',
+    problem: 'Vi använder ett operativsystem varje dag utan att se det arbeta: fönster, filer, skal och program förblir en svart låda.',
+    approach:
+      'En skrivbordsmiljö återuppbyggd i en flik, med en beständig virtuell disk, riktig skalgrammatik och en isolerad JavaScript-körare, med öppen källkod.',
+    features: [
+      'Fönster som kan dras och ändra storlek, med tangentbordsnavigering',
+      'En virtuell disk i IndexedDB som överlever omladdning, med export och import som JSON',
+      'Ett skal med pipes, omdirigeringar, globbar, historik och komplettering',
+      'En editor som kör JavaScript i en isolerad worker och stoppar den efter 3 sekunder',
+    ],
+    challenges: [
+      'Köra användarens kod säkert: en worker utan nätverk och med en hård tidsgräns',
+      'En kommandotolk som hanterar citattecken, pipes och omdirigeringar som ett POSIX-skal',
+    ],
+    architecture: ['Fönsterhanterare', 'Virtuellt filsystem', 'Skal och kommandon', 'Appar', 'Isolerad worker'],
+  },
+  'ai-inside': {
+    summary: 'Inuti en liten transformer: tokenisering, inbäddningar, attention och valet av nästa token, steg för steg.',
+    problem: 'Språkmodeller förklaras med metaforer. Tokens, attention och sampling förblir osynliga bakom en chatt.',
+    approach:
+      'En liten transformer skriven från grunden i TypeScript körs i webbläsaren och visar varje steg i beräkningen, från byte till nästa token.',
+    features: [
+      'BPE-tokenisering som återskapar all text, även emoji',
+      'Token- och positionsinbäddningar, dimension för dimension',
+      'En kausal attention-matris för varje lager och huvud',
+      'Sannolikheter för nästa token med temperatur, top-k och top-p',
+    ],
+    challenges: [
+      'Tensorräkning utan bibliotek: matrisprodukt, softmax, lagernormalisering och GELU på typade arrayer',
+      'Att vara ärlig: vikterna kommer från ett fast frö, är inte tränade, och sidan säger det',
+    ],
+    architecture: ['Tokeniserare', 'Inbäddningar', 'Attention-lager', 'Sampling', 'Spår och vyer'],
+  },
   netvision: {
     summary: 'Varje paket i en sidladdning, steg för steg: DNS, TCP, TLS och HTTP genom routrar, brandväggar och lastbalanserare.',
     problem: 'Att ladda en webbsida involverar DNS, TCP, TLS och HTTP över ett dussin maskiner, och nästan ingen har sett det hända.',

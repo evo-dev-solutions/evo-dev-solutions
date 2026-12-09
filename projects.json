@@ -42,16 +42,18 @@
   {
     "slug": "evoos",
     "name": "EvoOS",
-    "status": "soon",
-    "en": "A complete desktop environment inside the browser.",
-    "fr": "Un environnement de bureau complet dans le navigateur."
+    "status": "live",
+    "en": "A complete desktop environment in one browser tab: windows, a virtual file system, a shell and sandboxed JavaScript.",
+    "fr": "Un environnement de bureau complet dans un onglet : fenêtres, système de fichiers virtuel, terminal et JavaScript isolé.",
+    "repo": "evo-dev-solutions/evoos"
   },
   {
     "slug": "ai-inside",
     "name": "AI Inside",
-    "status": "soon",
-    "en": "Interactive visualization of artificial intelligence and language models.",
-    "fr": "Visualisation interactive de l'intelligence artificielle et des modèles de langage."
+    "status": "live",
+    "en": "See inside a tiny transformer: tokenization, embeddings, attention and next-token sampling, step by step.",
+    "fr": "Voir l’intérieur d’un petit transformer : tokenisation, plongements, attention et choix du jeton suivant, pas à pas.",
+    "repo": "evo-dev-solutions/ai-inside"
   },
   {
     "slug": "computer-inside",

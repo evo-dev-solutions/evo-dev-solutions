@@ -45,6 +45,8 @@ export const KIND: Record<string, ProjectKind> = {
   'git-universe': 'learning',
   'sql-xray': 'learning',
   algoverse: 'learning',
+  'ai-inside': 'learning',
+  evoos: 'systems',
 };
 
 /** Shown as large panels, in this order; the others follow in the index. */
@@ -65,6 +67,8 @@ export const HUE: Record<string, number> = {
   trafficlab: 42,
   'web-xray': 170,
   algoverse: 270,
+  'ai-inside': 284,
+  evoos: 192,
 };
 
 export const live = records.filter((p) => p.status === 'live');
