@@ -36,21 +36,24 @@
   text-decoration: none;
   white-space: nowrap;
 }
-/* Logo colours: ink and blue in the light theme, white and Blue 300 on dark (CHARTE-GRAPHIQUE.md). */
+/* Logo colours (CHARTE-GRAPHIQUE.md): the E is always cyan and the D always violet; the name takes the text colour. */
 .logo {
   width: auto;
   height: 1.45rem;
   aspect-ratio: 438 / 304;
+  overflow: visible;
 }
-.logo__ink {
-  fill: var(--ink);
+.logo__e {
+  fill: var(--brand-cyan);
 }
-.logo__blue,
+.logo__d {
+  fill: var(--brand-violet);
+}
+:root:not([data-theme='light']) .logo__d {
+  fill: #7b3ae6; /* the logo violet, a touch lighter so the arc holds on navy */
+}
+.brand__evo,
 .brand__sol {
-  fill: var(--signal);
-  color: var(--signal);
-}
-.brand__evo {
   color: var(--ink);
 }
 .nav {
@@ -230,7 +233,7 @@
   border-top: var(--hairline);
   overflow: hidden;
 }
-/* The full logo lockup, as drawn in docs/brand-logo-original.png: monogram, name, slogan between two rules.
+/* The full logo lockup, as drawn in docs/brand-logo.jpg: monogram, name, then the slogan.
    The slogan is the page language's version of "L'avenir à votre avantage". */
 .lockup {
   display: grid;
@@ -255,15 +258,8 @@
   font-size: clamp(0.95rem, 0.75rem + 0.9vw, 1.5rem);
   text-wrap: balance;
   font-weight: 500;
-  letter-spacing: 0.06em;
-  color: var(--ink);
-}
-.lockup__tagline::before,
-.lockup__tagline::after {
-  content: '';
-  flex: none;
-  width: clamp(1rem, 5vw, 4rem);
-  border-top: 2px solid var(--signal);
+  letter-spacing: 0.01em;
+  color: var(--ink-2);
 }
 .site-footer__grid {
   display: grid;

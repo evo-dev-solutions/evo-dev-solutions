@@ -28,11 +28,13 @@ const contrast = (a: string, b: string) => {
 };
 
 test('logo colours are the exact charter values', () => {
-  assert.equal(dark['--brand-ink'], '#222931');
-  assert.equal(dark['--brand-blue'], '#36618d');
-  assert.equal(light['--ink'], '#222931', 'light theme text is the logo ink');
-  assert.equal(light['--signal'], '#36618d', 'light theme accent is the logo blue');
-  assert.equal(light['--bg'], '#ffffff', 'light theme background is the logo white');
+  assert.equal(dark['--brand-navy'], '#0c182e');
+  assert.equal(dark['--brand-cyan'], '#04acd1');
+  assert.equal(dark['--brand-violet'], '#6e2bd0');
+  assert.equal(dark['--brand-primary'], '#04acd1', 'primary buttons are the logo cyan');
+  assert.equal(light['--ink'], '#0c182e', 'light theme text is the logo navy');
+  assert.equal(light['--signal'], '#6e2bd0', 'light theme accent is the logo violet');
+  assert.equal(light['--bg'], '#ffffff', 'light theme background is white');
 });
 
 for (const [name, t] of [
@@ -47,7 +49,7 @@ for (const [name, t] of [
       }
     }
     assert.ok(contrast(t['--on-signal']!, t['--signal']!) >= 4.5, 'text on signal fills');
-    assert.ok(contrast(t['--on-brand']!, t['--brand-blue']!) >= 4.5, 'text on the logo blue (primary buttons)');
-    assert.ok(contrast(t['--on-brand']!, t['--brand-blue-hover']!) >= 4.5, 'text on hovered primary buttons');
+    assert.ok(contrast(t['--on-brand']!, t['--brand-primary']!) >= 4.5, 'text on the logo cyan (primary buttons)');
+    assert.ok(contrast(t['--on-brand']!, t['--brand-primary-hover']!) >= 4.5, 'text on hovered primary buttons');
   });
 }

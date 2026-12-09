@@ -32,7 +32,7 @@ export const contact = (c: Ctx) => {
   return html`
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="container">
-        <header class="section-head">
+        <header class="section-head reveal">
           <h2 class="section-title" id="contact-title">${emphasis(t.title)}</h2>
           <p class="section-head__intro">${t.intro}</p>
         </header>

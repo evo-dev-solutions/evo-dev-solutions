@@ -74,3 +74,10 @@ Choices made while redesigning the studio website (branch `feat/portfolio-redesi
 - **Lost in the move:** GitHub Pages does not read `_headers`, so the Content-Security-Policy and other headers are not sent there. Netlify Forms does not exist there either.
 - **Inquiry form:** posting it to GitHub Pages fails, and the page says to try again. It needs a destination chosen by the owner, because it means publishing a contact address or opening an account with a form service. Until then, the old Netlify site still serves a working copy of the form.
 - **The Netlify site is left in place**, not deleted, so old links keep working.
+
+## 2026-12-09 — Nouveau logo et refonte animée
+
+- **Logo :** le nouveau logo est celui du dernier mail Gmail (« Photo from Diablo », 9 déc. 2026, 15:31) : E cyan `#04ACD1`, D violet `#6E2BD0`, fond marine `#0C182E`. Le mail « Nouv logo » du 7 déc. (ED bleu nuit en italique, fond blanc) est plus ancien : il n'est pas retenu. La géométrie du monogramme est la même qu'avant, seules les couleurs changent ; `scripts/brand.mjs` régénère tous les fichiers.
+- **Thème par défaut sombre (marine)**, comme le logo, au lieu de suivre le thème du système. Le thème clair reste au choix.
+- **Couleurs de texte :** cyan relevé `#2FC4E6` en accent sur marine, violet `#6E2BD0` en accent sur blanc ; boutons principaux cyan avec texte marine (6,6:1). Contrastes AA vérifiés par `tests/unit/brand.test.ts`.
+- **Animations** (`src/styles/92-flair.css`, `flair()` dans `main.ts`) : logo qui s'assemble, aurore cyan/violet dans le hero, dégradé qui coule dans les mots clés, barre de progression, lueur du pointeur, cartes avec projecteur et bord en dégradé, boutons magnétiques, chiffres qui défilent. Toutes coupées par `prefers-reduced-motion`.

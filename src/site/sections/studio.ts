@@ -38,7 +38,7 @@ export const studio = (c: Ctx) => {
   return html`
     <section class="section studio" id="studio" aria-labelledby="studio-title">
       <div class="container">
-        <header class="section-head">
+        <header class="section-head reveal">
           <h2 class="section-title" id="studio-title">${emphasis(t.title)}</h2>
         </header>
         <div class="studio__intro">
