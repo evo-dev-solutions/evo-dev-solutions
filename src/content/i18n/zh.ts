@@ -409,7 +409,7 @@ export const dict: Dict = {
     detailsPlaceholder: '链接、现有系统、限制条件、截止日期…',
     optional: '选填',
     consent: '我同意 EvoDev Solutions 保存这些信息以回复我的咨询。',
-    privacy: '通过 Netlify Forms 以 HTTPS 发送。仅用于回复你，绝不共享或出售。',
+    privacy: '通过 Google Forms 以 HTTPS 发送。仅用于回复你，绝不共享或出售。',
     back: '返回',
     next: '继续',
     review: '检查',

@@ -1,4 +1,4 @@
-// Minimal static server for local checks: serves a folder the way Netlify does (pretty URLs, 404.html).
+// Minimal static server for local checks: serves a folder the way GitHub Pages does (pretty URLs, 404.html).
 // Usage: node scripts/serve.mjs [dir=site] [port=8765]
 import { createServer } from 'node:http';
 import { existsSync, readFileSync, statSync } from 'node:fs';
@@ -35,8 +35,8 @@ const resolveFile = (urlPath) => {
 
 createServer((req, res) => {
   if (req.method === 'POST') {
-    // Netlify Forms only exist on Netlify: locally, answer like a missing endpoint so the UI shows its real error path.
-    res.writeHead(404, { 'content-type': 'text/plain' }).end('Forms are handled by Netlify in production.');
+    // No form handling on a static host (inquiries go to Google Forms): answer POSTs like a missing endpoint.
+    res.writeHead(404, { 'content-type': 'text/plain' }).end('No form handling on a static host.');
     return;
   }
   const file = resolveFile(req.url ?? '/');

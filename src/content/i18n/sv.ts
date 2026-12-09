@@ -492,7 +492,7 @@ export const dict: Dict = {
     detailsPlaceholder: 'Länkar, befintliga system, begränsningar, deadlines…',
     optional: 'valfritt',
     consent: 'Jag godkänner att EvoDev Solutions sparar uppgifterna för att besvara min förfrågan.',
-    privacy: 'Skickas via HTTPS med Netlify Forms. Används bara för att svara dig, delas eller säljs aldrig.',
+    privacy: 'Skickas via HTTPS med Google Forms. Används bara för att svara dig, delas eller säljs aldrig.',
     back: 'Tillbaka',
     next: 'Fortsätt',
     review: 'Granska',

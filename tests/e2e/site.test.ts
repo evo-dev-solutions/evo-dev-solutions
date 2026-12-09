@@ -1,4 +1,4 @@
-// End-to-end checks in a real browser against the built site (dist/, served the way Netlify serves it).
+// End-to-end checks in a real browser against the built site (dist/, served with pretty URLs and 404.html, as GitHub Pages does).
 // Run after `npm run build:portal`: npm run test:e2e
 import assert from 'node:assert/strict';
 import { spawn, type ChildProcess } from 'node:child_process';

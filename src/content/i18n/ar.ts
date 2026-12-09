@@ -460,7 +460,7 @@ export const dict: Dict = {
     detailsPlaceholder: 'روابط، أنظمة قائمة، قيود، مواعيد نهائية…',
     optional: 'اختياري',
     consent: 'أوافق على أن تحتفظ EvoDev Solutions بهذه البيانات للرد على طلبي.',
-    privacy: 'يُرسَل عبر HTTPS باستخدام Netlify Forms. يُستخدم فقط للرد عليك، ولا يُشارَك ولا يُباع أبدًا.',
+    privacy: 'يُرسَل عبر HTTPS باستخدام Google Forms. يُستخدم فقط للرد عليك، ولا يُشارَك ولا يُباع أبدًا.',
     back: 'رجوع',
     next: 'متابعة',
     review: 'مراجعة',
