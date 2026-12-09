@@ -165,6 +165,67 @@
     ],
     "license": "MIT"
   },
+  "evoos": {
+    "commits": 16,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 39,
+    "e2eTests": 17,
+    "jsGzipKB": 24.4,
+    "cssGzipKB": 4.3,
+    "typescriptLines": 3461,
+    "features": [
+      "svg",
+      "workers",
+      "local-storage",
+      "indexeddb",
+      "pointer-events",
+      "keyboard",
+      "file-api"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
+  "ai-inside": {
+    "commits": 12,
+    "runtimeDependencies": [],
+    "devTools": [
+      "@eslint/js",
+      "esbuild",
+      "eslint",
+      "playwright",
+      "prettier",
+      "tsx",
+      "typescript",
+      "typescript-eslint"
+    ],
+    "unitTests": 31,
+    "e2eTests": 5,
+    "jsGzipKB": 6.1,
+    "cssGzipKB": 1.5,
+    "typescriptLines": 916,
+    "features": [
+      "svg",
+      "local-storage"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "license": "MIT"
+  },
   "computer-inside": {
     "commits": 12,
     "runtimeDependencies": [],
@@ -366,7 +427,7 @@
     "license": "MIT"
   },
   "algoverse": {
-    "commits": 1,
+    "commits": 48,
     "runtimeDependencies": [],
     "devTools": [
       "@eslint/js",
@@ -378,14 +439,18 @@
       "typescript",
       "typescript-eslint"
     ],
-    "unitTests": 17,
-    "e2eTests": 7,
-    "jsGzipKB": 7.6,
-    "cssGzipKB": 1.9,
-    "typescriptLines": 1030,
+    "unitTests": 150,
+    "e2eTests": 22,
+    "jsGzipKB": 57.1,
+    "cssGzipKB": 5.7,
+    "typescriptLines": 7724,
     "features": [
       "canvas2d",
-      "local-storage"
+      "svg",
+      "local-storage",
+      "keyboard",
+      "animation-loop",
+      "clipboard"
     ],
     "languages": [
       "en",

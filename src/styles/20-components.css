@@ -48,13 +48,13 @@
   transform: translateY(1px);
 }
 .btn--signal {
-  background: var(--brand-blue);
-  border-color: var(--brand-blue);
+  background: var(--brand-primary);
+  border-color: var(--brand-primary);
   color: var(--on-brand);
 }
 .btn--signal:hover {
-  background: var(--brand-blue-hover);
-  border-color: var(--brand-blue-hover);
+  background: var(--brand-primary-hover);
+  border-color: var(--brand-primary-hover);
 }
 .btn--ghost:hover {
   border-color: var(--ink);

@@ -574,6 +574,41 @@ export const projects: Record<string, ProjectCopy> = {
     ],
     architecture: ['Brief & settings', 'Tick engine', 'Agent behaviours', 'Kanban & timeline', 'Replay'],
   },
+  evoos: {
+    summary: '',
+    problem:
+      'Operating systems are used every day but stay a black box: windows, files, a shell and running programs are hard to see working together.',
+    approach:
+      'A desktop environment rebuilt in one browser tab, with a persistent virtual disk, a real shell grammar and a sandboxed JavaScript runner, all open source.',
+    features: [
+      'Draggable, resizable windows with keyboard cycling',
+      'A virtual disk in IndexedDB that survives reloads, with JSON export and import',
+      'A shell with pipes, redirects, globs, history and tab completion',
+      'An editor that runs JavaScript in an isolated worker, stopped after 3 seconds',
+    ],
+    challenges: [
+      'Running user code safely: a worker with no network access and a hard time limit',
+      'A shell parser that handles quoting, pipes and redirects like a POSIX shell',
+    ],
+    architecture: ['Window manager', 'Virtual file system', 'Shell & commands', 'Apps', 'Sandbox worker'],
+  },
+  'ai-inside': {
+    summary: '',
+    problem: 'Language models are explained with metaphors. Tokens, attention and sampling stay invisible behind a chat box.',
+    approach:
+      'A tiny transformer written from scratch in TypeScript runs in the browser and shows every step of its forward pass, from bytes to the next token.',
+    features: [
+      'Byte-pair tokenization that round-trips any text, emoji included',
+      'Token and position embeddings, dimension by dimension',
+      'A causal attention matrix for every layer and head',
+      'Next-token probabilities with temperature, top-k and top-p',
+    ],
+    challenges: [
+      'Tensor maths without libraries: matmul, softmax, layer norm and GELU on typed arrays',
+      'Being honest: the weights come from a fixed seed and are not trained, and the page says so',
+    ],
+    architecture: ['Tokenizer', 'Embeddings', 'Attention layers', 'Sampling', 'Trace & views'],
+  },
   netvision: {
     summary: '',
     problem: 'Loading a web page involves DNS, TCP, TLS and HTTP across a dozen machines, and almost nobody has seen it happen.',

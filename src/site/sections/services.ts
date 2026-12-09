@@ -20,7 +20,7 @@ export const services = (c: Ctx) => {
   return html`
     <section class="section services" id="services" aria-labelledby="services-title">
       <div class="container">
-        <header class="section-head">
+        <header class="section-head reveal">
           <h2 class="section-title" id="services-title">${emphasis(t.title)}</h2>
           <p class="section-head__intro">${t.intro}</p>
         </header>

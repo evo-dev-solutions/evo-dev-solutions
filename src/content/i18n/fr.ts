@@ -616,6 +616,41 @@ export const projects: Record<string, ProjectCopy> = {
     ],
     architecture: ['Brief & réglages', 'Moteur à ticks', 'Comportements des agents', 'Kanban & chronologie', 'Rejeu'],
   },
+  evoos: {
+    summary: '',
+    problem:
+      'On utilise un système d’exploitation tous les jours sans le voir fonctionner : fenêtres, fichiers, terminal et programmes restent une boîte noire.',
+    approach:
+      'Un environnement de bureau reconstruit dans un onglet, avec un disque virtuel persistant, une vraie grammaire de terminal et un exécuteur JavaScript isolé, en open source.',
+    features: [
+      'Fenêtres déplaçables et redimensionnables, navigation au clavier',
+      'Un disque virtuel dans IndexedDB qui survit au rechargement, export et import JSON',
+      'Un terminal avec tubes, redirections, jokers, historique et complétion',
+      'Un éditeur qui exécute du JavaScript dans un worker isolé, arrêté après 3 secondes',
+    ],
+    challenges: [
+      'Exécuter le code de l’utilisateur sans risque : un worker sans accès réseau et une limite de temps stricte',
+      'Un analyseur de commandes qui gère guillemets, tubes et redirections comme un shell POSIX',
+    ],
+    architecture: ['Gestionnaire de fenêtres', 'Système de fichiers virtuel', 'Terminal et commandes', 'Applications', 'Worker isolé'],
+  },
+  'ai-inside': {
+    summary: '',
+    problem: 'On explique les modèles de langage par des métaphores. Jetons, attention et tirage restent invisibles derrière une boîte de dialogue.',
+    approach:
+      'Un petit transformer écrit de zéro en TypeScript tourne dans le navigateur et montre chaque étape de son calcul, des octets jusqu’au jeton suivant.',
+    features: [
+      'Une tokenisation BPE qui restitue tout texte, emoji compris',
+      'Les plongements de jeton et de position, dimension par dimension',
+      'Une matrice d’attention causale pour chaque couche et chaque tête',
+      'Les probabilités du jeton suivant, avec température, top-k et top-p',
+    ],
+    challenges: [
+      'Le calcul tensoriel sans bibliothèque : produit matriciel, softmax, normalisation et GELU sur des tableaux typés',
+      'Rester honnête : les poids viennent d’une graine fixe, ne sont pas entraînés, et la page le dit',
+    ],
+    architecture: ['Tokeniseur', 'Plongements', 'Couches d’attention', 'Tirage', 'Trace et vues'],
+  },
   netvision: {
     summary: '',
     problem:

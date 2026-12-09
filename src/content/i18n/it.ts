@@ -604,6 +604,40 @@ export const projects: Record<string, ProjectCopy> = {
     ],
     architecture: ['Brief e impostazioni', 'Motore a tick', 'Comportamenti degli agenti', 'Kanban e timeline', 'Replay'],
   },
+  evoos: {
+    summary: 'Un ambiente desktop completo in una scheda del browser: finestre, file system virtuale, shell e JavaScript isolato.',
+    problem: 'Usiamo un sistema operativo ogni giorno senza vederlo lavorare: finestre, file, shell e programmi restano una scatola nera.',
+    approach:
+      'Un ambiente desktop ricostruito in una scheda, con un disco virtuale persistente, una vera grammatica di shell e un esecutore JavaScript isolato, open source.',
+    features: [
+      'Finestre trascinabili e ridimensionabili, con navigazione da tastiera',
+      'Un disco virtuale in IndexedDB che sopravvive al ricaricamento, con esportazione e importazione JSON',
+      'Una shell con pipe, redirezioni, glob, cronologia e completamento',
+      'Un editor che esegue JavaScript in un worker isolato, fermato dopo 3 secondi',
+    ],
+    challenges: [
+      'Eseguire il codice dell’utente in sicurezza: un worker senza rete e un limite di tempo rigido',
+      'Un parser di comandi che gestisce virgolette, pipe e redirezioni come una shell POSIX',
+    ],
+    architecture: ['Gestore finestre', 'File system virtuale', 'Shell e comandi', 'App', 'Worker isolato'],
+  },
+  'ai-inside': {
+    summary: 'Dentro un piccolo transformer: tokenizzazione, embedding, attenzione e scelta del token successivo, passo dopo passo.',
+    problem: 'I modelli linguistici si spiegano con metafore. Token, attenzione e campionamento restano invisibili dietro una chat.',
+    approach:
+      'Un piccolo transformer scritto da zero in TypeScript gira nel browser e mostra ogni passo del suo calcolo, dai byte al token successivo.',
+    features: [
+      'Tokenizzazione BPE che ricostruisce qualsiasi testo, emoji compresi',
+      'Embedding di token e posizione, dimensione per dimensione',
+      'Una matrice di attenzione causale per ogni livello e testa',
+      'Probabilità del token successivo con temperatura, top-k e top-p',
+    ],
+    challenges: [
+      'Calcolo tensoriale senza librerie: prodotto matriciale, softmax, layer norm e GELU su array tipizzati',
+      'Essere onesti: i pesi vengono da un seme fisso, non sono addestrati, e la pagina lo dice',
+    ],
+    architecture: ['Tokenizer', 'Embedding', 'Livelli di attenzione', 'Campionamento', 'Traccia e viste'],
+  },
   netvision: {
     summary: 'Ogni pacchetto del caricamento di una pagina, passo dopo passo: DNS, TCP, TLS e HTTP attraverso router, firewall e load balancer.',
     problem: 'Caricare una pagina web coinvolge DNS, TCP, TLS e HTTP su una dozzina di macchine, e quasi nessuno l’ha mai visto accadere.',

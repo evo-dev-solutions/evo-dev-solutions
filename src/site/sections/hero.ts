@@ -2,7 +2,7 @@ import { portfolioTotals } from '../../content/portfolio';
 import { SERVICES } from '../../content/services';
 import type { Ctx } from '../context';
 import { emphasis, fill, html } from '../html';
-import { icons } from '../icons';
+import { icons, logo } from '../icons';
 import { homePath, servicePath } from '../urls';
 
 // The hero canvas draws, in particles, one illustration per capability (files written by the build to /art/).
@@ -15,6 +15,7 @@ export const hero = (c: Ctx) => {
   return html`
     <section class="hero" aria-labelledby="hero-title" data-hero>
       <div class="hero__stage" aria-hidden="true">
+        <div class="hero__aurora"><span></span><span></span><span></span></div>
         <canvas class="hero__canvas" data-hero-canvas data-shots="${shots}"></canvas>
         <div class="hero__fallback">
           <img src="/art/hero-web.svg" alt="" width="640" height="420" decoding="async" fetchpriority="low" />
@@ -22,6 +23,7 @@ export const hero = (c: Ctx) => {
         <div class="hero__grid"></div>
       </div>
       <div class="container hero__inner">
+        <p class="hero__badge reveal" aria-hidden="true">${logo}<span>EvoDev Solutions</span><span class="hero__badge-dot"></span></p>
         <h1 class="hero__title" id="hero-title">${emphasis(t.title)}</h1>
         <p class="hero__sub reveal">${t.subtitle}</p>
         <div class="hero__ctas reveal">
@@ -62,7 +64,7 @@ export const proof = (c: Ctx) => {
         <ul class="proof__list" role="list">
           ${items.map(
             ([n, label]) => html`<li class="proof__item reveal">
-              <span class="proof__value">${n}</span><span class="proof__label">${label}</span>
+              <span class="proof__value" data-count>${n}</span><span class="proof__label">${label}</span>
             </li>`,
           )}
         </ul>

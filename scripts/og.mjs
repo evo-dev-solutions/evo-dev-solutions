@@ -15,25 +15,25 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const projects = JSON.parse(readFileSync(join(ROOT, 'projects.json'), 'utf8')).filter((p) => p.status === 'live');
 
 const MARK =
-  '<svg viewBox="0 0 438 304"><path fill="#222931" d="M0 0H201V50H60V121H200V171H60V253H201V304H0Z"/><path fill="#36618D" d="M225 0H286A152 152 0 0 1 286 304H225V253H286A101 101 0 0 0 286 51H225Z"/></svg>';
+  '<svg viewBox="0 0 438 304"><path fill="#04ACD1" d="M0 0H201V50H60V121H200V171H60V253H201V304H0Z"/><path fill="#6E2BD0" d="M225 0H286A152 152 0 0 1 286 304H225V253H286A101 101 0 0 0 286 51H225Z"/></svg>';
 
-// Brand charter (docs/CHARTE-GRAPHIQUE.md): white, EvoDev ink #222931, Solutions blue #36618D, Montserrat.
+// Brand charter (docs/CHARTE-GRAPHIQUE.md): navy #0C182E, cyan E #04ACD1, violet D #6E2BD0, Montserrat.
 const card = ({ kicker, title, text, glyph }) => `<!doctype html><html><head><style>
 @font-face{font-family:M;src:url(${font('montserrat-latin-wght-normal.woff2')});font-weight:100 900}
 @font-face{font-family:J;src:url(${font('jetbrains-mono-latin.woff2')})}
 *{margin:0;box-sizing:border-box}
-body{width:1200px;height:630px;background:#fff;color:#222931;font-family:M;position:relative;overflow:hidden}
-.band{position:absolute;inset:auto 0 0 0;height:10px;background:linear-gradient(90deg,#222931 0 50%,#36618D 50% 100%)}
-.panel{position:absolute;right:56px;top:150px;width:470px;height:310px;border-radius:14px;overflow:hidden;background:#1a2028}
+body{width:1200px;height:630px;background:radial-gradient(60% 80% at 85% 30%,rgba(110,43,208,.35),transparent),radial-gradient(50% 70% at 65% 80%,rgba(4,172,209,.25),transparent),#0C182E;color:#fff;font-family:M;position:relative;overflow:hidden}
+.band{position:absolute;inset:auto 0 0 0;height:10px;background:linear-gradient(90deg,#04ACD1,#6E2BD0)}
+.panel{position:absolute;right:56px;top:150px;width:470px;height:310px;border-radius:14px;overflow:hidden;background:#0a1426;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 80px -20px rgba(4,172,209,.45)}
 .panel img{width:100%;height:100%;object-fit:cover}
 .in{position:absolute;inset:60px 600px 70px 72px;display:flex;flex-direction:column}
 .brand{display:flex;gap:16px;align-items:center;font-size:30px;font-weight:700;letter-spacing:-.015em;white-space:nowrap}
 .brand svg{width:56px}
-.brand b{color:#36618D;font-weight:700}
-.k{margin-top:auto;font-family:J;font-size:17px;letter-spacing:.12em;text-transform:uppercase;color:#36618D}
+.brand b{color:#fff;font-weight:700}
+.k{margin-top:auto;font-family:J;font-size:17px;letter-spacing:.12em;text-transform:uppercase;color:#2FC4E6}
 h1{margin-top:16px;font-size:60px;line-height:1.04;font-weight:700;letter-spacing:-.03em}
-h1 em{font-style:normal;color:#36618D}
-p{margin-top:18px;font-size:23px;line-height:1.4;color:#4a5360}
+h1 em{font-style:normal;background:linear-gradient(100deg,#2FC4E6,#A586F5);-webkit-background-clip:text;color:transparent}
+p{margin-top:18px;font-size:23px;line-height:1.4;color:#C5D0E0}
 </style></head><body><div class="panel"><img src="${glyph}"></div><div class="band"></div>
 <div class="in"><div class="brand">${MARK}<span>EvoDev <b>Solutions</b></span></div>
 <div class="k">${esc(kicker)}</div><h1>${title}</h1>${text ? `<p>${esc(text)}</p>` : ''}</div></body></html>`;

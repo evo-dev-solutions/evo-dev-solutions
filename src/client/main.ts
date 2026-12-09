@@ -74,7 +74,7 @@ function langMenu() {
 /* Theme toggle (the choice is stored; the system preference is the default). */
 function theme() {
   qs('[data-theme-toggle]')?.addEventListener('click', () => {
-    const current = root.dataset.theme ?? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    const current = root.dataset.theme ?? 'dark';
     const next = current === 'light' ? 'dark' : 'light';
     root.dataset.theme = next;
     try {
@@ -316,6 +316,100 @@ function lazy() {
   if (inquiry) onVisible(inquiry, () => import('./inquiry').then((m) => m.mount(inquiry)), '600px');
 }
 
+/* Flair (92-flair.css): scroll progress, pointer glow, card spotlight, magnetic buttons, counting numbers. */
+function flair() {
+  const reduced = prefersReducedMotion();
+  const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const bar = document.createElement('div');
+  bar.className = 'scroll-progress';
+  bar.setAttribute('aria-hidden', 'true');
+  document.body.prepend(bar);
+  if (!CSS.supports('animation-timeline: scroll()')) {
+    let queued = false;
+    const set = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.setProperty('--progress', String(max > 0 ? window.scrollY / max : 0));
+      queued = false;
+    };
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (!queued) requestAnimationFrame(set);
+        queued = true;
+      },
+      { passive: true },
+    );
+    set();
+  }
+  if (reduced) return;
+
+  if (fine) {
+    const glow = document.createElement('div');
+    glow.className = 'cursor-glow';
+    glow.setAttribute('aria-hidden', 'true');
+    document.body.prepend(glow);
+    window.addEventListener(
+      'pointermove',
+      (e) => {
+        glow.style.setProperty('--cx', `${e.clientX}px`);
+        glow.style.setProperty('--cy', `${e.clientY}px`);
+      },
+      { passive: true },
+    );
+
+    qsa<HTMLElement>('.card, .showcase__item, .proof__item').forEach((el) =>
+      el.addEventListener('pointermove', (e) => {
+        const r = el.getBoundingClientRect();
+        el.style.setProperty('--sx', `${e.clientX - r.left}px`);
+        el.style.setProperty('--sy', `${e.clientY - r.top}px`);
+      }),
+    );
+
+    qsa<HTMLElement>('.btn--signal').forEach((b) => {
+      b.addEventListener('pointermove', (e) => {
+        const r = b.getBoundingClientRect();
+        b.style.setProperty('--bx', `${((e.clientX - r.left) / r.width - 0.5) * 10}px`);
+        b.style.setProperty('--by', `${((e.clientY - r.top) / r.height - 0.5) * 8}px`);
+      });
+      b.addEventListener('pointerleave', () => {
+        b.style.removeProperty('--bx');
+        b.style.removeProperty('--by');
+      });
+    });
+  }
+
+  // Numbers count up from zero the first time they are seen (the final text is in the HTML all along).
+  const nums = qsa<HTMLElement>('[data-count]');
+  if (!nums.length || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(
+    (entries) => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        io.unobserve(e.target);
+        const el = e.target as HTMLElement;
+        const final = el.textContent ?? '';
+        const m = final.match(/^(\D*)([\d.,\s\u202f\u00a0']+)(.*)$/);
+        if (!m) continue;
+        const sep = m[2]!.replace(/\d/g, '').charAt(0);
+        const target = Number(m[2]!.replace(/\D/g, ''));
+        if (!target) continue;
+        const t0 = performance.now();
+        const dur = 1600;
+        const tick = (now: number) => {
+          const p = Math.min(1, (now - t0) / dur);
+          const v = Math.round(target * (1 - Math.pow(1 - p, 4)));
+          const digits = sep ? String(v).replace(/\B(?=(\d{3})+(?!\d))/g, sep) : String(v);
+          el.textContent = p < 1 ? `${m[1]}${digits}${m[3]}` : final;
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      }
+    },
+    { threshold: 0.6 },
+  );
+  nums.forEach((n) => io.observe(n));
+}
+
 header();
 nav();
 langMenu();
@@ -330,3 +424,4 @@ currentSection();
 langSuggest();
 caseHue();
 lazy();
+flair();

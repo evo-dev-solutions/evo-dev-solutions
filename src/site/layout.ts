@@ -138,8 +138,7 @@ ${(Object.entries(alternates) as [Locale, string][])
   .map(([l, p]) => `<link rel="alternate" hreflang="${data(l).dict.tag}" href="${absolute(p)}" />`)
   .join('\n')}
 ${alternates.en ? `<link rel="alternate" hreflang="x-default" href="${absolute(alternates.en)}" />` : ''}
-<meta name="theme-color" content="#1a2028" media="(prefers-color-scheme: dark)" />
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#0a1426" />
 <meta name="color-scheme" content="dark light" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="EvoDev Solutions" />

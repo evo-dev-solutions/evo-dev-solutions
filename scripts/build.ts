@@ -121,8 +121,8 @@ async function build() {
         short_name: 'EvoDev',
         start_url: '/',
         display: 'browser',
-        background_color: '#ffffff',
-        theme_color: '#222931',
+        background_color: '#0a1426',
+        theme_color: '#0a1426',
         icons: [
           { src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml' },
           { src: '/brand/icon-192.png', sizes: '192x192', type: 'image/png' },

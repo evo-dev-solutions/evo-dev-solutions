@@ -45,11 +45,6 @@
 :root[data-theme='light'] .hero__fallback img {
   filter: invert(1) hue-rotate(180deg) saturate(0.8);
 }
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme]) .hero__fallback img {
-    filter: invert(1) hue-rotate(180deg) saturate(0.8);
-  }
-}
 .hero__grid {
   position: absolute;
   inset: 0;

@@ -38,7 +38,7 @@ export const process = (c: Ctx) => {
   return html`
     <section class="section process" id="process" aria-labelledby="process-title">
       <div class="container">
-        <header class="section-head">
+        <header class="section-head reveal">
           <h2 class="section-title" id="process-title">${emphasis(t.title)}</h2>
           <p class="section-head__intro">${t.intro}</p>
         </header>

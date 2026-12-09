@@ -1,32 +1,40 @@
 /* Design tokens: the brand charter (docs/CHARTE-GRAPHIQUE.md) translated to CSS.
-   Colour comes from the logo: EvoDev ink #222931 and Solutions blue #36618D, on white.
-   Dark theme: the ink becomes the surface and the blue is lifted to Blue 300 for contrast.
+   Colour comes from the 2026-12-09 logo: a cyan E #04ACD1 and a violet D #6E2BD0 on navy #0C182E.
+   Dark theme (default, the logo's own setting): navy surfaces, cyan signal, violet accent.
+   Light theme: navy ink on white, violet signal. The cyan-to-violet gradient (--grad) carries emphasis in both.
    Every text colour pair below meets WCAG AA (4.5:1) on --bg, --bg-2 and --bg-3 (checked by tests/unit/brand.test.ts). */
 :root {
-  /* Brand colours, fixed in both themes (logo): fills such as primary buttons use the exact logo blue. */
-  --brand-ink: #222931;
-  --brand-blue: #36618d;
-  --brand-blue-hover: #4675a8;
-  --on-brand: #ffffff;
+  /* Brand colours, fixed in both themes (logo). Primary buttons are cyan with navy text (6.6:1). */
+  --brand-navy: #0c182e;
+  --brand-cyan: #04acd1;
+  --brand-violet: #6e2bd0;
+  --brand-primary: #04acd1;
+  --brand-primary-hover: #2fc4e6;
+  --on-brand: #0c182e;
+  --grad: linear-gradient(100deg, #04acd1 0%, #3f7fe0 45%, #6e2bd0 100%);
+  --grad-text: linear-gradient(100deg, #2fc4e6 0%, #6f9bff 40%, #a586f5 70%, #2fc4e6 100%);
 
-  /* Colour (dark): ink surfaces, Blue 300 signal */
-  --bg: #1a2028;
-  --bg-2: #222931;
-  --bg-3: #2a323c;
-  --ink: #f5f7f9;
-  --ink-2: #c9ced4;
-  --ink-3: #a3abb5;
-  --line: rgba(245, 247, 249, 0.1);
-  --line-2: rgba(245, 247, 249, 0.2);
-  --signal: #8fb0d6;
-  --signal-2: #b8cde5;
-  --signal-soft: rgba(143, 176, 214, 0.14);
-  --on-signal: #17283a;
+  /* Colour (dark): navy surfaces, cyan signal */
+  --bg: #0a1426;
+  --bg-2: #0f1d35;
+  --bg-3: #15274a;
+  --ink: #f3f7fc;
+  --ink-2: #c5d0e0;
+  --ink-3: #94a3bb;
+  --line: rgba(243, 247, 252, 0.1);
+  --line-2: rgba(243, 247, 252, 0.2);
+  --signal: #2fc4e6;
+  --signal-2: #8be2f4;
+  --signal-soft: rgba(47, 196, 230, 0.14);
+  --accent: #a586f5;
+  --accent-soft: rgba(165, 134, 245, 0.16);
+  --on-signal: #0c182e;
   --warm: #f2b46b;
   --danger: #ff9a8c;
-  --shadow: 0 40px 90px -40px rgba(10, 14, 19, 0.8);
-  --canvas-ink: 245, 247, 249;
-  --canvas-signal: 143, 176, 214;
+  --glow: 0 0 0 1px rgba(47, 196, 230, 0.35), 0 18px 60px -12px rgba(4, 172, 209, 0.55), 0 10px 50px -20px rgba(110, 43, 208, 0.7);
+  --shadow: 0 40px 90px -40px rgba(2, 6, 16, 0.85);
+  --canvas-ink: 243, 247, 252;
+  --canvas-signal: 47, 196, 230;
   color-scheme: dark;
 
   /* Typography */
@@ -81,50 +89,31 @@
      --bp-s: 600px; --bp-m: 900px; --bp-l: 1200px; --bp-xl: 1600px */
 }
 
-/* Light theme: the logo's own setting, ink and blue on white. Applied when chosen, or when the system prefers light and no choice was made. */
+/* Light theme: navy ink and violet signal on white. Applied only when chosen: the site opens on navy, like the logo. */
 :root[data-theme='light'] {
   --bg: #ffffff;
-  --bg-2: #f5f7f9;
-  --bg-3: #ebeff3;
-  --ink: #222931;
-  --ink-2: #4a5360;
-  --ink-3: #5c6571;
-  --line: rgba(34, 41, 49, 0.12);
-  --line-2: rgba(34, 41, 49, 0.24);
-  --signal: #36618d;
-  --signal-2: #2b4e72;
-  --signal-soft: rgba(54, 97, 141, 0.1);
+  --bg-2: #f4f7fb;
+  --bg-3: #e9eef6;
+  --ink: #0c182e;
+  --ink-2: #3b4a63;
+  --ink-3: #55637a;
+  --line: rgba(12, 24, 46, 0.12);
+  --line-2: rgba(12, 24, 46, 0.24);
+  --signal: #6e2bd0;
+  --signal-2: #5b21b6;
+  --signal-soft: rgba(110, 43, 208, 0.1);
+  --accent: #5b21b6;
+  --accent-soft: rgba(4, 172, 209, 0.12);
   --on-signal: #ffffff;
-  --brand-blue-hover: #2b4e72;
+  --brand-primary-hover: #0396b8;
+  --grad-text: linear-gradient(100deg, #0383a1 0%, #4b3fd0 50%, #6e2bd0 100%);
+  --glow: 0 0 0 1px rgba(110, 43, 208, 0.25), 0 18px 50px -18px rgba(4, 172, 209, 0.6), 0 10px 40px -22px rgba(110, 43, 208, 0.6);
   --warm: #9a5200;
   --danger: #b3261e;
-  --shadow: 0 40px 80px -45px rgba(34, 41, 49, 0.3);
-  --canvas-ink: 34, 41, 49;
-  --canvas-signal: 54, 97, 141;
+  --shadow: 0 40px 80px -45px rgba(12, 24, 46, 0.3);
+  --canvas-ink: 12, 24, 46;
+  --canvas-signal: 110, 43, 208;
   color-scheme: light;
-}
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme]) {
-    --bg: #ffffff;
-    --bg-2: #f5f7f9;
-    --bg-3: #ebeff3;
-    --ink: #222931;
-    --ink-2: #4a5360;
-    --ink-3: #5c6571;
-    --line: rgba(34, 41, 49, 0.12);
-    --line-2: rgba(34, 41, 49, 0.24);
-    --signal: #36618d;
-    --signal-2: #2b4e72;
-    --signal-soft: rgba(54, 97, 141, 0.1);
-    --on-signal: #ffffff;
-    --brand-blue-hover: #2b4e72;
-    --warm: #9a5200;
-    --danger: #b3261e;
-    --shadow: 0 40px 80px -45px rgba(34, 41, 49, 0.3);
-    --canvas-ink: 34, 41, 49;
-    --canvas-signal: 54, 97, 141;
-    color-scheme: light;
-  }
 }
 
 /* CJK and Arabic: system or self-hosted script fonts, Montserrat for Latin words. */

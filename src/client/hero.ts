@@ -332,9 +332,7 @@ export async function mount(hero: HTMLElement) {
 
   let light = false;
   const applyTheme = () => {
-    light =
-      document.documentElement.dataset.theme === 'light' ||
-      (!document.documentElement.dataset.theme && window.matchMedia('(prefers-color-scheme: light)').matches);
+    light = document.documentElement.dataset.theme === 'light' || false;
     const s = rgb('--canvas-signal');
     gl.uniform3f(u.signal, s[0] ?? 0.5, s[1] ?? 0.9, s[2] ?? 0.8);
     gl.uniform1f(u.light, light ? 1 : 0);

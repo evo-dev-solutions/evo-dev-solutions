@@ -85,10 +85,20 @@ button {
 main:focus {
   outline: none;
 }
-/* Emphasis follows the logo: the key word in Solutions blue, same face and weight ("EvoDev Solutions"). */
+/* Emphasis follows the logo: the key word carries the cyan-to-violet gradient of the monogram. */
 em {
   font-style: normal;
   color: var(--signal);
+}
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  em {
+    background: var(--grad-text);
+    background-size: 220% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
 }
 strong {
   font-weight: 650;

@@ -28,7 +28,7 @@ export const openSource = (c: Ctx) => {
   return html`
     <section class="section opensource" id="open-source" aria-labelledby="os-title">
       <div class="container">
-        <header class="section-head">
+        <header class="section-head reveal">
           <h2 class="section-title" id="os-title">${emphasis(t.title)}</h2>
           <p class="section-head__intro">${t.intro}</p>
         </header>
