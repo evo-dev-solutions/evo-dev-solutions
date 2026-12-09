@@ -4,3 +4,4 @@ node_modules/
 /.projects/
 /.shots-tmp/
 .DS_Store
+.netlify/
