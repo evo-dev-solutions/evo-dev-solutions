@@ -18,16 +18,16 @@ Le logo est la source de toute l'identité : ses deux couleurs, sa typographie e
 
 Les fichiers SVG sont redessinés en vecteurs à partir du logo fourni : mêmes proportions, couleurs et police. Ils servent de référence pour toute reproduction.
 
-| Fichier                                                                 | Usage                                                       |
-| ----------------------------------------------------------------------- | ----------------------------------------------------------- |
-| `logo.svg`                                                              | Logo complet (monogramme, nom, slogan) sur fond clair       |
-| `logo-on-dark.svg`                                                      | Logo complet sur fond sombre                                |
-| `logo-wordmark.svg`                                                     | Monogramme et nom, sans slogan, sur fond clair              |
-| `logo-wordmark-on-dark.svg`                                             | Monogramme et nom sur fond sombre                           |
-| `mark.svg`                                                              | Monogramme ED seul (favicon, avatar, petits formats)        |
-| `mark-on-dark.svg`                                                      | Monogramme seul sur fond sombre                             |
+| Fichier                                                                 | Usage                                                        |
+| ----------------------------------------------------------------------- | ------------------------------------------------------------ |
+| `logo.svg`                                                              | Logo complet (monogramme, nom, slogan) sur fond clair        |
+| `logo-on-dark.svg`                                                      | Logo complet sur fond sombre                                 |
+| `logo-wordmark.svg`                                                     | Monogramme et nom, sans slogan, sur fond clair               |
+| `logo-wordmark-on-dark.svg`                                             | Monogramme et nom sur fond sombre                            |
+| `mark.svg`                                                              | Monogramme ED seul (favicon, avatar, petits formats)         |
+| `mark-on-dark.svg`                                                      | Monogramme seul sur fond sombre                              |
 | `avatar.svg` / `avatar.png`                                             | Avatar carré 1024 px, fond marine (GitHub, réseaux, JSON-LD) |
-| `icon-192.png`, `icon-512.png`, `/apple-touch-icon.png`, `/favicon.svg` | Icônes d'application et de navigateur                       |
+| `icon-192.png`, `icon-512.png`, `/apple-touch-icon.png`, `/favicon.svg` | Icônes d'application et de navigateur                        |
 
 ### Versions de couleur
 
