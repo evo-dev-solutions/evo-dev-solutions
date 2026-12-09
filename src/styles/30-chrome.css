@@ -36,25 +36,31 @@
   text-decoration: none;
   white-space: nowrap;
 }
-/* Logo colours (CHARTE-GRAPHIQUE.md): the E is always cyan and the D always violet; the name takes the text colour. */
+/* Logo colours (CHARTE-GRAPHIQUE.md): the E in ink (near-white on dark), the D in the logo's blue gradient. */
 .logo {
   width: auto;
   height: 1.45rem;
-  aspect-ratio: 438 / 304;
+  aspect-ratio: 2;
   overflow: visible;
 }
 .logo__e {
-  fill: var(--brand-cyan);
+  fill: var(--logo-e);
 }
-.logo__d {
-  fill: var(--brand-violet);
+.logo-stop--top {
+  stop-color: var(--logo-top);
 }
-:root:not([data-theme='light']) .logo__d {
-  fill: #7b3ae6; /* the logo violet, a touch lighter so the arc holds on navy */
+.logo-stop--mid {
+  stop-color: var(--logo-mid);
 }
-.brand__evo,
-.brand__sol {
+.logo-stop--bottom {
+  stop-color: var(--logo-bottom);
+}
+/* Name as in the logo: "EvoDev" in ink, "Solutions" in blue. */
+.brand__evo {
   color: var(--ink);
+}
+.brand__sol {
+  color: var(--signal);
 }
 .nav {
   margin-inline: auto;
@@ -233,7 +239,7 @@
   border-top: var(--hairline);
   overflow: hidden;
 }
-/* The full logo lockup, as drawn in docs/brand-logo.jpg: monogram, name, then the slogan.
+/* The full logo lockup, as drawn in docs/brand-logo.jpg: monogram, name, slogan between two blue rules.
    The slogan is the page language's version of "L'avenir à votre avantage". */
 .lockup {
   display: grid;
@@ -258,8 +264,15 @@
   font-size: clamp(0.95rem, 0.75rem + 0.9vw, 1.5rem);
   text-wrap: balance;
   font-weight: 500;
-  letter-spacing: 0.01em;
-  color: var(--ink-2);
+  letter-spacing: 0.12em;
+  color: var(--ink);
+}
+.lockup__tagline::before,
+.lockup__tagline::after {
+  content: '';
+  flex: none;
+  width: clamp(1rem, 5vw, 4rem);
+  border-top: 2px solid var(--signal);
 }
 .site-footer__grid {
   display: grid;

@@ -1,4 +1,4 @@
-/* Flair: the motion layer of the 2026-12-09 identity. Cyan-to-violet light, a logo that assembles itself,
+/* Flair: the motion layer of the identity. Light in the logo's blues, a logo that assembles itself,
    a gradient that runs through emphasis, cards that catch the pointer. Everything here is decoration:
    content never depends on it, and prefers-reduced-motion turns it off (90-motion.css and the end of this file). */
 
@@ -78,7 +78,7 @@
   transition: filter var(--dur) var(--ease-out);
 }
 .brand:hover .logo {
-  filter: drop-shadow(0 0 10px rgba(4, 172, 209, 0.55)) drop-shadow(0 0 16px rgba(110, 43, 208, 0.45));
+  filter: drop-shadow(0 0 10px rgba(52, 116, 208, 0.55)) drop-shadow(0 0 16px rgba(14, 42, 87, 0.45));
 }
 
 /* Footer lockup: the monogram breathes in a halo of its two colours. */
@@ -96,8 +96,8 @@
   aspect-ratio: 1.6;
   translate: -50% 0;
   background:
-    radial-gradient(closest-side at 38% 50%, rgba(4, 172, 209, 0.32), transparent),
-    radial-gradient(closest-side at 64% 50%, rgba(110, 43, 208, 0.36), transparent);
+    radial-gradient(closest-side at 38% 50%, rgba(52, 116, 208, 0.32), transparent),
+    radial-gradient(closest-side at 64% 50%, rgba(14, 42, 87, 0.36), transparent);
   filter: blur(30px);
   animation: halo 9s var(--ease-in-out) infinite alternate;
 }
@@ -136,7 +136,7 @@
   height: 46vw;
   top: 2%;
   right: 4%;
-  background: radial-gradient(closest-side, rgba(4, 172, 209, 0.55), transparent);
+  background: radial-gradient(closest-side, rgba(52, 116, 208, 0.55), transparent);
   animation: drift-a 18s var(--ease-in-out) infinite alternate;
 }
 .hero__aurora span:nth-child(2) {
@@ -144,7 +144,7 @@
   height: 40vw;
   top: 24%;
   right: 24%;
-  background: radial-gradient(closest-side, rgba(110, 43, 208, 0.6), transparent);
+  background: radial-gradient(closest-side, rgba(14, 42, 87, 0.6), transparent);
   animation: drift-b 22s var(--ease-in-out) infinite alternate;
 }
 .hero__aurora span:nth-child(3) {
@@ -152,7 +152,7 @@
   height: 30vw;
   top: 50%;
   left: 2%;
-  background: radial-gradient(closest-side, rgba(63, 127, 224, 0.35), transparent);
+  background: radial-gradient(closest-side, rgba(111, 163, 240, 0.35), transparent);
   animation: drift-c 26s var(--ease-in-out) infinite alternate;
 }
 @keyframes drift-a {
@@ -194,16 +194,16 @@
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 50%;
-  background: var(--brand-cyan);
-  box-shadow: 0 0 0 0 rgba(4, 172, 209, 0.6);
+  background: var(--brand-blue-bright);
+  box-shadow: 0 0 0 0 rgba(52, 116, 208, 0.6);
   animation: ping 2.4s var(--ease-out) infinite;
 }
 @keyframes ping {
   70% {
-    box-shadow: 0 0 0 0.6rem rgba(4, 172, 209, 0);
+    box-shadow: 0 0 0 0.6rem rgba(52, 116, 208, 0);
   }
   100% {
-    box-shadow: 0 0 0 0 rgba(4, 172, 209, 0);
+    box-shadow: 0 0 0 0 rgba(52, 116, 208, 0);
   }
 }
 
@@ -272,7 +272,7 @@
   inset: -1px;
   border-radius: inherit;
   padding: 1px;
-  background: radial-gradient(18rem circle at var(--sx) var(--sy), var(--brand-cyan), var(--brand-violet) 40%, transparent 70%);
+  background: radial-gradient(18rem circle at var(--sx) var(--sy), var(--brand-blue-bright), var(--brand-blue-deep) 40%, transparent 70%);
   -webkit-mask:
     linear-gradient(#000 0 0) content-box,
     linear-gradient(#000 0 0);
@@ -357,7 +357,7 @@
   height: 36rem;
   margin: -18rem 0 0 -18rem;
   border-radius: 50%;
-  background: radial-gradient(closest-side, rgba(4, 172, 209, 0.1), rgba(110, 43, 208, 0.07) 55%, transparent);
+  background: radial-gradient(closest-side, rgba(52, 116, 208, 0.1), rgba(14, 42, 87, 0.07) 55%, transparent);
   transform: translate3d(var(--cx, -100vw), var(--cy, -100vh), 0);
   pointer-events: none;
   transition: opacity var(--dur-slow);
@@ -379,7 +379,7 @@
 }
 
 ::selection {
-  background: var(--brand-violet);
+  background: var(--brand-primary);
   color: #fff;
 }
 
