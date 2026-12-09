@@ -2,7 +2,7 @@ import { portfolioTotals } from '../../content/portfolio';
 import { SERVICES } from '../../content/services';
 import type { Ctx } from '../context';
 import { emphasis, fill, html } from '../html';
-import { icons, logo } from '../icons';
+import { icons, logoMark } from '../icons';
 import { homePath, servicePath } from '../urls';
 
 // The hero canvas draws, in particles, one illustration per capability (files written by the build to /art/).
@@ -23,7 +23,7 @@ export const hero = (c: Ctx) => {
         <div class="hero__grid"></div>
       </div>
       <div class="container hero__inner">
-        <p class="hero__badge reveal" aria-hidden="true">${logo}<span>EvoDev Solutions</span><span class="hero__badge-dot"></span></p>
+        <p class="hero__badge reveal" aria-hidden="true">${logoMark}<span>EvoDev Solutions</span><span class="hero__badge-dot"></span></p>
         <h1 class="hero__title" id="hero-title">${emphasis(t.title)}</h1>
         <p class="hero__sub reveal">${t.subtitle}</p>
         <div class="hero__ctas reveal">

@@ -4,7 +4,7 @@ import { live } from '../content/projects';
 import { LINKS, ORIGIN } from '../content/studio';
 import type { Locale } from '../content/types';
 import type { Ctx, Page } from './context';
-import { escape, html, plain, raw } from './html';
+import { escape, html, raw } from './html';
 import { icons, logo } from './icons';
 import { absolute, homePath, translatePath } from './urls';
 
@@ -40,7 +40,7 @@ const header = (c: Ctx, page: Page) => {
     <a class="skip" href="#main">${n.skip}</a>
     <header class="site-header" data-header>
       <div class="site-header__inner">
-        <a class="brand" href="${home}" aria-label="${n.home}">${logo}<span class="brand__name"><span class="brand__evo">EvoDev</span> <span class="brand__sol">Solutions</span></span></a>
+        <a class="brand" href="${home}" aria-label="${n.home}">${logo}</a>
         <nav class="nav" aria-label="${n.menu}" id="site-nav" data-nav>
           <ul role="list" class="nav__list">
             ${links.map(([href, label]) => html`<li><a class="nav__link" href="${href}">${label}</a></li>`)}
@@ -66,10 +66,8 @@ const footer = (c: Ctx, page: Page) => {
   return html`
     <footer class="site-footer">
       <div class="container">
-        <div class="lockup" aria-hidden="true">
+        <div class="lockup">
           ${logo}
-          <p class="lockup__name"><span class="brand__evo">EvoDev</span> <span class="brand__sol">Solutions</span></p>
-          <p class="lockup__tagline">${plain(c.dict.hero.title).replace(/[.。]$/, '')}</p>
         </div>
         <div class="site-footer__grid">
           <div>
