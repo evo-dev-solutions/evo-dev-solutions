@@ -17,7 +17,7 @@
 ## Reste / blocages
 
 - **Anciennes adresses Netlify :** Netlify refuse tout déploiement (HTTP 403, crédits gratuits épuisés). Impossible d'y poser une redirection 301 vers github.io sans offre payante : elles montrent encore l'ancien logo.
-- **Formulaire de contact :** il postait vers Netlify Forms, absent de GitHub Pages. Il faut choisir une destination (adresse e-mail publique ou service de formulaires gratuit) : décision au propriétaire.
+- **Formulaire de contact : réparé.** Les demandes arrivent dans un Google Form privé du compte Google du studio, avec une notification par e-mail (voir `DECISIONS.md`). Testé de bout en bout.
 - `pdf-editor-offline` pointe déjà vers une page github.io (celle du dépôt amont) : laissé tel quel.
 
 ---

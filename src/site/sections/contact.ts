@@ -1,6 +1,6 @@
-// Project inquiry: one real HTML form (Netlify Forms), usable without JavaScript as a single page.
+// Project inquiry: one real HTML form, sent by the client to the studio's private Google Form (GitHub Pages has no form handling).
 // The client turns it into a five-step configurator. Option values are the English labels, so every
-// submission reads the same in the Netlify dashboard whatever the visitor's language.
+// submission reads the same in the Google Form responses whatever the visitor's language.
 import { dict as en } from '../../content/i18n/en';
 import type { Ctx } from '../context';
 import { emphasis, html } from '../html';
@@ -8,6 +8,12 @@ import { icons } from '../icons';
 import { thanksPath } from '../urls';
 
 export const FORM_NAME = 'project-inquiry';
+/** Where inquiries go since the move to GitHub Pages: a private Google Form owned by the studio (2 fields). */
+export const INQUIRY = {
+  endpoint: 'https://docs.google.com/forms/d/e/1FAIpQLScA9aSTC9Y3bigjzn7sxIa8eS_HWKe5Fr_35NtyFzKiZROlrw/formResponse',
+  email: 'entry.236458421',
+  brief: 'entry.511440254',
+};
 
 const options = (name: string, type: 'checkbox' | 'radio', labels: Record<string, string>, values: Record<string, string>, required = false) => html`
   <div class="options" ${required ? html`data-required="${type === 'checkbox' ? 'group' : 'radio'}"` : ''}>
@@ -41,7 +47,7 @@ export const contact = (c: Ctx) => {
           <ol class="inquiry__steps" role="list" aria-hidden="true" data-step-nav>
             ${t.stepLabels.map((s, i) => html`<li class="inquiry__step" data-nav-step="${i}"><span class="mono-label">${String(i + 1).padStart(2, '0')}</span>${s}</li>`)}
           </ol>
-          <form class="inquiry__form" name="${FORM_NAME}" method="POST" action="${thanksPath(c.l)}" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <form class="inquiry__form" name="${FORM_NAME}" method="POST" action="${thanksPath(c.l)}" data-endpoint="${INQUIRY.endpoint}" data-entry-email="${INQUIRY.email}" data-entry-brief="${INQUIRY.brief}" novalidate>
             <input type="hidden" name="form-name" value="${FORM_NAME}" />
             <input type="hidden" name="language" value="${c.dict.name}" />
             <p class="hp" aria-hidden="true"><label>${t.honeypot} <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>

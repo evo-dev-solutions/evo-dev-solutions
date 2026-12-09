@@ -142,10 +142,10 @@ async function build() {
     "style-src 'self'",
     "img-src 'self' data:",
     "font-src 'self'",
-    "connect-src 'self'",
+    "connect-src 'self' https://docs.google.com",
     "object-src 'none'",
     "base-uri 'self'",
-    "form-action 'self'",
+    "form-action 'self' https://docs.google.com",
     "frame-ancestors 'none'",
     'upgrade-insecure-requests',
   ].join('; ');
