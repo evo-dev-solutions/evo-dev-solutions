@@ -8,6 +8,7 @@
 - **Site sombre par défaut**, palette tirée du logo : surfaces encre, bleus éclaircis pour le texte, dégradé bleu pour les mots clés et les animations. Le thème clair reproduit le logo tel quel. Contrastes AA testés.
 - **Plus de Netlify :** `netlify.toml` retiré du site et des 15 produits, mentions corrigées (la note de confidentialité du formulaire cite Google Forms dans les 12 langues). Tout est publié sur https://evo-dev-solutions.github.io/ (site + 15 produits) et https://chaimaaaouloul.github.io/ (Regex-For-Humans, blob-physarum).
 - **CI réparée** pour ai-inside et evoos (erreurs ESLint présentes depuis la création de leur CI) ; les 15 produits sont au vert.
+- **Passe finale (tout commité, tout poussé) :** dernières mentions de Netlify retirées (README et kits de lancement de DevDNA, CodeCity, EvoOS ; `netlify.toml` de blob-physarum ; dossier `.netlify` suivi par erreur ; gabarit de la « factory » qui générait encore des adresses `netlify.app`). Travail local en attente sauvegardé : branche `feat/learning-more` d'AlgoVerse poussée ; travail inachevé de pdf-editor-offline (filigranes et mots de passe, 1 test encore en échec) sur la branche `wip/watermark-protection` ; notes de la factory publiées dans le dépôt privé `evo-dev-solutions/evo-dev-factory`.
 - **Vérifications :** 73 tests unitaires + 9 tests end-to-end, typecheck, lint, build ; pages en ligne contrôlées dans le navigateur (thèmes sombre et clair).
 
 ## Reste
