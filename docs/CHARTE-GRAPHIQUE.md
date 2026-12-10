@@ -158,7 +158,7 @@ Précis, factuel, confiant, sans superlatifs creux. Les chiffres sont vérifiabl
 
 L'image fournie (`docs/brand-logo-validated-2026-12-09.jpg`) ne fait que 1080 px de large et est un JPEG : agrandie, elle devient floue. Le logo est donc reconstruit en vectoriel, net à toutes les tailles, en suivant l'image au pixel près :
 
-- **Monogramme ED** : tracé de l'image avec potrace (`scripts/brand-src/trace.py`). Le E est entièrement noir (le reflet bleu de sa pointe est retiré). Le D et le trait courbe ont chacun leur dégradé bleu.
+- **Monogramme ED** : tracé de l'image avec potrace (`scripts/brand-src/trace.py`). Le E est un E italique simple et plein, entièrement noir : trois barres reliées à une tige, sans fente, avec l'inclinaison et la taille de celui du logo fourni (dessiné dans `trace.py`). Le D et le trait courbe ont chacun leur dégradé bleu.
 - **« EvoDev Solutions » et le slogan** : composés en Montserrat, la police du logo, calés sur la taille et la position de l'image (`scripts/brand-src/text.py`).
 - `node scripts/brand.mjs` régénère tous les fichiers de `src/public/brand/` : SVG (clair, sombre, plaque blanche), PNG, icônes, avatar, favicon.
 - Le site affiche le logo sur une plaque blanche (`logo-plate.svg`, `mark-plate.svg`), comme fourni, dans les deux thèmes.
