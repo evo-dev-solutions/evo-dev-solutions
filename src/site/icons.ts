@@ -30,5 +30,5 @@ export const logo = raw(
 
 /** The ED monogram alone, from the same official artwork, on a white plate. */
 export const logoMark = raw(
-  `<img class="logo logo-mark" src="/brand/mark-plate.svg" width="496" height="276" alt="" decoding="async" aria-hidden="true" />`,
+  `<img class="logo logo-mark" src="/brand/mark-plate.svg" width="268" height="268" alt="" decoding="async" aria-hidden="true" />`,
 );

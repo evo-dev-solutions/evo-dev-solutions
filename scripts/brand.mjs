@@ -70,6 +70,19 @@ const LIGHT = {
 };
 const DARK = { ink: BRAND.inkOnDark, top: '#7CC0FA', mid: '#4A97EA', bottom: '#2466BF', sTail: '#2A5A9C', sMid: '#3E7DD0', sTip: '#7CC0FA' };
 
+/** The official badge: rounded blue square, white italic ED, soft reflection (docs: client's choice of 2026-12-10). Own 240x240 box. */
+const BADGE_DEFS = (id, dark) =>
+  `<linearGradient id="${id}-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A86E8"/><stop offset=".5" stop-color="#0762B0"/><stop offset="1" stop-color="#02386F"/></linearGradient>` +
+  `<linearGradient id="${id}-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>`;
+const badgeBody = (id) =>
+  `<rect width="240" height="240" rx="56" fill="url(#${id}-b)"/>` +
+  `<g transform="translate(62 70) scale(.34) skewX(-11)" fill="#fff"><rect width="46" height="216"/><rect width="140" height="46"/><rect y="85" width="112" height="46"/><rect y="170" width="140" height="46"/>` +
+  `<path fill-rule="evenodd" d="M185 0H260C340 0 400 48 400 108C400 168 340 216 260 216H185Z M231 46V170H255C305 170 352 144 352 108C352 72 305 46 255 46Z"/></g>` +
+  `<path transform="translate(0 30)" d="M30 190C90 130 160 100 236 92C170 122 110 160 62 206Z" fill="#fff" opacity=".3"/>` +
+  `<rect width="240" height="120" rx="56" fill="url(#${id}-g)"/>`;
+const badgeMark = (id, vb = '0 0 240 240', bg = '') =>
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}" role="img" aria-label="EvoDev Solutions"><title>EvoDev Solutions</title>${bg}<defs>${BADGE_DEFS(id)}</defs>${badgeBody(id)}</svg>\n`;
+
 const markSvg = (c, pad = 0.06) => {
   const p = bh * pad;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${bx - p} ${by - p} ${bw + 2 * p} ${bh + 2 * p}" role="img" aria-label="EvoDev Solutions"><title>EvoDev Solutions</title>${markBody({ ...c, id: 'ed' })}</svg>\n`;
@@ -81,9 +94,9 @@ function lockup(dark, tagline) {
   const nb = dark ? BRAND.nameBlueOnDark : BRAND.nameBlue;
   const [x0, y0, w, h] = tagline ? [90, 130, 910, 420] : [90, 130, 910, 370];
   const defs =
-    `<defs>${GRAD('ed', c)}${SWOOSH('ed', c)}` +
+    `<defs>${BADGE_DEFS('ed')}` +
     `<linearGradient id="nm" gradientUnits="userSpaceOnUse" x1="528" y1="0" x2="979" y2="0"><stop offset="0" stop-color="${nb[0]}"/><stop offset="1" stop-color="${nb[1]}"/></linearGradient></defs>`;
-  const mark = `<g transform="${M.transform}"><g fill="${c.ink}">${M.ink.map((d) => `<path d="${d}"/>`).join('')}</g><g fill="url(#ed)">${M.blue.map((d) => `<path d="${d}"/>`).join('')}</g>${swooshPaths('ed')}</g>`;
+  const mark = `<g transform="translate(427 146) scale(.9833)">${badgeBody('ed')}</g>`;
   const rules = dark ? BRAND.blueOnDark : BRAND.rule;
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="EvoDev Solutions"><title>EvoDev Solutions</title>` +
@@ -100,20 +113,17 @@ function lockup(dark, tagline) {
 }
 
 const files = {
-  'mark.svg': markSvg(LIGHT),
-  'mark-on-dark.svg': markSvg(DARK),
+  'mark.svg': badgeMark('ed'),
+  'mark-on-dark.svg': badgeMark('ed'),
   'logo.svg': lockup(false, true),
   'logo-on-dark.svg': lockup(true, true),
   'logo-wordmark.svg': lockup(false, false),
   'logo-wordmark-on-dark.svg': lockup(true, false),
 };
-// Square avatar: the logo's own setting, white ground.
-{
-  const k = 600 / bw;
-  files['avatar.svg'] =
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="EvoDev Solutions"><title>EvoDev Solutions</title><rect width="1024" height="1024" fill="#FFFFFF"/>` +
-    `<g transform="translate(${(512 - 300).toFixed(1)} ${(512 - (bh * k) / 2).toFixed(1)}) scale(${k.toFixed(5)}) translate(${-bx} ${-by})">${markBody({ ...LIGHT, id: 'ed' })}</g></svg>\n`;
-}
+// Square avatar: the badge centred on a white ground.
+files['avatar.svg'] =
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="EvoDev Solutions"><title>EvoDev Solutions</title><rect width="1024" height="1024" fill="#FFFFFF"/>` +
+  `<defs>${BADGE_DEFS('ed')}</defs><g transform="translate(112 112) scale(3.3333)">${badgeBody('ed')}</g></svg>\n`;
 // White plates (the site shows the logo on white in both themes, as supplied): same artwork, padded, on white.
 const plate = (svg, vb) => {
   const [px, py, pw, ph] = vb.split(' ');
@@ -124,14 +134,11 @@ const plate = (svg, vb) => {
 const PLATE_LOGO = '63 110 956 466';
 const PLATE_MARK = '278 122 496 276';
 files['logo-plate.svg'] = plate(lockup(false, true), PLATE_LOGO);
-files['mark-plate.svg'] = plate(markSvg(LIGHT, 0), PLATE_MARK);
+files['mark-plate.svg'] = badgeMark('ed', '-14 -14 268 268', '<rect x="-14" y="-14" width="268" height="268" fill="#FFFFFF"/>');
 for (const [f, s] of Object.entries(files)) writeFileSync(join(DIR, f), s);
 
 {
-  const k = 26 / bw;
-  const favicon =
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#FFFFFF"/>` +
-    `<g transform="translate(3 ${(16 - (bh * k) / 2).toFixed(2)}) scale(${k.toFixed(6)}) translate(${-bx} ${-by})">${markBody({ ...LIGHT, id: 'ed' })}</g></svg>\n`;
+  const favicon = badgeMark('ed');
   writeFileSync(join(ROOT, 'src/public/favicon.svg'), favicon);
 }
 
@@ -159,7 +166,7 @@ for (const [out, size] of [
 }
 for (const [f, out, w, h] of [
   ['logo-plate.svg', 'logo-plate.png', 1912, 932],
-  ['mark-plate.svg', 'mark-plate.png', 992, 552],
+  ['mark-plate.svg', 'mark-plate.png', 800, 800],
   ['logo.svg', 'logo.png', 1600, 738],
 ]) {
   await page.setViewportSize({ width: w, height: h });
