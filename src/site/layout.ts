@@ -5,7 +5,7 @@ import { LINKS, ORIGIN } from '../content/studio';
 import type { Locale } from '../content/types';
 import type { Ctx, Page } from './context';
 import { escape, html, raw } from './html';
-import { icons, logo } from './icons';
+import { icons, logo, logoLockup } from './icons';
 import { absolute, homePath, translatePath } from './urls';
 
 const FONT_PRELOAD = ['/fonts/montserrat-latin-wght-normal.woff2'];
@@ -67,7 +67,7 @@ const footer = (c: Ctx, page: Page) => {
     <footer class="site-footer">
       <div class="container">
         <div class="lockup">
-          ${logo}
+          ${logoLockup}
         </div>
         <div class="site-footer__grid">
           <div>

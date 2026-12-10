@@ -73,13 +73,6 @@
     transform: translateX(-6%);
   }
 }
-.brand .logo {
-  filter: drop-shadow(0 0 0 transparent);
-  transition: filter var(--dur) var(--ease-out);
-}
-.brand:hover .logo {
-  filter: drop-shadow(0 0 10px rgba(52, 116, 208, 0.55)) drop-shadow(0 0 16px rgba(14, 42, 87, 0.45));
-}
 
 /* Footer lockup: the monogram breathes in a halo of its two colours. */
 .lockup {
@@ -187,10 +180,10 @@
   letter-spacing: 0.01em;
   box-shadow: var(--glow);
 }
-.hero__badge .logo {
+.hero__badge .logo-mark {
+  width: 1.5rem;
   height: 1.5rem;
-  padding: 2px;
-  border-radius: 4px;
+  box-shadow: none;
 }
 .hero__badge-dot {
   width: 0.5rem;
@@ -409,4 +402,19 @@
   .card:hover {
     transform: none;
   }
+}
+
+/* Calm, editorial finish (inspired by the OpenAI / Anthropic sites): pill buttons, lighter headlines, more air. */
+.btn {
+  border-radius: 999px;
+}
+.hero__title {
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+.site-header__inner {
+  height: 100%;
+}
+.nav__link {
+  font-weight: 500;
 }
