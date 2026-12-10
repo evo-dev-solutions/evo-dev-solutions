@@ -19,9 +19,7 @@ import { work } from './sections/work';
 import { CAPABILITY_ART, KIND_EMBLEM } from './art';
 import { WORK } from '../content/portfolio';
 import { resolveProof } from '../content/services';
-import { ARTICLES, UI, articleBySlug, articleLang } from '../content/articles';
-import { articleCard, articlesTeaser } from './sections/articles';
-import { absolute, articlePath, articlesPath, homePath, servicePath, thanksPath, workPath } from './urls';
+import { absolute, homePath, servicePath, thanksPath, workPath } from './urls';
 
 export const homePage = (c: Ctx): Page => ({
   path: homePath(c.l),
@@ -29,7 +27,7 @@ export const homePage = (c: Ctx): Page => ({
   description: c.dict.meta.description,
   alternates: alternatesFor(homePath),
   bodyClass: 'page-home',
-  body: String(html`${hero(c)}${proof(c)}${services(c)}${work(c)}${articlesTeaser(c)}${openSource(c)}${lab(c)}${process(c)}${studio(c)}${contact(c)}`),
+  body: String(html`${hero(c)}${proof(c)}${services(c)}${work(c)}${openSource(c)}${lab(c)}${process(c)}${studio(c)}${contact(c)}`),
   jsonLd: [
     { '@context': 'https://schema.org', '@type': 'WebSite', name: 'EvoDev Solutions', url: absolute(homePath(c.l)), inLanguage: c.dict.tag },
     {
@@ -262,98 +260,3 @@ export const notFoundPage = (c: Ctx): Page => ({
   body: String(html`<section class="plain container"><h1 class="plain__title">${c.dict.notFound.title}</h1>
     <p class="plain__text">${c.dict.notFound.text}</p><a class="btn btn--signal" href="${homePath(c.l)}">${c.dict.notFound.home}${icons.arrow}</a></section>`),
 });
-
-/** Articles exist in English and French; other languages read the English ones. */
-const articleAlternates = (pathFor: (l: 'en' | 'fr') => string) => ({ en: pathFor('en'), fr: pathFor('fr') });
-
-const articleCta = (c: Ctx) => {
-  const u = UI[articleLang(c.l)];
-  return html`
-    <section class="cta-band">
-      <div class="container cta-band__inner">
-        <h2 class="cta-band__title">${u.ctaTitle}</h2>
-        <p>${u.ctaText}</p>
-        <a class="btn btn--signal btn--lg" href="${homePath(c.l)}#contact">${u.ctaButton}${icons.arrow}</a>
-      </div>
-    </section>
-  `;
-};
-
-export const articlesIndexPage = (c: Ctx): Page => {
-  const u = UI[articleLang(c.l)];
-  return {
-    path: articlesPath(c.l),
-    title: `${plain(u.title)} — EvoDev Solutions`,
-    description: u.intro,
-    alternates: articleAlternates((l) => articlesPath(l)),
-    bodyClass: 'page-articles',
-    body: String(html`
-      <section class="articles-page">
-        <header class="container case__hero">
-          <a class="link-back" href="${homePath(c.l)}">${icons.arrowLeft}EvoDev Solutions</a>
-          <h1 class="case__title case__title--service">${emphasis(u.title)}</h1>
-          <p class="case__summary">${u.intro}</p>
-        </header>
-        <div class="container"><ul class="cards cards--articles" role="list">${ARTICLES.map((a) => articleCard(c, a))}</ul></div>
-      </section>
-      ${articleCta(c)}
-    `),
-  };
-};
-
-export const articlePage = (c: Ctx, slug: string): Page => {
-  const al = articleLang(c.l);
-  const u = UI[al];
-  const a = articleBySlug(slug)!;
-  const t = a[al];
-  const others = ARTICLES.filter((x) => x.slug !== slug).slice(0, 3);
-  const body = html`
-    <article class="article-page">
-      <header class="container article__head">
-        <a class="link-back" href="${articlesPath(c.l)}">${icons.arrowLeft}${u.back}</a>
-        <p class="mono-label case__kind">${u.domains[a.domain]} · ${a.minutes} ${u.minutes}</p>
-        <h1 class="case__title article__title">${t.title}</h1>
-        <p class="article__lead">${t.lead}</p>
-      </header>
-      <div class="container article__body">
-        ${t.blocks.map(
-          (b) => html`<section class="article__block">
-            <h2 class="article__h">${b.h}</h2>
-            ${b.p.map((para) => html`<p>${para}</p>`)}
-            ${b.list ? html`<ul class="ticks" role="list">${b.list.map((x) => html`<li>${icons.check}${x}</li>`)}</ul>` : ''}
-          </section>`,
-        )}
-        <aside class="article__gains" aria-labelledby="gains-title">
-          <h2 class="mono-label" id="gains-title">${u.gains}</h2>
-          <ul class="ticks" role="list">${t.gains.map((x) => html`<li>${icons.check}${x}</li>`)}</ul>
-          <a class="btn btn--signal btn--lg" href="${homePath(c.l)}#contact">${u.ctaButton}${icons.arrow}</a>
-        </aside>
-      </div>
-      <nav class="container case__section" aria-labelledby="more-title">
-        <h2 class="mono-label" id="more-title">${u.more}</h2>
-        <ul class="cards cards--articles" role="list">${others.map((x) => articleCard(c, x))}</ul>
-      </nav>
-    </article>
-    ${articleCta(c)}
-  `;
-  return {
-    path: articlePath(c.l, slug),
-    title: `${t.title} — EvoDev Solutions`,
-    description: t.excerpt,
-    alternates: articleAlternates((l) => articlePath(l, slug)),
-    bodyClass: 'page-article',
-    body: String(body),
-    jsonLd: [
-      {
-        '@context': 'https://schema.org',
-        '@type': 'Article',
-        headline: t.title,
-        description: t.excerpt,
-        datePublished: a.date,
-        inLanguage: al,
-        author: { '@type': 'Organization', name: 'EvoDev Solutions', url: `${ORIGIN}/` },
-        publisher: { '@type': 'Organization', name: 'EvoDev Solutions', url: `${ORIGIN}/` },
-      },
-    ],
-  };
-};
