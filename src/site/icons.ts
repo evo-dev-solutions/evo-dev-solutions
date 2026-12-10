@@ -22,13 +22,21 @@ export const icons = {
   reset: svg('<path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v5h5"/>'),
 };
 
-/** The official logo (docs/brand-logo-validated-2026-12-09.jpg): the italic ED, "EvoDev Solutions" and the slogan, as
- * supplied by the company. Shown on a white plate so its colours stay exactly as validated, in both themes. */
+/** Brand lockup for the header: the official badge (public/brand/mark.svg) next to the wordmark, set in live text so it
+ * follows the theme (ink and blue of the charter) instead of sitting on a white plate. */
 export const logo = raw(
-  `<img class="logo" src="/brand/logo-plate.svg" width="956" height="466" alt="EvoDev Solutions" decoding="async" />`,
+  `<span class="wordmark"><img class="wordmark__mark" src="/brand/mark.svg" width="40" height="40" alt="" decoding="async" />` +
+    `<span class="wordmark__text"><b>EvoDev</b> <span>Solutions</span></span></span>`,
 );
 
-/** The ED monogram alone, from the same official artwork, on a white plate. */
+/** The badge alone. */
 export const logoMark = raw(
-  `<img class="logo logo-mark" src="/brand/mark-plate.svg" width="268" height="268" alt="" decoding="async" aria-hidden="true" />`,
+  `<img class="logo-mark" src="/brand/mark.svg" width="40" height="40" alt="" decoding="async" aria-hidden="true" />`,
+);
+
+/** Large lockup for the footer: badge, wordmark and the slogan between two rules. */
+export const logoLockup = raw(
+  `<span class="wordmark wordmark--xl"><img class="wordmark__mark" src="/brand/mark.svg" width="96" height="96" alt="" decoding="async" />` +
+    `<span class="wordmark__text"><b>EvoDev</b> <span>Solutions</span></span>` +
+    `<span class="wordmark__slogan"><i></i>L’avenir à votre avantage<i></i></span></span>`,
 );
