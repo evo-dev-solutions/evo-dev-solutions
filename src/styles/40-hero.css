@@ -165,7 +165,12 @@
     background: linear-gradient(to top, var(--bg) 10%, color-mix(in srgb, var(--bg) 55%, transparent) 60%, transparent 100%);
   }
   .hero__figure {
-    display: none; /* on phones it covered the slogan */
+    /* On phones it sits in the flow, under the buttons, so it can never cover the slogan. */
+    position: static;
+    justify-self: start;
+    margin: var(--space-l) var(--gutter) 0;
+    transform: none;
+    backdrop-filter: none;
   }
   .hero__fallback {
     inset-inline: var(--gutter);
