@@ -51,9 +51,9 @@ const header = (c: Ctx, page: Page) => {
           ${langMenu(c, page)}
           <button class="icon-btn" type="button" data-theme-toggle aria-label="${n.theme}">${icons.sun}${icons.moon}</button>
           <a class="btn btn--signal btn--sm site-header__cta" href="${home}#contact">${n.start}</a>
+        </div>
           <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle
             data-label-open="${n.menu}" data-label-close="${n.close}" aria-label="${n.menu}">${icons.menu}${icons.close}</button>
-        </div>
       </div>
     </header>
   `;

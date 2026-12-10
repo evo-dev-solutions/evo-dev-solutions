@@ -19,7 +19,8 @@
   transform: translateY(-100%);
 }
 .site-header__inner {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: var(--space-m);
   height: 100%;
@@ -28,6 +29,9 @@
   padding-inline: var(--gutter);
 }
 .brand {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
@@ -451,4 +455,47 @@ nav .site-footer__links {
   height: 2px;
   border-radius: 1px;
   background: var(--signal);
+}
+
+/* Logo centred in the header, as on large news and tech sites */
+.site-header__inner > .nav {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+}
+.site-header__tools {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
+}
+@media (max-width: 900px) {
+  .site-header__tools {
+    grid-column: 1;
+    justify-self: start;
+  }
+  .site-header__inner > .nav-toggle {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+  }
+  .site-header__inner {
+    gap: 0.5rem;
+  }
+  .wordmark {
+    gap: 0.5rem;
+  }
+  .wordmark__text {
+    font-size: 0.95rem;
+  }
+  .wordmark__tag {
+    font-size: 0.5rem;
+    letter-spacing: 0.06em;
+  }
+  .wordmark:not(.wordmark--xl) .wordmark__mark {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+}
+.nav__link {
+  white-space: nowrap;
 }
