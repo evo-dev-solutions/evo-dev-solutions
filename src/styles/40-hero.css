@@ -165,7 +165,7 @@
     background: linear-gradient(to top, var(--bg) 10%, color-mix(in srgb, var(--bg) 55%, transparent) 60%, transparent 100%);
   }
   .hero__figure {
-    top: calc(var(--header-h) + var(--space-m));
+    display: none; /* on phones it covered the slogan */
   }
   .hero__fallback {
     inset-inline: var(--gutter);
