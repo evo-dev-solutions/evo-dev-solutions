@@ -26,7 +26,7 @@ export const icons = {
  * follows the theme (ink and blue of the charter) instead of sitting on a white plate. */
 export const logo = raw(
   `<span class="wordmark"><img class="wordmark__mark" src="/brand/mark.svg" width="40" height="40" alt="" decoding="async" />` +
-    `<span class="wordmark__text"><b>EvoDev</b> <span>Solutions</span></span></span>`,
+    `<span class="wordmark__stack"><span class="wordmark__text"><b>EvoDev</b> <span>Solutions</span></span><span class="wordmark__tag">L’avenir à votre avantage</span></span></span>`,
 );
 
 /** The badge alone. */
