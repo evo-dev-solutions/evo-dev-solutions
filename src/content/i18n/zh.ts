@@ -36,6 +36,7 @@ export const dict: Dict = {
     ctaPrimary: '开始项目',
     ctaSecondary: '浏览作品',
     figure: '能力',
+    stats: ['已发布应用', '安装量', '平台'],
     scroll: '向下滚动',
     canvasLabel: '粒子描绘出我们开发的平台：Web、移动端、桌面、云、AI 与系统',
   },

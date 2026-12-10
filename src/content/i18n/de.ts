@@ -36,6 +36,7 @@ export const dict: Dict = {
     ctaPrimary: 'Projekt starten',
     ctaSecondary: 'Unsere Arbeiten ansehen',
     figure: 'Leistung',
+    stats: ['veröffentlichte Apps', 'Installationen', 'Plattformen'],
     scroll: 'Scrollen',
     canvasLabel: 'Partikel zeichnen die Plattformen, für die wir entwickeln: Web, Mobile, Desktop, Cloud, KI und Systeme',
   },

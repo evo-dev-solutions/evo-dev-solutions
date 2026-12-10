@@ -36,6 +36,7 @@ export const dict: Dict = {
     ctaPrimary: 'Starta ett projekt',
     ctaSecondary: 'Utforska våra arbeten',
     figure: 'Kompetens',
+    stats: ['publicerade appar', 'installationer', 'plattformar'],
     scroll: 'Skrolla',
     canvasLabel: 'Partiklar som ritar plattformarna vi bygger för: webb, mobil, skrivbord, moln, AI och system',
   },

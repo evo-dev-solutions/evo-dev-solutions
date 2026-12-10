@@ -35,6 +35,7 @@ export const dict: Dict = {
     ctaPrimary: 'プロジェクトを相談する',
     ctaSecondary: '実績を見る',
     figure: '対応領域',
+    stats: ['公開アプリ', 'インストール', 'プラットフォーム'],
     scroll: 'スクロール',
     canvasLabel: '私たちが開発するプラットフォームを描くパーティクル：Web、モバイル、デスクトップ、クラウド、AI、システム',
   },

@@ -98,6 +98,7 @@ export interface Dict {
     ctaPrimary: string;
     ctaSecondary: string;
     figure: string;
+    stats: [string, string, string];
     scroll: string;
     canvasLabel: string;
   };

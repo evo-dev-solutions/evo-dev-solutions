@@ -11,6 +11,13 @@ const SEQUENCE = SERVICES.map((s) => s.id);
 export const hero = (c: Ctx) => {
   const t = c.dict.hero;
   const home = homePath(c.l);
+  const fmt = new Intl.NumberFormat(c.dict.tag);
+  const T = portfolioTotals;
+  const stats: [string, string][] = [
+    [String(T.apps), t.stats[0]],
+    [`${fmt.format(Math.floor(T.installs / 100) * 100)}+`, t.stats[1]],
+    [String(T.platforms), t.stats[2]],
+  ];
   const shots = SEQUENCE.map((id) => `${id}|${c.dict.services.items[id].title}|/art/hero-${id}.svg|${servicePath(c.l, id)}`).join(';');
   return html`
     <section class="hero" aria-labelledby="hero-title" data-hero>
@@ -29,6 +36,9 @@ export const hero = (c: Ctx) => {
           <a class="btn btn--signal btn--lg" href="${home}#contact">${t.ctaPrimary}${icons.arrow}</a>
           <a class="btn btn--ghost btn--lg" href="${home}#work">${t.ctaSecondary}</a>
         </div>
+        <ul class="hero__proof reveal" role="list">
+          ${stats.map(([n, label]) => html`<li><b>${n}</b><span>${label}</span></li>`)}
+        </ul>
       </div>
       <a class="hero__figure" href="${servicePath(c.l, SEQUENCE[0]!)}" data-hero-figure>
         <span class="mono-label">FIG. <span data-hero-index>01</span> — ${t.figure}</span>
