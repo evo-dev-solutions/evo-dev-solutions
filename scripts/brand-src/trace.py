@@ -11,8 +11,8 @@ S = 4
 REGIONS = {'mark': (300, 135, 780, 385), 'name': (90, 385, 1000, 492), 'tagline': (90, 492, 1000, 560)}
 
 # The E: a plain italic E (three bars joined to one stem, no gap), sized and slanted like the logo's own E.
-E_BOTTOM, E_TOP, SLANT, STEM, BAR, GAP = 338, 153, 0.5, 38, 36, 38.5
-E_BASE_X = 307  # left edge of the stem at the baseline, in source pixels
+E_BOTTOM, E_TOP, SLANT, STEM, BAR, GAP = 338, 153, 0, 38, 36, 38.5
+E_BASE_X = 340  # left edge of the stem at the baseline, in source pixels
 E_BARS = [(E_TOP, 142), (E_TOP + BAR + GAP, 122), (E_BOTTOM - BAR, 190)]  # (top y, length) of each bar
 SWOOSH_GAP = 12  # source pixels kept clear between the E and the swoosh
 

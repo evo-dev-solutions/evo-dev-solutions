@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="278 122 496 276" role="img" aria-label="EvoDev Solutions"><title>EvoDev Solutions</title><rect x="278" y="122" width="496" height="276" fill="#FFFFFF"/><defs><radialGradient id="ed" gradientUnits="userSpaceOnUse" cx="16200" cy="7800" r="6500" fx="16200" fy="8000"><stop offset="0" stop-color="#0A86E8"/><stop offset=".45" stop-color="#0762B0"/><stop offset="1" stop-color="#02386F"/></radialGradient><linearGradient id="ed-s" gradientUnits="userSpaceOnUse" x1="6200" y1="1000" x2="17400" y2="7000"><stop offset="0" stop-color="#0B2342"/><stop offset=".55" stop-color="#033060"/><stop offset="1" stop-color="#0A58A6"/></linearGradient></defs><g transform="translate(300,385) scale(0.025000,-0.025000)"><g class="logo__e" fill="#121922"><path d="M3992 9264 c-26 -18 -3682 -7321 -3682 -7354 0 -41 -50 -40 2841 -40
-l2803 0 46 49 c26 27 68 89 94 138 26 49 65 112 88 139 48 57 109 151 162 249
-21 39 60 97 86 130 26 33 64 87 85 120 21 33 103 129 184 213 80 85 170 186
-199 225 29 40 71 87 92 105 42 35 51 66 24 76 -9 3 -1006 6 -2215 6 -2270 0
--2239 -1 -2239 40 0 33 716 1456 742 1474 20 14 182 16 1673 16 1491 0 1653 2
-1673 16 26 18 702 1361 702 1394 0 40 12 40 -1650 40 -1662 0 -1650 0 -1650
-40 0 33 716 1456 742 1474 20 14 217 16 2073 16 1856 0 2053 2 2073 16 26 18
-702 1361 702 1394 0 10 -9 24 -19 30 -37 19 -5601 14 -5629 -6z"/></g><g class="logo__d" fill="url(#ed)"><path d="M12725 9379 c-770 -12 -1924 -43 -2211 -58 -225 -12 -222 -9 -389
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="278 122 496 276" role="img" aria-label="EvoDev Solutions"><title>EvoDev Solutions</title><rect x="278" y="122" width="496" height="276" fill="#FFFFFF"/><defs><radialGradient id="ed" gradientUnits="userSpaceOnUse" cx="16200" cy="7800" r="6500" fx="16200" fy="8000"><stop offset="0" stop-color="#0A86E8"/><stop offset=".45" stop-color="#0762B0"/><stop offset="1" stop-color="#02386F"/></radialGradient><linearGradient id="ed-s" gradientUnits="userSpaceOnUse" x1="6200" y1="1000" x2="17400" y2="7000"><stop offset="0" stop-color="#0B2342"/><stop offset=".55" stop-color="#033060"/><stop offset="1" stop-color="#0A58A6"/></linearGradient></defs><g transform="translate(300,385) scale(0.025000,-0.025000)"><g class="logo__e" fill="#121922"><path d="M1620 9260 l-20 -20 0 -3665 0 -3665 20 -20 20 -20 2157 0 2157 0 46
+49 c26 27 68 89 94 138 26 49 65 112 88 139 48 57 109 151 162 249 21 39 60
+97 86 130 26 33 64 87 85 120 21 33 103 129 184 213 80 85 170 186 199 225 29
+40 71 87 92 105 42 35 51 66 24 76 -9 3 -877 6 -1930 6 l-1914 0 -20 20 -20
+20 0 725 0 725 20 20 20 20 1640 0 1640 0 20 20 20 20 0 685 0 685 -20 20 -20
+20 -1640 0 -1640 0 -20 20 -20 20 0 725 0 725 20 20 20 20 2040 0 2040 0 20
+20 20 20 0 685 0 685 -20 20 -20 20 -2805 0 -2805 0 -20 -20z"/></g><g class="logo__d" fill="url(#ed)"><path d="M12725 9379 c-770 -12 -1924 -43 -2211 -58 -225 -12 -222 -9 -389
 -316 -54 -99 -146 -268 -205 -375 -459 -835 -478 -889 -349 -965 l34 -20 555
 -7 c305 -4 902 -12 1325 -18 424 -5 910 -10 1080 -10 969 0 1511 -158 2013
 -587 195 -166 207 -172 331 -154 42 6 184 20 316 31 132 12 319 30 415 40 278
