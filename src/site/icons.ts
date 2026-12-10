@@ -25,10 +25,10 @@ export const icons = {
 /** The official logo (docs/brand-logo-validated-2026-12-09.jpg): the italic ED, "EvoDev Solutions" and the slogan, as
  * supplied by the company. Shown on a white plate so its colours stay exactly as validated, in both themes. */
 export const logo = raw(
-  `<img class="logo" src="/brand/logo-on-dark.png" width="1898" height="912" alt="EvoDev Solutions" decoding="async" />`,
+  `<img class="logo" src="/brand/logo-plate.svg" width="956" height="466" alt="EvoDev Solutions" decoding="async" />`,
 );
 
 /** The ED monogram alone, from the same official artwork, on a white plate. */
 export const logoMark = raw(
-  `<img class="logo logo-mark" src="/brand/mark-on-dark.png" width="944" height="506" alt="" decoding="async" aria-hidden="true" />`,
+  `<img class="logo logo-mark" src="/brand/mark-plate.svg" width="496" height="276" alt="" decoding="async" aria-hidden="true" />`,
 );

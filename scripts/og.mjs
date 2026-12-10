@@ -15,7 +15,7 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const projects = JSON.parse(readFileSync(join(ROOT, 'projects.json'), 'utf8')).filter((p) => p.status === 'live');
 
 // The supplied logo itself (monogram on its white plate), never a redrawn version.
-const MARK = `<img alt="" src="data:image/png;base64,${readFileSync(join(ROOT, 'src/public/brand/mark-on-dark.png')).toString('base64')}">`;
+const MARK = `<img alt="" src="data:image/png;base64,${readFileSync(join(ROOT, 'src/public/brand/mark-plate.png')).toString('base64')}">`;
 
 // Brand charter (docs/CHARTE-GRAPHIQUE.md), dark version: ink ground #10151D, white E and name, blue D and Solutions, Montserrat.
 const card = ({ kicker, title, text, glyph }) => `<!doctype html><html><head><style>
