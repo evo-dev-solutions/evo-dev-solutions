@@ -195,3 +195,36 @@
     transition: opacity var(--dur-slow) var(--ease-out);
   }
 }
+
+/* Proof strip: what a client wants to know before scrolling. */
+.hero__proof {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: start;
+  gap: var(--space-s) var(--space-l);
+  margin-block-start: var(--space-l);
+  padding-block-start: var(--space-s);
+  border-block-start: 1px solid var(--line);
+  max-width: 34rem;
+}
+.hero__proof li {
+  display: grid;
+  gap: 0.15rem;
+}
+.hero__proof b {
+  font-size: var(--step-2);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.hero__proof span {
+  font-size: var(--step--1);
+  color: var(--ink-2);
+}
+@media (max-width: 900px) {
+  .hero__figure {
+    display: none;
+  }
+}
