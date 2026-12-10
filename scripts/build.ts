@@ -9,6 +9,7 @@ import { dirname, join, resolve } from 'node:path';
 import { data, locales } from '../src/content/i18n/index.ts';
 import { live } from '../src/content/projects.ts';
 import { SERVICES } from '../src/content/services.ts';
+import { ARTICLES } from '../src/content/articles.ts';
 import { ORIGIN } from '../src/content/studio.ts';
 import type { Ctx, Page } from '../src/site/context.ts';
 import { heroGlyph } from '../src/site/art.ts';
@@ -95,6 +96,12 @@ async function build() {
     for (const s of SERVICES) write(ctx, pages.servicePage(ctx, s.id));
     write(ctx, pages.thanksPage(ctx));
   }
+  // Articles: written in English and French only (other languages link to the English ones).
+  for (const l of ['en', 'fr'] as const) {
+    const ctx: Ctx = { l, assets, ...data(l) };
+    write(ctx, pages.articlesIndexPage(ctx));
+    for (const a of ARTICLES) write(ctx, pages.articlePage(ctx, a.slug));
+  }
   const en: Ctx = { l: 'en', assets, ...data('en') };
   write(en, pages.notFoundPage(en));
 
@@ -163,6 +170,7 @@ async function build() {
     '/404.html',
     '/work/*',
     '/services/*',
+    '/articles/*',
     '/thanks/*',
     ...locales.filter((l) => l !== 'en').map((l) => `/${l}/*`),
   ];
