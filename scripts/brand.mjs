@@ -47,18 +47,6 @@ const [bx, by, bw, bh] = await page.evaluate(() => {
 });
 const VB = `${bx} ${by} ${bw} ${bh}`;
 
-/** The monogram as SVG content. ids must be unique per document when several marks share a page. */
-const GRAD = (id, { top, mid, bottom }) =>
-  // Bright at the upper middle of the D, deep navy towards its edges, in the trace's own units (40 per source pixel).
-  `<radialGradient id="${id}" gradientUnits="userSpaceOnUse" cx="16200" cy="7800" r="6500" fx="16200" fy="8000"><stop offset="0" stop-color="${top}"/><stop offset=".45" stop-color="${mid}"/><stop offset="1" stop-color="${bottom}"/></radialGradient>`;
-const SWOOSH = (id, c) =>
-  // From the tail (dark navy) to the tip (brighter blue), in the trace's units.
-  `<linearGradient id="${id}-s" gradientUnits="userSpaceOnUse" x1="6200" y1="1000" x2="17400" y2="7000"><stop offset="0" stop-color="${c.sTail}"/><stop offset=".55" stop-color="${c.sMid}"/><stop offset="1" stop-color="${c.sTip}"/></linearGradient>`;
-const swooshPaths = (id) => M.swoosh.map((d) => `<path fill="url(#${id}-s)" d="${d}"/>`).join('');
-const markBody = ({ ink, top, mid, bottom, id, ...c }) =>
-  `<defs>${GRAD(id, { top, mid, bottom })}${SWOOSH(id, c)}</defs>` +
-  `<g transform="${M.transform}"><g class="logo__e" fill="${ink}">${M.ink.map((d) => `<path d="${d}"/>`).join('')}</g>` +
-  `<g class="logo__d" fill="url(#${id})">${M.blue.map((d) => `<path d="${d}"/>`).join('')}</g>${swooshPaths(id)}</g>`;
 const LIGHT = {
   ink: BRAND.ink,
   top: BRAND.blueBright,
@@ -71,7 +59,7 @@ const LIGHT = {
 const DARK = { ink: BRAND.inkOnDark, top: '#7CC0FA', mid: '#4A97EA', bottom: '#2466BF', sTail: '#2A5A9C', sMid: '#3E7DD0', sTip: '#7CC0FA' };
 
 /** The official badge: rounded blue square, white italic ED, soft reflection (docs: client's choice of 2026-12-10). Own 240x240 box. */
-const BADGE_DEFS = (id, dark) =>
+const BADGE_DEFS = (id) =>
   `<linearGradient id="${id}-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A86E8"/><stop offset=".5" stop-color="#0762B0"/><stop offset="1" stop-color="#02386F"/></linearGradient>` +
   `<linearGradient id="${id}-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>`;
 const badgeBody = (id) =>
@@ -82,11 +70,6 @@ const badgeBody = (id) =>
   `<rect width="240" height="120" rx="56" fill="url(#${id}-g)"/>`;
 const badgeMark = (id, vb = '0 0 240 240', bg = '') =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}" role="img" aria-label="EvoDev Solutions"><title>EvoDev Solutions</title>${bg}<defs>${BADGE_DEFS(id)}</defs>${badgeBody(id)}</svg>\n`;
-
-const markSvg = (c, pad = 0.06) => {
-  const p = bh * pad;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${bx - p} ${by - p} ${bw + 2 * p} ${bh + 2 * p}" role="img" aria-label="EvoDev Solutions"><title>EvoDev Solutions</title>${markBody({ ...c, id: 'ed' })}</svg>\n`;
-};
 
 /** The whole logo in the source image's own pixel coordinates; `tagline` false gives the name-only lockup. */
 function lockup(dark, tagline) {
@@ -132,7 +115,6 @@ const plate = (svg, vb) => {
     .replace('</title>', `</title><rect x="${px}" y="${py}" width="${pw}" height="${ph}" fill="#FFFFFF"/>`);
 };
 const PLATE_LOGO = '63 110 956 466';
-const PLATE_MARK = '278 122 496 276';
 files['logo-plate.svg'] = plate(lockup(false, true), PLATE_LOGO);
 files['mark-plate.svg'] = badgeMark('ed', '-14 -14 268 268', '<rect x="-14" y="-14" width="268" height="268" fill="#FFFFFF"/>');
 for (const [f, s] of Object.entries(files)) writeFileSync(join(DIR, f), s);
