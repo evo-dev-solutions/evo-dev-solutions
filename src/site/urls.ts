@@ -6,8 +6,6 @@ export const prefix = (l: Locale) => (l === 'en' ? '' : `/${l}`);
 export const homePath = (l: Locale) => `${prefix(l)}/`;
 export const workPath = (l: Locale, slug: string) => `${prefix(l)}/work/${slug}/`;
 export const servicePath = (l: Locale, id: string) => `${prefix(l)}/services/${id}/`;
-export const articlesPath = (l: Locale) => `${prefix(l)}/articles/`;
-export const articlePath = (l: Locale, slug: string) => `${prefix(l)}/articles/${slug}/`;
 export const thanksPath = (l: Locale) => `${prefix(l)}/thanks/`;
 export const absolute = (path: string) => `${ORIGIN}${path}`;
 
