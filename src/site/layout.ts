@@ -6,7 +6,8 @@ import type { Locale } from '../content/types';
 import type { Ctx, Page } from './context';
 import { escape, html, raw } from './html';
 import { icons, logo, logoLockup } from './icons';
-import { absolute, homePath, translatePath } from './urls';
+import { UI, articleLang } from '../content/articles';
+import { absolute, articlesPath, homePath, translatePath } from './urls';
 
 const FONT_PRELOAD = ['/fonts/montserrat-latin-wght-normal.woff2'];
 
@@ -32,6 +33,7 @@ const header = (c: Ctx, page: Page) => {
   const links: [string, string][] = [
     [`${home}#services`, n.services],
     [`${home}#work`, n.work],
+    [articlesPath(articleLang(c.l)), UI[articleLang(c.l)].nav],
     [`${home}#open-source`, n.openSource],
     [`${home}#process`, n.process],
     [`${home}#studio`, n.studio],
@@ -78,6 +80,7 @@ const footer = (c: Ctx, page: Page) => {
             <ul role="list" class="site-footer__links">
               <li><a href="${home}#services">${n.services}</a></li>
               <li><a href="${home}#work">${n.work}</a></li>
+              <li><a href="${articlesPath(articleLang(c.l))}">${UI[articleLang(c.l)].nav}</a></li>
               <li><a href="${home}#open-source">${n.openSource}</a></li>
               <li><a href="${home}#lab">${n.lab}</a></li>
               <li><a href="${home}#process">${n.process}</a></li>
